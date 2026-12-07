@@ -16,7 +16,7 @@
     {
       "file": "app.py",
       "line": 38,
-      "cwe": "CWE-327",
+      "cwe": "CWE-328",
       "note": "MD5 used for password hashing"
     },
     {
@@ -64,7 +64,7 @@
     {
       "file": "UserDao.java",
       "line": 27,
-      "cwe": "CWE-327",
+      "cwe": "CWE-328",
       "note": "MD5 MessageDigest"
     },
     {

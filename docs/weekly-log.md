@@ -29,3 +29,28 @@
 - Read papers [6] and [8] in full and compare them with our design.
 - Confirm the evaluation language and benchmark with the guide.
 - Set up Qwen2.5-Coder and start Stage 4: LLM explanation and true/false judgement for each finding.
+
+## Experimentation, Step 1 (7 December 2026): static-only baseline on OWASP Benchmark v1.2
+
+**Done**
+- Downloaded OWASP Benchmark v1.2 (2,740 Java test cases, 11 categories) and Semgrep's public Java rules.
+- Wrote `benchmarks/owasp/prepare.py` (answer key to ground truth) and `score.py`
+  (TP/FP/FN/TN, TPR, FPR, precision, F1 and Benchmark score per category).
+- `run_review.py` now accepts several `--rules` options.
+- Corrected the weak-hash rules' CWE tag from CWE-327 to CWE-328 (Use of Weak Hash); sample scores unchanged.
+
+**Results (configuration 1, static analysis only)**
+- Our own 12 rules: 0 findings on the Benchmark (they only match our sample's coding style).
+- Semgrep public Java rules: 2,565 findings in 73 s. TPR 0.882, FPR 0.417, precision 0.693,
+  F1 0.776, average Benchmark score 0.440.
+- Injection categories: high recall (0.90-0.96) but very high FPR (0.65-0.88).
+  API-misuse categories (weak encryption, cookies, randomness): perfect scores.
+
+**Problems / observations**
+- False alarms come from code where user input never reaches the query (e.g. an `if` whose
+  condition is always true). Semgrep does not evaluate this.
+- Benchmark comments give away the answer; they must be removed before the LLM step.
+
+**Next step**
+- Step 2: run Qwen2.5-Coder in Google Colab to confirm or reject each Semgrep finding in the
+  injection categories (configuration 3).

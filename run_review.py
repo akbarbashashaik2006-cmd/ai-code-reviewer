@@ -24,13 +24,14 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="AI code reviewer - Stages 1-3")
     parser.add_argument("target", help="Path to a folder, or a Git URL")
     parser.add_argument("--out", default="output", help="Folder for the reports")
-    parser.add_argument("--rules", default=LOCAL_RULES,
-                        help="Semgrep rules file to use (default: rules/security-basics.yaml)")
+    parser.add_argument("--rules", action="append",
+                        help="Semgrep rules file or folder; repeat to use several "
+                             "(default: rules/security-basics.yaml)")
     parser.add_argument("--registry", action="store_true",
                         help="Also use Semgrep's public 'p/default' rules (needs internet)")
     args = parser.parse_args()
 
-    configs = [args.rules] + (["p/default"] if args.registry else [])
+    configs = (args.rules or [LOCAL_RULES]) + (["p/default"] if args.registry else [])
     started = time.perf_counter()
 
     print(f"[1/3] Loading repository: {args.target}")
@@ -48,7 +49,7 @@ def main() -> None:
     metadata = {
         "generated_at": datetime.now().isoformat(timespec="seconds"),
         "semgrep_version": semgrep_version(),
-        "rule_configs": [Path(c).name if c == args.rules else c for c in configs],
+        "rule_configs": [Path(c).name for c in configs],
         "runtime_seconds": round(time.perf_counter() - started, 2),
         "stages_completed": ["repository_input", "code_structure", "static_analysis"],
     }

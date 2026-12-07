@@ -15,6 +15,7 @@ before any change is applied.
 | 2. Code structure (Tree-sitter functions, Python / Java / JavaScript) | Working |
 | 3. Static analysis (Semgrep, 12 CWE/OWASP-tagged rules, incl. one taint-mode rule) | Working |
 | Tested on a real project (DVPWA) | Done |
+| OWASP Benchmark v1.2 baseline (configuration 1) | Done (see benchmarks/owasp) |
 | Evaluation script (precision, recall, F1 against ground truth) | Working |
 | 4. LLM explanation (Qwen2.5-Coder) | Not started |
 | 5. Retrieval of CWE / OWASP guidance (FAISS) | Not started |
@@ -92,6 +93,13 @@ python run_review.py samples/vulnerable_app --out output/sample_v2
 python evaluate.py output/sample_v2/review_report.json samples/ground_truth.json
 python run_review.py https://github.com/anxolerd/dvpwa.git --out output/dvpwa_v2
 ```
+
+## OWASP Benchmark v1.2 baseline (configuration 1: static analysis only)
+
+Semgrep public Java rules on 2,740 test cases: TPR 0.882, FPR 0.417, precision 0.693,
+F1 0.776, average Benchmark score 0.440. Injection categories have high recall but
+FPR of 0.65-0.88; this is the problem the LLM stage will target.
+Details and commands: `benchmarks/owasp/README.md`.
 
 ## Finding format
 

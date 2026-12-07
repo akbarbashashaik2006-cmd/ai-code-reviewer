@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-07T19:24:45",
+    "semgrep_version": "1.188.0",
+    "rule_configs": [
+      "security-basics.yaml"
+    ],
+    "runtime_seconds": 18.0,
+    "stages_completed": [
+      "repository_input",
+      "code_structure",
+      "static_analysis"
+    ]
+  },
+  "repository": {
+    "source": "/home/claude/benchdata/BenchmarkJava/src/main/java/org/owasp/benchmark/testcode",
+    "files_by_language": {
+      "java": 2740
+    },
+    "total_files": 2740,
+    "total_lines": 283749,
+    "total_functions": 7347
+  },
+  "summary": {
+    "total_findings": 0,
+    "by_severity": {
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "by_cwe": {}
+  },
+  "findings": []
+}

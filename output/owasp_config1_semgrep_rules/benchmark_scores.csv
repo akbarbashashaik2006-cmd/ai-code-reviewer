@@ -1,0 +1,12 @@
+category,name,cwe,TP,FP,FN,TN,tpr,fpr,precision,f1,score
+cmdi,Command injection,CWE-78,117,109,9,16,0.929,0.872,0.518,0.665,0.057
+crypto,Weak encryption,CWE-327,130,0,0,116,1.0,0.0,1.0,1.0,1.0
+hash,Weak hashing,CWE-328,89,0,40,107,0.69,0.0,1.0,0.817,0.69
+ldapi,LDAP injection,CWE-90,26,28,1,4,0.963,0.875,0.481,0.642,0.088
+pathtraver,Path traversal,CWE-22,120,106,13,29,0.902,0.785,0.531,0.669,0.117
+securecookie,Insecure cookie,CWE-614,36,0,0,31,1.0,0.0,1.0,1.0,1.0
+sqli,SQL injection,CWE-89,253,170,19,62,0.93,0.733,0.598,0.728,0.197
+trustbound,Trust boundary,CWE-501,43,18,40,25,0.518,0.419,0.705,0.597,0.099
+weakrand,Weak randomness,CWE-330,218,0,0,275,1.0,0.0,1.0,1.0,1.0
+xpathi,XPath injection,CWE-643,14,13,1,7,0.933,0.65,0.519,0.667,0.283
+xss,Cross-site scripting,CWE-79,202,108,44,101,0.821,0.517,0.652,0.727,0.304
