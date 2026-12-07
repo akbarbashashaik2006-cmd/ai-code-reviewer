@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-07T18:19:00",
+    "semgrep_version": "1.188.0",
+    "rule_configs": [
+      "security-basics.yaml"
+    ],
+    "runtime_seconds": 2.56,
+    "stages_completed": [
+      "repository_input",
+      "code_structure",
+      "static_analysis"
+    ]
+  },
+  "repository": {
+    "source": "https://github.com/anxolerd/dvpwa.git",
+    "files_by_language": {
+      "python": 21,
+      "javascript": 4
+    },
+    "total_files": 25,
+    "total_lines": 10709,
+    "total_functions": 451
+  },
+  "summary": {
+    "total_findings": 3,
+    "by_severity": {
+      "High": 1,
+      "Medium": 2,
+      "Low": 0
+    },
+    "by_cwe": {
+      "CWE-89": 1,
+      "CWE-79": 1,
+      "CWE-327": 1
+    }
+  },
+  "findings": [
+    {
+      "id": "F001",
+      "tool": "semgrep",
+      "rule_id": "python-sql-injection",
+      "severity": "High",
+      "file": "sqli/dao/student.py",
+      "start_line": 45,
+      "end_line": 45,
+      "function": "Student.create",
+      "message": "A SQL query is built with string formatting and reaches execute(). Use a parameterised query.",
+      "cwe": [
+        "CWE-89: SQL Injection"
+      ],
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "code": "            await cur.execute(q)",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F002",
+      "tool": "semgrep",
+      "rule_id": "python-template-autoescape-disabled",
+      "severity": "Medium",
+      "file": "sqli/app.py",
+      "start_line": 33,
+      "end_line": 35,
+      "function": "init",
+      "message": "HTML autoescaping is turned off, so user input rendered in templates can lead to cross-site scripting.",
+      "cwe": [
+        "CWE-79: Cross-site Scripting"
+      ],
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "code": "    setup_jinja(app, loader=PackageLoader('sqli', 'templates'),\n                context_processors=[csrf_processor, auth_user_processor],\n                autoescape=False)",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F003",
+      "tool": "semgrep",
+      "rule_id": "python-weak-hash",
+      "severity": "Medium",
+      "file": "sqli/dao/user.py",
+      "start_line": 41,
+      "end_line": 41,
+      "function": "User.check_password",
+      "message": "MD5 and SHA-1 are broken for security use such as password hashing.",
+      "cwe": [
+        "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+      ],
+      "owasp": [
+        "A02:2021 - Cryptographic Failures"
+      ],
+      "code": "        return self.pwd_hash == md5(password.encode('utf-8')).hexdigest()",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    }
+  ]
+}

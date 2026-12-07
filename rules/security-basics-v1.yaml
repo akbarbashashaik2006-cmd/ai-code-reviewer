@@ -1,0 +1,150 @@
+# Local Semgrep rules used by the prototype (work offline).
+# Each rule carries CWE and OWASP metadata so findings can later be linked to
+# secure-coding guidance in the retrieval (RAG) stage.
+# Run with Semgrep's public rule packs as well using: run_review.py <target> --registry
+
+rules:
+  # ---------------- Python ----------------
+  - id: python-sql-injection-formatted-query
+    languages: [python]
+    severity: ERROR
+    message: SQL query is built with string formatting and passed to execute(). Use a parameterised query.
+    metadata:
+      cwe: "CWE-89: SQL Injection"
+      owasp: "A03:2021 - Injection"
+    pattern-either:
+      - pattern: $CUR.execute(f"...", ...)
+      - pattern: $CUR.execute("..." % $X, ...)
+      - pattern: $CUR.execute("..." + $X, ...)
+      - pattern: $CUR.execute("...".format(...), ...)
+
+  - id: python-eval-exec
+    languages: [python]
+    severity: ERROR
+    message: eval()/exec() on a non-constant value can run attacker-controlled code.
+    metadata:
+      cwe: "CWE-95: Eval Injection"
+      owasp: "A03:2021 - Injection"
+    patterns:
+      - pattern-either:
+          - pattern: eval($X)
+          - pattern: exec($X)
+      - pattern-not: eval("...")
+      - pattern-not: exec("...")
+
+  - id: python-shell-command-injection
+    languages: [python]
+    severity: ERROR
+    message: A shell command is built from a variable. Pass arguments as a list and avoid shell=True.
+    metadata:
+      cwe: "CWE-78: OS Command Injection"
+      owasp: "A03:2021 - Injection"
+    pattern-either:
+      - patterns:
+          - pattern: subprocess.$FUNC(..., shell=True, ...)
+          - pattern-not: subprocess.$FUNC("...", ..., shell=True, ...)
+      - patterns:
+          - pattern: os.system($CMD)
+          - pattern-not: os.system("...")
+
+  - id: python-hardcoded-secret
+    languages: [python]
+    severity: WARNING
+    message: A credential appears to be hard-coded in source code. Load it from configuration or a secret store.
+    metadata:
+      cwe: "CWE-798: Use of Hard-coded Credentials"
+      owasp: "A07:2021 - Identification and Authentication Failures"
+    patterns:
+      - pattern: $VAR = "$VALUE"
+      - metavariable-regex:
+          metavariable: $VAR
+          regex: (?i).*(password|passwd|secret|api_key|apikey|token).*
+      - metavariable-regex:
+          metavariable: $VALUE
+          regex: .+
+
+  - id: python-weak-hash
+    languages: [python]
+    severity: WARNING
+    message: MD5 and SHA-1 are broken for security use such as password hashing.
+    metadata:
+      cwe: "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+      owasp: "A02:2021 - Cryptographic Failures"
+    pattern-either:
+      - pattern: hashlib.md5(...)
+      - pattern: hashlib.sha1(...)
+
+  - id: python-unsafe-deserialisation
+    languages: [python]
+    severity: ERROR
+    message: Deserialising untrusted data with pickle or yaml.load can execute arbitrary code.
+    metadata:
+      cwe: "CWE-502: Deserialization of Untrusted Data"
+      owasp: "A08:2021 - Software and Data Integrity Failures"
+    pattern-either:
+      - pattern: pickle.loads(...)
+      - pattern: pickle.load(...)
+      - patterns:
+          - pattern: yaml.load(...)
+          - pattern-not: yaml.load(..., Loader=yaml.SafeLoader, ...)
+
+  - id: python-tls-verification-disabled
+    languages: [python]
+    severity: WARNING
+    message: TLS certificate verification is disabled.
+    metadata:
+      cwe: "CWE-295: Improper Certificate Validation"
+      owasp: "A02:2021 - Cryptographic Failures"
+    pattern: requests.$METHOD(..., verify=False, ...)
+
+  # ---------------- Java ----------------
+  - id: java-sql-injection-concatenation
+    languages: [java]
+    severity: ERROR
+    message: SQL query is built by string concatenation. Use a PreparedStatement with parameters.
+    metadata:
+      cwe: "CWE-89: SQL Injection"
+      owasp: "A03:2021 - Injection"
+    pattern-either:
+      - pattern: $ST.executeQuery("..." + $X + ...)
+      - pattern: $ST.executeUpdate("..." + $X + ...)
+      - pattern: $ST.execute("..." + $X + ...)
+      - pattern: $ST.executeQuery("..." + $X)
+      - pattern: $ST.executeUpdate("..." + $X)
+      - pattern: $ST.execute("..." + $X)
+
+  - id: java-weak-hash
+    languages: [java]
+    severity: WARNING
+    message: MD5 and SHA-1 are broken for security use.
+    metadata:
+      cwe: "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+      owasp: "A02:2021 - Cryptographic Failures"
+    pattern-either:
+      - pattern: MessageDigest.getInstance("MD5")
+      - pattern: MessageDigest.getInstance("SHA-1")
+      - pattern: MessageDigest.getInstance("SHA1")
+
+  - id: java-command-injection
+    languages: [java]
+    severity: ERROR
+    message: An OS command is built from a variable. Validate input and pass arguments separately.
+    metadata:
+      cwe: "CWE-78: OS Command Injection"
+      owasp: "A03:2021 - Injection"
+    pattern-either:
+      - pattern: Runtime.getRuntime().exec("..." + $X)
+      - pattern: Runtime.getRuntime().exec($X + "...")
+
+  - id: java-hardcoded-secret
+    languages: [java]
+    severity: WARNING
+    message: A credential appears to be hard-coded in source code.
+    metadata:
+      cwe: "CWE-798: Use of Hard-coded Credentials"
+      owasp: "A07:2021 - Identification and Authentication Failures"
+    patterns:
+      - pattern: $TYPE $VAR = "$VALUE";
+      - metavariable-regex:
+          metavariable: $VAR
+          regex: (?i).*(password|passwd|secret|apikey|api_key|token).*

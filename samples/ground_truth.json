@@ -1,0 +1,133 @@
+{
+  "description": "Known issues planted in samples/vulnerable_app. A finding counts as correct when file, line and CWE all match.",
+  "issues": [
+    {
+      "file": "app.py",
+      "line": 15,
+      "cwe": "CWE-798",
+      "note": "hard-coded admin password"
+    },
+    {
+      "file": "app.py",
+      "line": 26,
+      "cwe": "CWE-89",
+      "note": "SQL query built with an f-string"
+    },
+    {
+      "file": "app.py",
+      "line": 38,
+      "cwe": "CWE-327",
+      "note": "MD5 used for password hashing"
+    },
+    {
+      "file": "app.py",
+      "line": 42,
+      "cwe": "CWE-78",
+      "note": "shell=True with user input"
+    },
+    {
+      "file": "app.py",
+      "line": 46,
+      "cwe": "CWE-95",
+      "note": "eval on user input"
+    },
+    {
+      "file": "app.py",
+      "line": 50,
+      "cwe": "CWE-502",
+      "note": "pickle.loads on untrusted data"
+    },
+    {
+      "file": "app.py",
+      "line": 55,
+      "cwe": "CWE-502",
+      "note": "yaml.load without SafeLoader"
+    },
+    {
+      "file": "app.py",
+      "line": 59,
+      "cwe": "CWE-22",
+      "note": "path traversal through filename"
+    },
+    {
+      "file": "UserDao.java",
+      "line": 8,
+      "cwe": "CWE-798",
+      "note": "hard-coded database password"
+    },
+    {
+      "file": "UserDao.java",
+      "line": 17,
+      "cwe": "CWE-89",
+      "note": "SQL query built by concatenation"
+    },
+    {
+      "file": "UserDao.java",
+      "line": 27,
+      "cwe": "CWE-327",
+      "note": "MD5 MessageDigest"
+    },
+    {
+      "file": "UserDao.java",
+      "line": 32,
+      "cwe": "CWE-78",
+      "note": "Runtime.exec with concatenated input"
+    },
+    {
+      "file": "ui.js",
+      "line": 2,
+      "cwe": "CWE-79",
+      "note": "innerHTML set from a parameter (XSS)"
+    },
+    {
+      "file": "services.py",
+      "line": 20,
+      "cwe": "CWE-89",
+      "note": "query built with % in a variable, executed later inside a with block"
+    },
+    {
+      "file": "services.py",
+      "line": 32,
+      "cwe": "CWE-79",
+      "note": "Jinja2 autoescape disabled"
+    },
+    {
+      "file": "services.py",
+      "line": 36,
+      "cwe": "CWE-295",
+      "note": "TLS verification disabled"
+    }
+  ],
+  "safe_code_not_to_flag": [
+    {
+      "file": "app.py",
+      "line": 16,
+      "note": "PASSWORD_HINT is a UI hint, not a secret"
+    },
+    {
+      "file": "app.py",
+      "line": 32,
+      "note": "parameterised query"
+    },
+    {
+      "file": "UserDao.java",
+      "line": 21,
+      "note": "PreparedStatement"
+    },
+    {
+      "file": "services.py",
+      "line": 12,
+      "note": "TOKEN_HEADER is a header name, not a secret"
+    },
+    {
+      "file": "services.py",
+      "line": 27,
+      "note": "parameterised query held in a variable"
+    },
+    {
+      "file": "services.py",
+      "line": 41,
+      "note": "MD5 used only as a file checksum (usedforsecurity=False)"
+    }
+  ]
+}

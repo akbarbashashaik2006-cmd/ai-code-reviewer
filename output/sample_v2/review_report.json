@@ -1,0 +1,420 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-07T18:18:58",
+    "semgrep_version": "1.188.0",
+    "rule_configs": [
+      "security-basics.yaml"
+    ],
+    "runtime_seconds": 1.54,
+    "stages_completed": [
+      "repository_input",
+      "code_structure",
+      "static_analysis"
+    ]
+  },
+  "repository": {
+    "source": "samples/vulnerable_app",
+    "files_by_language": {
+      "java": 1,
+      "python": 2,
+      "javascript": 1
+    },
+    "total_files": 4,
+    "total_lines": 146,
+    "total_functions": 21
+  },
+  "summary": {
+    "total_findings": 17,
+    "by_severity": {
+      "High": 8,
+      "Medium": 9,
+      "Low": 0
+    },
+    "by_cwe": {
+      "CWE-89": 3,
+      "CWE-78": 2,
+      "CWE-95": 1,
+      "CWE-502": 2,
+      "CWE-798": 4,
+      "CWE-327": 3,
+      "CWE-79": 1,
+      "CWE-295": 1
+    }
+  },
+  "findings": [
+    {
+      "id": "F001",
+      "tool": "semgrep",
+      "rule_id": "java-sql-injection-concatenation",
+      "severity": "High",
+      "file": "UserDao.java",
+      "start_line": 17,
+      "end_line": 17,
+      "function": "UserDao.findUser",
+      "message": "SQL query is built by string concatenation. Use a PreparedStatement with parameters.",
+      "cwe": [
+        "CWE-89: SQL Injection"
+      ],
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "code": "        return st.executeQuery(\"SELECT * FROM users WHERE name = '\" + name + \"'\");",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F002",
+      "tool": "semgrep",
+      "rule_id": "java-command-injection",
+      "severity": "High",
+      "file": "UserDao.java",
+      "start_line": 32,
+      "end_line": 32,
+      "function": "UserDao.backup",
+      "message": "An OS command is built from a variable. Validate input and pass arguments separately.",
+      "cwe": [
+        "CWE-78: OS Command Injection"
+      ],
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "code": "        return Runtime.getRuntime().exec(\"tar -czf backup.tgz \" + dir);",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F003",
+      "tool": "semgrep",
+      "rule_id": "python-sql-injection",
+      "severity": "High",
+      "file": "app.py",
+      "start_line": 26,
+      "end_line": 26,
+      "function": "find_user",
+      "message": "A SQL query is built with string formatting and reaches execute(). Use a parameterised query.",
+      "cwe": [
+        "CWE-89: SQL Injection"
+      ],
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "code": "    cur.execute(f\"SELECT * FROM users WHERE name = '{username}'\")",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F004",
+      "tool": "semgrep",
+      "rule_id": "python-shell-command-injection",
+      "severity": "High",
+      "file": "app.py",
+      "start_line": 42,
+      "end_line": 42,
+      "function": "ping_host",
+      "message": "A shell command is built from a variable. Pass arguments as a list and avoid shell=True.",
+      "cwe": [
+        "CWE-78: OS Command Injection"
+      ],
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "code": "    return subprocess.run(\"ping -c 1 \" + host, shell=True, capture_output=True)",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F005",
+      "tool": "semgrep",
+      "rule_id": "python-eval-exec",
+      "severity": "High",
+      "file": "app.py",
+      "start_line": 46,
+      "end_line": 46,
+      "function": "calculate",
+      "message": "eval()/exec() on a non-constant value can run attacker-controlled code.",
+      "cwe": [
+        "CWE-95: Eval Injection"
+      ],
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "code": "    return eval(expression)",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F006",
+      "tool": "semgrep",
+      "rule_id": "python-unsafe-deserialisation",
+      "severity": "High",
+      "file": "app.py",
+      "start_line": 50,
+      "end_line": 50,
+      "function": "load_session",
+      "message": "Deserialising untrusted data with pickle or yaml.load can execute arbitrary code.",
+      "cwe": [
+        "CWE-502: Deserialization of Untrusted Data"
+      ],
+      "owasp": [
+        "A08:2021 - Software and Data Integrity Failures"
+      ],
+      "code": "    return pickle.loads(data)",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F007",
+      "tool": "semgrep",
+      "rule_id": "python-unsafe-deserialisation",
+      "severity": "High",
+      "file": "app.py",
+      "start_line": 55,
+      "end_line": 55,
+      "function": "load_config",
+      "message": "Deserialising untrusted data with pickle or yaml.load can execute arbitrary code.",
+      "cwe": [
+        "CWE-502: Deserialization of Untrusted Data"
+      ],
+      "owasp": [
+        "A08:2021 - Software and Data Integrity Failures"
+      ],
+      "code": "        return yaml.load(fh)",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F008",
+      "tool": "semgrep",
+      "rule_id": "python-sql-injection",
+      "severity": "High",
+      "file": "services.py",
+      "start_line": 20,
+      "end_line": 20,
+      "function": "add_student",
+      "message": "A SQL query is built with string formatting and reaches execute(). Use a parameterised query.",
+      "cwe": [
+        "CWE-89: SQL Injection"
+      ],
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "code": "        cur.execute(query)",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F009",
+      "tool": "semgrep",
+      "rule_id": "java-hardcoded-secret",
+      "severity": "Medium",
+      "file": "UserDao.java",
+      "start_line": 8,
+      "end_line": 8,
+      "function": null,
+      "message": "A credential appears to be hard-coded in source code.",
+      "cwe": [
+        "CWE-798: Use of Hard-coded Credentials"
+      ],
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures"
+      ],
+      "code": "    private static final String DB_PASSWORD = \"s3cr3t!\";",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F010",
+      "tool": "semgrep",
+      "rule_id": "java-weak-hash",
+      "severity": "Medium",
+      "file": "UserDao.java",
+      "start_line": 27,
+      "end_line": 27,
+      "function": "UserDao.hash",
+      "message": "MD5 and SHA-1 are broken for security use.",
+      "cwe": [
+        "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+      ],
+      "owasp": [
+        "A02:2021 - Cryptographic Failures"
+      ],
+      "code": "        MessageDigest md = MessageDigest.getInstance(\"MD5\");",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F011",
+      "tool": "semgrep",
+      "rule_id": "python-hardcoded-secret",
+      "severity": "Medium",
+      "file": "app.py",
+      "start_line": 15,
+      "end_line": 15,
+      "function": null,
+      "message": "A credential appears to be hard-coded in source code. Load it from configuration or a secret store.",
+      "cwe": [
+        "CWE-798: Use of Hard-coded Credentials"
+      ],
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures"
+      ],
+      "code": "ADMIN_PASSWORD = \"admin123\"",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F012",
+      "tool": "semgrep",
+      "rule_id": "python-hardcoded-secret",
+      "severity": "Medium",
+      "file": "app.py",
+      "start_line": 16,
+      "end_line": 16,
+      "function": null,
+      "message": "A credential appears to be hard-coded in source code. Load it from configuration or a secret store.",
+      "cwe": [
+        "CWE-798: Use of Hard-coded Credentials"
+      ],
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures"
+      ],
+      "code": "PASSWORD_HINT = \"Use at least 8 characters\"",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F013",
+      "tool": "semgrep",
+      "rule_id": "python-weak-hash",
+      "severity": "Medium",
+      "file": "app.py",
+      "start_line": 38,
+      "end_line": 38,
+      "function": "hash_password",
+      "message": "MD5 and SHA-1 are broken for security use such as password hashing.",
+      "cwe": [
+        "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+      ],
+      "owasp": [
+        "A02:2021 - Cryptographic Failures"
+      ],
+      "code": "    return hashlib.md5(password.encode()).hexdigest()",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F014",
+      "tool": "semgrep",
+      "rule_id": "python-hardcoded-secret",
+      "severity": "Medium",
+      "file": "services.py",
+      "start_line": 12,
+      "end_line": 12,
+      "function": null,
+      "message": "A credential appears to be hard-coded in source code. Load it from configuration or a secret store.",
+      "cwe": [
+        "CWE-798: Use of Hard-coded Credentials"
+      ],
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures"
+      ],
+      "code": "TOKEN_HEADER = \"X-Auth-Token\"",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F015",
+      "tool": "semgrep",
+      "rule_id": "python-template-autoescape-disabled",
+      "severity": "Medium",
+      "file": "services.py",
+      "start_line": 32,
+      "end_line": 32,
+      "function": "make_template_env",
+      "message": "HTML autoescaping is turned off, so user input rendered in templates can lead to cross-site scripting.",
+      "cwe": [
+        "CWE-79: Cross-site Scripting"
+      ],
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "code": "    return Environment(loader=FileSystemLoader(\"templates\"), autoescape=False)",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F016",
+      "tool": "semgrep",
+      "rule_id": "python-tls-verification-disabled",
+      "severity": "Medium",
+      "file": "services.py",
+      "start_line": 36,
+      "end_line": 36,
+      "function": "fetch_profile",
+      "message": "TLS certificate verification is disabled.",
+      "cwe": [
+        "CWE-295: Improper Certificate Validation"
+      ],
+      "owasp": [
+        "A02:2021 - Cryptographic Failures"
+      ],
+      "code": "    return requests.get(url, verify=False, timeout=5).json()",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    },
+    {
+      "id": "F017",
+      "tool": "semgrep",
+      "rule_id": "python-weak-hash",
+      "severity": "Medium",
+      "file": "services.py",
+      "start_line": 41,
+      "end_line": 41,
+      "function": "file_checksum",
+      "message": "MD5 and SHA-1 are broken for security use such as password hashing.",
+      "cwe": [
+        "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+      ],
+      "owasp": [
+        "A02:2021 - Cryptographic Failures"
+      ],
+      "code": "        return hashlib.md5(fh.read(), usedforsecurity=False).hexdigest()",
+      "llm_explanation": null,
+      "suggested_fix": null,
+      "verification": null,
+      "approval_status": "pending"
+    }
+  ]
+}
