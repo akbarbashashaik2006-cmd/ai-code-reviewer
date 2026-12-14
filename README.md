@@ -16,6 +16,7 @@ before any change is applied.
 | 3. Static analysis (Semgrep, 12 CWE/OWASP-tagged rules, incl. one taint-mode rule) | Working |
 | Tested on a real project (DVPWA) | Done |
 | OWASP Benchmark v1.2 baseline (configuration 1) | Done (see benchmarks/owasp) |
+| LLM triage, configuration 3 (Step 2) | Code ready; run `notebooks/Step2_LLM_triage.ipynb` in Colab |
 | Evaluation script (precision, recall, F1 against ground truth) | Working |
 | 4. LLM explanation (Qwen2.5-Coder) | Not started |
 | 5. Retrieval of CWE / OWASP guidance (FAISS) | Not started |

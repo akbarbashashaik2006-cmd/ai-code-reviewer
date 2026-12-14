@@ -36,3 +36,21 @@ Test-case comments and strings reveal the answer (for example
 "Simple if statement that assigns constant to bar on true condition",
 "This_should_always_happen"). Remove comments, and do not show file names,
 before giving code to an LLM.
+
+## Step 2: LLM triage (configuration 3)
+
+Run in Google Colab with a T4 GPU:
+[open notebooks/Step2_LLM_triage.ipynb in Colab](https://colab.research.google.com/github/akbarbashashaik2006-cmd/ai-code-reviewer/blob/main/notebooks/Step2_LLM_triage.ipynb)
+
+- `prepare_code.py`: removes comments, hint strings ("safe", "This_should_always_happen", ...)
+  and test-case names; keeps line numbers. Checked on all 2,740 files: 0 syntax errors,
+  0 line-number changes; the only hint-like word left is the real `X-XSS-Protection` header.
+- `llm_triage.py`: one prompt per test case flagged by Semgrep in the six injection categories
+  (1,266 test cases); Qwen2.5-Coder 7B via Ollama, temperature 0, JSON answer
+  `{"verdict": "vulnerable" | "not_vulnerable", "reason": ...}`. Unclear answers keep the finding.
+  Saves after every answer and resumes after a disconnect. `--limit-per-category N` for a pilot.
+- `apply_triage.py`: removes findings judged `not_vulnerable` and compares configuration 3
+  with configuration 1 per category (exact for a full run, estimated for a sample).
+
+Checks done without a GPU (stand-in LLM): "always vulnerable" reproduces the Step 1 baseline
+exactly; "always not_vulnerable" removes every injection finding; resume and sampling work.

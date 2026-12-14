@@ -54,3 +54,14 @@
 **Next step**
 - Step 2: run Qwen2.5-Coder in Google Colab to confirm or reject each Semgrep finding in the
   injection categories (configuration 3).
+
+## Experimentation, Step 2 setup (14 December 2026): LLM triage code
+
+**Done**
+- `benchmarks/owasp/prepare_code.py`: hides answer hints from the LLM (comments, hint strings,
+  test-case names); verified on all 2,740 files.
+- `benchmarks/owasp/llm_triage.py` and `apply_triage.py`; tested with a stand-in LLM.
+- `notebooks/Step2_LLM_triage.ipynb` for Google Colab (Ollama + Qwen2.5-Coder 7B on a T4 GPU).
+
+**Next**
+- Run the pilot (120 test cases), then the full run (1,266), and write the Step 2 report.
