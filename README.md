@@ -26,6 +26,22 @@ before any change is applied.
 So far this is the **static-analysis-only baseline**: configuration 1 of the
 four we plan to compare.
 
+## Project folder guide
+
+| Folder | What is inside |
+| --- | --- |
+| `docs/reports/` | All reports as PDF: 01 progress report (Review 1 stage), 02 weekly report Week 1, 03 Experimentation Step 1, 04 Experimentation Step 2 (draft, results pending) |
+| `docs/plan/` | Project plan from literature review to journal acceptance |
+| `docs/literature/` | 12-paper literature survey: comparison table, research gap, research questions, benchmarks |
+| `docs/presentation/` | Review 1 presentation (PPTX) |
+| `docs/weekly-log.md` | Session-by-session work log |
+| `reviewer/`, `run_review.py`, `evaluate.py` | Review pipeline, Stages 1-3 (input, Tree-sitter, Semgrep, report) |
+| `rules/` | Our Semgrep rules (version 1 and 2) |
+| `samples/` | Small test repository with 16 known issues |
+| `benchmarks/owasp/` | OWASP Benchmark v1.2 scripts: answer key, scorer, LLM triage (Step 2) |
+| `notebooks/` | Google Colab notebook for Step 2 (LLM on a T4 GPU) |
+| `output/` | Saved results: sample, DVPWA and OWASP Benchmark baseline |
+
 ## Project layout
 
 ```
