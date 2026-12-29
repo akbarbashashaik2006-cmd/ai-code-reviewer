@@ -1,0 +1,10971 @@
+{
+ "cwe_documents": 938,
+ "cheat_sheets": 142,
+ "cheat_sheet_passages": 2991,
+ "test_a": {
+  "tfidf": {
+   "strict": {
+    "queries": 788,
+    "hit@1": 0.189,
+    "hit@3": 0.398,
+    "hit@5": 0.5,
+    "hit@10": 0.603,
+    "mrr@10": 0.316
+   },
+   "related": {
+    "queries": 788,
+    "hit@1": 0.316,
+    "hit@3": 0.537,
+    "hit@5": 0.635,
+    "hit@10": 0.744,
+    "mrr@10": 0.451
+   },
+   "strict_java_only": {
+    "queries": 102,
+    "hit@1": 0.255,
+    "hit@3": 0.441,
+    "hit@5": 0.549,
+    "hit@10": 0.667,
+    "mrr@10": 0.372
+   },
+   "ms_per_query": 0.55
+  },
+  "bm25": {
+   "strict": {
+    "queries": 788,
+    "hit@1": 0.253,
+    "hit@3": 0.471,
+    "hit@5": 0.552,
+    "hit@10": 0.645,
+    "mrr@10": 0.383
+   },
+   "related": {
+    "queries": 788,
+    "hit@1": 0.39,
+    "hit@3": 0.581,
+    "hit@5": 0.666,
+    "hit@10": 0.751,
+    "mrr@10": 0.508
+   },
+   "strict_java_only": {
+    "queries": 102,
+    "hit@1": 0.324,
+    "hit@3": 0.471,
+    "hit@5": 0.588,
+    "hit@10": 0.696,
+    "mrr@10": 0.431
+   },
+   "ms_per_query": 1.61
+  },
+  "lsa": {
+   "strict": {
+    "queries": 788,
+    "hit@1": 0.187,
+    "hit@3": 0.322,
+    "hit@5": 0.459,
+    "hit@10": 0.604,
+    "mrr@10": 0.295
+   },
+   "related": {
+    "queries": 788,
+    "hit@1": 0.306,
+    "hit@3": 0.503,
+    "hit@5": 0.621,
+    "hit@10": 0.736,
+    "mrr@10": 0.431
+   },
+   "strict_java_only": {
+    "queries": 102,
+    "hit@1": 0.235,
+    "hit@3": 0.353,
+    "hit@5": 0.49,
+    "hit@10": 0.618,
+    "mrr@10": 0.332
+   },
+   "ms_per_query": 1.14
+  }
+ },
+ "test_b": {
+  "tfidf": {
+   "queries": 14,
+   "hit@1": 0.643,
+   "hit@3": 0.929,
+   "hit@5": 0.929,
+   "hit@10": 0.929,
+   "mrr@10": 0.786
+  },
+  "bm25": {
+   "queries": 14,
+   "hit@1": 0.643,
+   "hit@3": 0.929,
+   "hit@5": 0.929,
+   "hit@10": 0.929,
+   "mrr@10": 0.75
+  },
+  "lsa": {
+   "queries": 14,
+   "hit@1": 0.5,
+   "hit@3": 0.929,
+   "hit@5": 0.929,
+   "hit@10": 1.0,
+   "mrr@10": 0.711
+  }
+ },
+ "test_b_java_filter": {
+  "tfidf": {
+   "queries": 14,
+   "hit@1": 0.786,
+   "hit@3": 0.929,
+   "hit@5": 1.0,
+   "hit@10": 1.0,
+   "mrr@10": 0.871
+  },
+  "bm25": {
+   "queries": 14,
+   "hit@1": 0.857,
+   "hit@3": 0.929,
+   "hit@5": 1.0,
+   "hit@10": 1.0,
+   "mrr@10": 0.895
+  },
+  "lsa": {
+   "queries": 14,
+   "hit@1": 0.643,
+   "hit@3": 0.929,
+   "hit@5": 1.0,
+   "hit@10": 1.0,
+   "mrr@10": 0.792
+  }
+ },
+ "details_b": {
+  "tfidf": [
+   {
+    "rule": "command-injection-process-builder",
+    "cwe": "CWE-78",
+    "rank": 1,
+    "top3": [
+     "OS Command Injection Defense#Introduction",
+     "OS Command Injection Defense#Argument Injection",
+     "OS Command Injection Defense#Defense option 3: Parameterization in conjunction with Input Validation"
+    ]
+   },
+   {
+    "rule": "cookie-missing-secure-flag",
+    "cwe": "CWE-614",
+    "rank": 2,
+    "top3": [
+     "Nodejs Security#Set cookie flags appropriately",
+     "Session Management#Cookie Name Prefixes",
+     "Django Security#Cookies"
+    ]
+   },
+   {
+    "rule": "des-is-deprecated",
+    "cwe": "CWE-326",
+    "rank": 1,
+    "top3": [
+     "Cryptographic Storage#Algorithms",
+     "Post Quantum Cryptography#Stage 2: Prioritize migration work (2)",
+     "Secrets Management#7.1 Encryption Types to Use"
+    ]
+   },
+   {
+    "rule": "desede-is-deprecated",
+    "cwe": "CWE-326",
+    "rank": 1,
+    "top3": [
+     "Cryptographic Storage#Algorithms",
+     "Web Service Security#Message Confidentiality",
+     "Post Quantum Cryptography#Stage 2: Prioritize migration work (2)"
+    ]
+   },
+   {
+    "rule": "httpservlet-path-traversal",
+    "cwe": "CWE-22",
+    "rank": 1,
+    "top3": [
+     "Path Traversal Prevention#Introduction",
+     "Laravel#Path Traversal",
+     "Symfony#Directory Traversal"
+    ]
+   },
+   {
+    "rule": "jdbc-sqli",
+    "cwe": "CWE-89",
+    "rank": 1,
+    "top3": [
+     "SQL Injection Prevention#Basic SQL injection",
+     "SQL Injection Prevention#SQL injection with Procedure Calls",
+     "Query Parameterization#Using Java built-in feature"
+    ]
+   },
+   {
+    "rule": "no-direct-response-writer",
+    "cwe": "CWE-79",
+    "rank": null,
+    "top3": [
+     "Server Side Template Injection Prevention#Keep output escaping on",
+     "DotNet Security#Cross-site scripting (XSS)",
+     "Django Security#Cross Site Scripting (XSS)"
+    ]
+   },
+   {
+    "rule": "tainted-cmd-from-http-request",
+    "cwe": "CWE-78",
+    "rank": 2,
+    "top3": [
+     "Ruby on Rails#Command Injection",
+     "OS Command Injection Defense#Java",
+     "OS Command Injection Defense#Introduction"
+    ]
+   },
+   {
+    "rule": "tainted-ldapi-from-http-request",
+    "cwe": "CWE-90",
+    "rank": 1,
+    "top3": [
+     "LDAP Injection Prevention#Allow-List Input Validation",
+     "LDAP Injection Prevention#Introduction",
+     "LDAP Injection Prevention#Least Privilege"
+    ]
+   },
+   {
+    "rule": "tainted-sql-from-http-request",
+    "cwe": "CWE-89",
+    "rank": 2,
+    "top3": [
+     "FastAPI Security#Injection Countermeasure",
+     "SQL Injection Prevention#SQL injection with Procedure Calls",
+     "SQL Injection Prevention#Basic SQL injection"
+    ]
+   },
+   {
+    "rule": "tainted-xpath-from-http-request",
+    "cwe": "CWE-643",
+    "rank": 1,
+    "top3": [
+     "XPath Injection Prevention#Introduction",
+     "XML External Entity Prevention#XPath",
+     "XPath Injection Prevention#Java"
+    ]
+   },
+   {
+    "rule": "use-of-md5",
+    "cwe": "CWE-328",
+    "rank": 2,
+    "top3": [
+     "Transport Layer Security#Use Strong Cryptographic Hashing Algorithms",
+     "Password Storage#Post-hashing peppers",
+     "Key Management#Algorithms and Protocols"
+    ]
+   },
+   {
+    "rule": "use-of-sha1",
+    "cwe": "CWE-328",
+    "rank": 1,
+    "top3": [
+     "Password Storage#PBKDF2",
+     "Password Storage#Post-hashing peppers",
+     "Password Storage#Parallel PBKDF2"
+    ]
+   },
+   {
+    "rule": "weak-random",
+    "cwe": "CWE-330",
+    "rank": 1,
+    "top3": [
+     "Cryptographic Storage#Secure Random Number Generation (4)",
+     "Cryptographic Storage#Secure Random Number Generation (7)",
+     "Cryptographic Storage#Key Generation"
+    ]
+   }
+  ],
+  "bm25": [
+   {
+    "rule": "command-injection-process-builder",
+    "cwe": "CWE-78",
+    "rank": 1,
+    "top3": [
+     "OS Command Injection Defense#Introduction",
+     "OS Command Injection Defense#Argument Injection",
+     "Ruby on Rails#Command Injection"
+    ]
+   },
+   {
+    "rule": "cookie-missing-secure-flag",
+    "cwe": "CWE-614",
+    "rank": 3,
+    "top3": [
+     "Nodejs Security#Set cookie flags appropriately",
+     "Django Security#Cookies",
+     "Session Management#Secure Attribute"
+    ]
+   },
+   {
+    "rule": "des-is-deprecated",
+    "cwe": "CWE-326",
+    "rank": 1,
+    "top3": [
+     "Cryptographic Storage#Algorithms",
+     "Post Quantum Cryptography#Stage 2: Prioritize migration work (2)",
+     "Secrets Management#7.1 Encryption Types to Use"
+    ]
+   },
+   {
+    "rule": "desede-is-deprecated",
+    "cwe": "CWE-326",
+    "rank": 1,
+    "top3": [
+     "Cryptographic Storage#Algorithms",
+     "Post Quantum Cryptography#Stage 2: Prioritize migration work (2)",
+     "Cryptographic Storage#Cipher Modes"
+    ]
+   },
+   {
+    "rule": "httpservlet-path-traversal",
+    "cwe": "CWE-22",
+    "rank": 3,
+    "top3": [
+     "Symfony#Directory Traversal",
+     "Laravel#Path Traversal",
+     "Path Traversal Prevention#Introduction"
+    ]
+   },
+   {
+    "rule": "jdbc-sqli",
+    "cwe": "CWE-89",
+    "rank": 1,
+    "top3": [
+     "SQL Injection Prevention#Basic SQL injection",
+     "SQL Injection Prevention#SQL injection with Procedure Calls",
+     "Ruby on Rails#SQL Injection"
+    ]
+   },
+   {
+    "rule": "no-direct-response-writer",
+    "cwe": "CWE-79",
+    "rank": null,
+    "top3": [
+     "Server Side Template Injection Prevention#Keep output escaping on",
+     "Django Security#Cross Site Scripting (XSS)",
+     "Symfony#Cross-Site Scripting (XSS)"
+    ]
+   },
+   {
+    "rule": "tainted-cmd-from-http-request",
+    "cwe": "CWE-78",
+    "rank": 2,
+    "top3": [
+     "Ruby on Rails#Command Injection",
+     "OS Command Injection Defense#Introduction",
+     "OS Command Injection Defense#Java"
+    ]
+   },
+   {
+    "rule": "tainted-ldapi-from-http-request",
+    "cwe": "CWE-90",
+    "rank": 1,
+    "top3": [
+     "LDAP Injection Prevention#Introduction",
+     "LDAP Injection Prevention#Allow-List Input Validation",
+     "LDAP Injection Prevention#Insecure vs Secure Java LDAP Query Construction"
+    ]
+   },
+   {
+    "rule": "tainted-sql-from-http-request",
+    "cwe": "CWE-89",
+    "rank": 1,
+    "top3": [
+     "SQL Injection Prevention#SQL injection with Procedure Calls",
+     "SQL Injection Prevention#Basic SQL injection",
+     "Ruby on Rails#SQL Injection"
+    ]
+   },
+   {
+    "rule": "tainted-xpath-from-http-request",
+    "cwe": "CWE-643",
+    "rank": 1,
+    "top3": [
+     "XPath Injection Prevention#Java",
+     "XML External Entity Prevention#XPath",
+     "XPath Injection Prevention#Introduction"
+    ]
+   },
+   {
+    "rule": "use-of-md5",
+    "cwe": "CWE-328",
+    "rank": 3,
+    "top3": [
+     "Key Management#Algorithms and Protocols",
+     "Transport Layer Security#Use Strong Cryptographic Hashing Algorithms",
+     "Password Storage#Post-hashing peppers"
+    ]
+   },
+   {
+    "rule": "use-of-sha1",
+    "cwe": "CWE-328",
+    "rank": 1,
+    "top3": [
+     "Password Storage#PBKDF2",
+     "Password Storage#Post-hashing peppers",
+     "Password Storage#Parallel PBKDF2"
+    ]
+   },
+   {
+    "rule": "weak-random",
+    "cwe": "CWE-330",
+    "rank": 1,
+    "top3": [
+     "Cryptographic Storage#Secure Random Number Generation (7)",
+     "Cryptographic Storage#Secure Random Number Generation (4)",
+     "Cryptographic Storage#Secure Random Number Generation"
+    ]
+   }
+  ],
+  "lsa": [
+   {
+    "rule": "command-injection-process-builder",
+    "cwe": "CWE-78",
+    "rank": 1,
+    "top3": [
+     "OS Command Injection Defense#Argument Injection",
+     "OS Command Injection Defense#Introduction",
+     "OS Command Injection Defense#Defense option 3: Parameterization in conjunction with Input Validation"
+    ]
+   },
+   {
+    "rule": "cookie-missing-secure-flag",
+    "cwe": "CWE-614",
+    "rank": 3,
+    "top3": [
+     "Nodejs Security#Set cookie flags appropriately",
+     "Django Security#Cookies",
+     "Session Management#Cookie Name Prefixes"
+    ]
+   },
+   {
+    "rule": "des-is-deprecated",
+    "cwe": "CWE-326",
+    "rank": 2,
+    "top3": [
+     "Secrets Management#7.1 Encryption Types to Use",
+     "Cryptographic Storage#Post-Quantum Consideration",
+     "Key Management#Cryptoperiods and Rotation (2)"
+    ]
+   },
+   {
+    "rule": "desede-is-deprecated",
+    "cwe": "CWE-326",
+    "rank": 2,
+    "top3": [
+     "Web Service Security#Message Confidentiality",
+     "Cryptographic Storage#Post-Quantum Consideration",
+     "Secrets Management#7.4 Encryption as a Service (EaaS)"
+    ]
+   },
+   {
+    "rule": "httpservlet-path-traversal",
+    "cwe": "CWE-22",
+    "rank": 2,
+    "top3": [
+     "Symfony#Directory Traversal",
+     "Path Traversal Prevention#Introduction",
+     "Path Traversal Prevention#Symbolic Links and Race Conditions"
+    ]
+   },
+   {
+    "rule": "jdbc-sqli",
+    "cwe": "CWE-89",
+    "rank": 1,
+    "top3": [
+     "SQL Injection Prevention#SQL injection with Procedure Calls",
+     "SQL Injection Prevention#Basic SQL injection",
+     "Query Parameterization#Stored Procedure Examples"
+    ]
+   },
+   {
+    "rule": "no-direct-response-writer",
+    "cwe": "CWE-79",
+    "rank": 8,
+    "top3": [
+     "Server Side Template Injection Prevention#Keep output escaping on",
+     "Django Security#Cross Site Scripting (XSS)",
+     "Symfony#Cross-Site Scripting (XSS)"
+    ]
+   },
+   {
+    "rule": "tainted-cmd-from-http-request",
+    "cwe": "CWE-78",
+    "rank": 1,
+    "top3": [
+     "OS Command Injection Defense#Defense option 2: Escape values added to OS commands specific to each OS",
+     "OS Command Injection Defense#Argument Injection",
+     "OS Command Injection Defense#Introduction"
+    ]
+   },
+   {
+    "rule": "tainted-ldapi-from-http-request",
+    "cwe": "CWE-90",
+    "rank": 1,
+    "top3": [
+     "LDAP Injection Prevention#Introduction",
+     "LDAP Injection Prevention#Allow-List Input Validation",
+     "LDAP Injection Prevention#Insecure vs Secure Java LDAP Query Construction"
+    ]
+   },
+   {
+    "rule": "tainted-sql-from-http-request",
+    "cwe": "CWE-89",
+    "rank": 2,
+    "top3": [
+     "FastAPI Security#Injection Countermeasure",
+     "Query Parameterization#Stored Procedure Examples",
+     "SQL Injection Prevention#Parameterized Queries"
+    ]
+   },
+   {
+    "rule": "tainted-xpath-from-http-request",
+    "cwe": "CWE-643",
+    "rank": 1,
+    "top3": [
+     "XPath Injection Prevention#Introduction",
+     "Abuse Case#A1:2017-Injection",
+     "XPath Injection Prevention#Bind Values to Fixed Expressions"
+    ]
+   },
+   {
+    "rule": "use-of-md5",
+    "cwe": "CWE-328",
+    "rank": 2,
+    "top3": [
+     "Transport Layer Security#Use Strong Cryptographic Hashing Algorithms",
+     "Password Storage#Post-hashing peppers",
+     "Key Management#Algorithms and Protocols"
+    ]
+   },
+   {
+    "rule": "use-of-sha1",
+    "cwe": "CWE-328",
+    "rank": 1,
+    "top3": [
+     "Password Storage#Post-hashing peppers",
+     "Password Storage#Pre-Hashing Passwords with bcrypt",
+     "Password Storage#Password Hashing Algorithms"
+    ]
+   },
+   {
+    "rule": "weak-random",
+    "cwe": "CWE-330",
+    "rank": 1,
+    "top3": [
+     "Cryptographic Storage#Secure Random Number Generation (4)",
+     "Cryptographic Storage#Secure Random Number Generation",
+     "Cryptographic Storage#Key Generation"
+    ]
+   }
+  ]
+ },
+ "details_b_java_filter": {
+  "tfidf": [
+   {
+    "rule": "command-injection-process-builder",
+    "cwe": "CWE-78",
+    "rank": 1,
+    "top3": [
+     "OS Command Injection Defense#Introduction",
+     "OS Command Injection Defense#Argument Injection",
+     "OS Command Injection Defense#Defense option 3: Parameterization in conjunction with Input Validation"
+    ]
+   },
+   {
+    "rule": "cookie-missing-secure-flag",
+    "cwe": "CWE-614",
+    "rank": 1,
+    "top3": [
+     "Session Management#Cookie Name Prefixes",
+     "Session Management#Secure Attribute",
+     "HTTP Headers#Set-Cookie"
+    ]
+   },
+   {
+    "rule": "des-is-deprecated",
+    "cwe": "CWE-326",
+    "rank": 1,
+    "top3": [
+     "Cryptographic Storage#Algorithms",
+     "Post Quantum Cryptography#Stage 2: Prioritize migration work (2)",
+     "Secrets Management#7.1 Encryption Types to Use"
+    ]
+   },
+   {
+    "rule": "desede-is-deprecated",
+    "cwe": "CWE-326",
+    "rank": 1,
+    "top3": [
+     "Cryptographic Storage#Algorithms",
+     "Web Service Security#Message Confidentiality",
+     "Post Quantum Cryptography#Stage 2: Prioritize migration work (2)"
+    ]
+   },
+   {
+    "rule": "httpservlet-path-traversal",
+    "cwe": "CWE-22",
+    "rank": 1,
+    "top3": [
+     "Path Traversal Prevention#Introduction",
+     "Input Validation#File Upload Validation",
+     "File Upload#Filename Safety"
+    ]
+   },
+   {
+    "rule": "jdbc-sqli",
+    "cwe": "CWE-89",
+    "rank": 1,
+    "top3": [
+     "SQL Injection Prevention#Basic SQL injection",
+     "SQL Injection Prevention#SQL injection with Procedure Calls",
+     "Query Parameterization#Using Java built-in feature"
+    ]
+   },
+   {
+    "rule": "no-direct-response-writer",
+    "cwe": "CWE-79",
+    "rank": 5,
+    "top3": [
+     "Server Side Template Injection Prevention#Keep output escaping on",
+     "Web Service Security#Output Encoding",
+     "XSS Filter Evasion#Escaping JavaScript Escapes"
+    ]
+   },
+   {
+    "rule": "tainted-cmd-from-http-request",
+    "cwe": "CWE-78",
+    "rank": 1,
+    "top3": [
+     "OS Command Injection Defense#Java",
+     "OS Command Injection Defense#Introduction",
+     "OS Command Injection Defense#Argument Injection"
+    ]
+   },
+   {
+    "rule": "tainted-ldapi-from-http-request",
+    "cwe": "CWE-90",
+    "rank": 1,
+    "top3": [
+     "LDAP Injection Prevention#Allow-List Input Validation",
+     "LDAP Injection Prevention#Introduction",
+     "LDAP Injection Prevention#Least Privilege"
+    ]
+   },
+   {
+    "rule": "tainted-sql-from-http-request",
+    "cwe": "CWE-89",
+    "rank": 2,
+    "top3": [
+     "FastAPI Security#Injection Countermeasure",
+     "SQL Injection Prevention#SQL injection with Procedure Calls",
+     "SQL Injection Prevention#Basic SQL injection"
+    ]
+   },
+   {
+    "rule": "tainted-xpath-from-http-request",
+    "cwe": "CWE-643",
+    "rank": 1,
+    "top3": [
+     "XPath Injection Prevention#Introduction",
+     "XPath Injection Prevention#Java",
+     "XML External Entity Prevention#XPath"
+    ]
+   },
+   {
+    "rule": "use-of-md5",
+    "cwe": "CWE-328",
+    "rank": 2,
+    "top3": [
+     "Transport Layer Security#Use Strong Cryptographic Hashing Algorithms",
+     "Password Storage#Post-hashing peppers",
+     "Key Management#Algorithms and Protocols"
+    ]
+   },
+   {
+    "rule": "use-of-sha1",
+    "cwe": "CWE-328",
+    "rank": 1,
+    "top3": [
+     "Password Storage#PBKDF2",
+     "Password Storage#Post-hashing peppers",
+     "Password Storage#Parallel PBKDF2"
+    ]
+   },
+   {
+    "rule": "weak-random",
+    "cwe": "CWE-330",
+    "rank": 1,
+    "top3": [
+     "Cryptographic Storage#Secure Random Number Generation (4)",
+     "Cryptographic Storage#Secure Random Number Generation (7)",
+     "Cryptographic Storage#Key Generation"
+    ]
+   }
+  ],
+  "bm25": [
+   {
+    "rule": "command-injection-process-builder",
+    "cwe": "CWE-78",
+    "rank": 1,
+    "top3": [
+     "OS Command Injection Defense#Introduction",
+     "OS Command Injection Defense#Argument Injection",
+     "OS Command Injection Defense#Java"
+    ]
+   },
+   {
+    "rule": "cookie-missing-secure-flag",
+    "cwe": "CWE-614",
+    "rank": 1,
+    "top3": [
+     "Session Management#Cookie Name Prefixes",
+     "Session Management#Secure Attribute",
+     "Session Management#Expire and Max-Age Attributes"
+    ]
+   },
+   {
+    "rule": "des-is-deprecated",
+    "cwe": "CWE-326",
+    "rank": 1,
+    "top3": [
+     "Cryptographic Storage#Algorithms",
+     "Post Quantum Cryptography#Stage 2: Prioritize migration work (2)",
+     "Secrets Management#7.1 Encryption Types to Use"
+    ]
+   },
+   {
+    "rule": "desede-is-deprecated",
+    "cwe": "CWE-326",
+    "rank": 1,
+    "top3": [
+     "Cryptographic Storage#Algorithms",
+     "Post Quantum Cryptography#Stage 2: Prioritize migration work (2)",
+     "Cryptographic Storage#Cipher Modes"
+    ]
+   },
+   {
+    "rule": "httpservlet-path-traversal",
+    "cwe": "CWE-22",
+    "rank": 1,
+    "top3": [
+     "Path Traversal Prevention#Introduction",
+     "File Upload#Filename Safety",
+     "Path Traversal Prevention#Symbolic Links and Race Conditions"
+    ]
+   },
+   {
+    "rule": "jdbc-sqli",
+    "cwe": "CWE-89",
+    "rank": 1,
+    "top3": [
+     "SQL Injection Prevention#Basic SQL injection",
+     "SQL Injection Prevention#SQL injection with Procedure Calls",
+     "Query Parameterization#Using Java built-in feature"
+    ]
+   },
+   {
+    "rule": "no-direct-response-writer",
+    "cwe": "CWE-79",
+    "rank": 5,
+    "top3": [
+     "Server Side Template Injection Prevention#Keep output escaping on",
+     "DOM based XSS Prevention#Introduction",
+     "DOM based XSS Prevention#RULE \\#7 - Fixing DOM Cross-site Scripting Vulnerabilities"
+    ]
+   },
+   {
+    "rule": "tainted-cmd-from-http-request",
+    "cwe": "CWE-78",
+    "rank": 1,
+    "top3": [
+     "OS Command Injection Defense#Java",
+     "OS Command Injection Defense#Introduction",
+     "OS Command Injection Defense#Argument Injection"
+    ]
+   },
+   {
+    "rule": "tainted-ldapi-from-http-request",
+    "cwe": "CWE-90",
+    "rank": 1,
+    "top3": [
+     "LDAP Injection Prevention#Introduction",
+     "LDAP Injection Prevention#Allow-List Input Validation",
+     "LDAP Injection Prevention#Insecure vs Secure Java LDAP Query Construction"
+    ]
+   },
+   {
+    "rule": "tainted-sql-from-http-request",
+    "cwe": "CWE-89",
+    "rank": 1,
+    "top3": [
+     "SQL Injection Prevention#SQL injection with Procedure Calls",
+     "SQL Injection Prevention#Basic SQL injection",
+     "Secure Code Review#Input Validation"
+    ]
+   },
+   {
+    "rule": "tainted-xpath-from-http-request",
+    "cwe": "CWE-643",
+    "rank": 1,
+    "top3": [
+     "XPath Injection Prevention#Java",
+     "XML External Entity Prevention#XPath",
+     "XPath Injection Prevention#Introduction"
+    ]
+   },
+   {
+    "rule": "use-of-md5",
+    "cwe": "CWE-328",
+    "rank": 3,
+    "top3": [
+     "Transport Layer Security#Use Strong Cryptographic Hashing Algorithms",
+     "Key Management#Algorithms and Protocols",
+     "Password Storage#Post-hashing peppers"
+    ]
+   },
+   {
+    "rule": "use-of-sha1",
+    "cwe": "CWE-328",
+    "rank": 1,
+    "top3": [
+     "Password Storage#PBKDF2",
+     "Password Storage#Post-hashing peppers",
+     "Password Storage#Parallel PBKDF2"
+    ]
+   },
+   {
+    "rule": "weak-random",
+    "cwe": "CWE-330",
+    "rank": 1,
+    "top3": [
+     "Cryptographic Storage#Secure Random Number Generation (4)",
+     "Cryptographic Storage#Secure Random Number Generation (7)",
+     "Cryptographic Storage#Secure Random Number Generation"
+    ]
+   }
+  ],
+  "lsa": [
+   {
+    "rule": "command-injection-process-builder",
+    "cwe": "CWE-78",
+    "rank": 1,
+    "top3": [
+     "OS Command Injection Defense#Argument Injection",
+     "OS Command Injection Defense#Introduction",
+     "OS Command Injection Defense#Defense option 3: Parameterization in conjunction with Input Validation"
+    ]
+   },
+   {
+    "rule": "cookie-missing-secure-flag",
+    "cwe": "CWE-614",
+    "rank": 1,
+    "top3": [
+     "Session Management#Cookie Name Prefixes",
+     "Transport Layer Security#Use \"Secure\" Cookies",
+     "Cross-Site Request Forgery Prevention#Using Cookies with Host Prefixes to Identify Origins"
+    ]
+   },
+   {
+    "rule": "des-is-deprecated",
+    "cwe": "CWE-326",
+    "rank": 2,
+    "top3": [
+     "Secrets Management#7.1 Encryption Types to Use",
+     "Cryptographic Storage#Key Lifetimes and Rotation",
+     "Secure Code Review#Cryptography"
+    ]
+   },
+   {
+    "rule": "desede-is-deprecated",
+    "cwe": "CWE-326",
+    "rank": 3,
+    "top3": [
+     "Web Service Security#Message Confidentiality",
+     "Secrets Management#7.1 Encryption Types to Use",
+     "Cryptographic Storage#Algorithms"
+    ]
+   },
+   {
+    "rule": "httpservlet-path-traversal",
+    "cwe": "CWE-22",
+    "rank": 1,
+    "top3": [
+     "Path Traversal Prevention#Introduction",
+     "Path Traversal Prevention#Symbolic Links and Race Conditions",
+     "Path Traversal Prevention#Validate the Resolved Path (2)"
+    ]
+   },
+   {
+    "rule": "jdbc-sqli",
+    "cwe": "CWE-89",
+    "rank": 1,
+    "top3": [
+     "SQL Injection Prevention#SQL injection with Procedure Calls",
+     "SQL Injection Prevention#Basic SQL injection",
+     "Query Parameterization#Using PERL with Database Independent Interface"
+    ]
+   },
+   {
+    "rule": "no-direct-response-writer",
+    "cwe": "CWE-79",
+    "rank": 4,
+    "top3": [
+     "Server Side Template Injection Prevention#Keep output escaping on",
+     "Web Service Security#Output Encoding",
+     "DOM based XSS Prevention#Introduction"
+    ]
+   },
+   {
+    "rule": "tainted-cmd-from-http-request",
+    "cwe": "CWE-78",
+    "rank": 1,
+    "top3": [
+     "OS Command Injection Defense#Argument Injection",
+     "OS Command Injection Defense#Defense option 2: Escape values added to OS commands specific to each OS",
+     "OS Command Injection Defense#Introduction"
+    ]
+   },
+   {
+    "rule": "tainted-ldapi-from-http-request",
+    "cwe": "CWE-90",
+    "rank": 1,
+    "top3": [
+     "LDAP Injection Prevention#Insecure vs Secure Java LDAP Query Construction",
+     "LDAP Injection Prevention#Introduction",
+     "LDAP Injection Prevention#Allow-List Input Validation"
+    ]
+   },
+   {
+    "rule": "tainted-sql-from-http-request",
+    "cwe": "CWE-89",
+    "rank": 2,
+    "top3": [
+     "FastAPI Security#Injection Countermeasure",
+     "Query Parameterization#Stored Procedure Examples",
+     "SQL Injection Prevention#SQL injection with Procedure Calls"
+    ]
+   },
+   {
+    "rule": "tainted-xpath-from-http-request",
+    "cwe": "CWE-643",
+    "rank": 1,
+    "top3": [
+     "XPath Injection Prevention#Introduction",
+     "XPath Injection Prevention#Bind Values to Fixed Expressions",
+     "Abuse Case#A1:2017-Injection"
+    ]
+   },
+   {
+    "rule": "use-of-md5",
+    "cwe": "CWE-328",
+    "rank": 2,
+    "top3": [
+     "Transport Layer Security#Use Strong Cryptographic Hashing Algorithms",
+     "Password Storage#Post-hashing peppers",
+     "Password Storage#Password Hashing Algorithms"
+    ]
+   },
+   {
+    "rule": "use-of-sha1",
+    "cwe": "CWE-328",
+    "rank": 1,
+    "top3": [
+     "Password Storage#Post-hashing peppers",
+     "Password Storage#Pre-Hashing Passwords with bcrypt",
+     "Password Storage#Salting"
+    ]
+   },
+   {
+    "rule": "weak-random",
+    "cwe": "CWE-330",
+    "rank": 1,
+    "top3": [
+     "Cryptographic Storage#Secure Random Number Generation (4)",
+     "Cryptographic Storage#Secure Random Number Generation",
+     "Cryptographic Storage#Key Generation"
+    ]
+   }
+  ]
+ },
+ "misses_a": {
+  "tfidf": [
+   {
+    "rule": "formatted-string-bashoperator",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-480",
+     "CWE-454",
+     "CWE-597"
+    ]
+   },
+   {
+    "rule": "tainted-pickle-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-94",
+     "CWE-134"
+    ]
+   },
+   {
+    "rule": "empty-aes-key",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-326",
+     "CWE-311",
+     "CWE-639"
+    ]
+   },
+   {
+    "rule": "insecure-cipher-mode-ecb",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-1071",
+     "CWE-1069"
+    ]
+   },
+   {
+    "rule": "insufficient-dsa-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-780",
+     "CWE-324",
+     "CWE-321"
+    ]
+   },
+   {
+    "rule": "insufficient-ec-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-639",
+     "CWE-656",
+     "CWE-311"
+    ]
+   },
+   {
+    "rule": "insufficient-rsa-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-780",
+     "CWE-462",
+     "CWE-324"
+    ]
+   },
+   {
+    "rule": "crypto-mode-without-authentication",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-675",
+     "CWE-329",
+     "CWE-5"
+    ]
+   },
+   {
+    "rule": "require-encryption",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-1250",
+     "CWE-609",
+     "CWE-446"
+    ]
+   },
+   {
+    "rule": "extends-custom-expression",
+    "gold": [
+     "CWE-89"
+    ],
+    "top3": [
+     "CWE-917",
+     "CWE-756",
+     "CWE-566"
+    ]
+   },
+   {
+    "rule": "unvalidated-password",
+    "gold": [
+     "CWE-521"
+    ],
+    "top3": [
+     "CWE-620",
+     "CWE-260",
+     "CWE-261"
+    ]
+   },
+   {
+    "rule": "class-extends-safestring",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-623",
+     "CWE-486",
+     "CWE-498"
+    ]
+   },
+   {
+    "rule": "formathtml-fstring-parameter",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-236",
+     "CWE-233"
+    ]
+   },
+   {
+    "rule": "django-using-request-post-after-is-valid",
+    "gold": [
+     "CWE-20"
+    ],
+    "top3": [
+     "CWE-598",
+     "CWE-352",
+     "CWE-108"
+    ]
+   },
+   {
+    "rule": "globals-as-template-context",
+    "gold": [
+     "CWE-96"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-572",
+     "CWE-473"
+    ]
+   },
+   {
+    "rule": "hashids-with-django-secret",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-760",
+     "CWE-759",
+     "CWE-836"
+    ]
+   },
+   {
+    "rule": "globals-misuse-code-execution",
+    "gold": [
+     "CWE-96"
+    ],
+    "top3": [
+     "CWE-473",
+     "CWE-914",
+     "CWE-621"
+    ]
+   },
+   {
+    "rule": "xss-html-email-body",
+    "gold": [
+     "CWE-74"
+    ],
+    "top3": [
+     "CWE-1289",
+     "CWE-79",
+     "CWE-80"
+    ]
+   },
+   {
+    "rule": "xss-send-mail-html-message",
+    "gold": [
+     "CWE-74"
+    ],
+    "top3": [
+     "CWE-79",
+     "CWE-1289",
+     "CWE-692"
+    ]
+   },
+   {
+    "rule": "path-traversal-file-name",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-48",
+     "CWE-44",
+     "CWE-45"
+    ]
+   },
+   {
+    "rule": "path-traversal-join",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-48",
+     "CWE-47",
+     "CWE-36"
+    ]
+   },
+   {
+    "rule": "request-data-fileresponse",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-646",
+     "CWE-598"
+    ]
+   },
+   {
+    "rule": "request-data-write",
+    "gold": [
+     "CWE-93"
+    ],
+    "top3": [
+     "CWE-532",
+     "CWE-941",
+     "CWE-322"
+    ]
+   },
+   {
+    "rule": "tainted-sql-string",
+    "gold": [
+     "CWE-915"
+    ],
+    "top3": [
+     "CWE-566",
+     "CWE-89",
+     "CWE-652"
+    ]
+   },
+   {
+    "rule": "password-empty-string",
+    "gold": [
+     "CWE-521"
+    ],
+    "top3": [
+     "CWE-260",
+     "CWE-261",
+     "CWE-620"
+    ]
+   },
+   {
+    "rule": "use-none-for-password-default",
+    "gold": [
+     "CWE-521"
+    ],
+    "top3": [
+     "CWE-620",
+     "CWE-260",
+     "CWE-261"
+    ]
+   },
+   {
+    "rule": "docker-arbitrary-container-run",
+    "gold": [
+     "CWE-250"
+    ],
+    "top3": [
+     "CWE-572",
+     "CWE-620",
+     "CWE-382"
+    ]
+   },
+   {
+    "rule": "avoid_app_run_with_bad_host",
+    "gold": [
+     "CWE-668"
+    ],
+    "top3": [
+     "CWE-295",
+     "CWE-651",
+     "CWE-297"
+    ]
+   },
+   {
+    "rule": "avoid_using_app_run_directly",
+    "gold": [
+     "CWE-668"
+    ],
+    "top3": [
+     "CWE-572",
+     "CWE-584",
+     "CWE-78"
+    ]
+   },
+   {
+    "rule": "directly-returned-format-string",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-644",
+     "CWE-565"
+    ]
+   },
+   {
+    "rule": "flask-cors-misconfiguration",
+    "gold": [
+     "CWE-942"
+    ],
+    "top3": [
+     "CWE-346",
+     "CWE-13",
+     "CWE-1385"
+    ]
+   },
+   {
+    "rule": "flask-url-for-external-true",
+    "gold": [
+     "CWE-673"
+    ],
+    "top3": [
+     "CWE-918",
+     "CWE-295",
+     "CWE-644"
+    ]
+   },
+   {
+    "rule": "avoid_hardcoded_config_TESTING",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-526",
+     "CWE-456",
+     "CWE-688"
+    ]
+   },
+   {
+    "rule": "avoid_hardcoded_config_SECRET_KEY",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-526",
+     "CWE-456",
+     "CWE-563"
+    ]
+   },
+   {
+    "rule": "avoid_hardcoded_config_ENV",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-563",
+     "CWE-526",
+     "CWE-1126"
+    ]
+   },
+   {
+    "rule": "avoid_hardcoded_config_DEBUG",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-11",
+     "CWE-563",
+     "CWE-1244"
+    ]
+   },
+   {
+    "rule": "host-header-injection-python",
+    "gold": [
+     "CWE-20"
+    ],
+    "top3": [
+     "CWE-918",
+     "CWE-352",
+     "CWE-836"
+    ]
+   },
+   {
+    "rule": "flask-api-method-string-format",
+    "gold": [
+     "CWE-134"
+    ],
+    "top3": [
+     "CWE-1087",
+     "CWE-1090",
+     "CWE-1079"
+    ]
+   },
+   {
+    "rule": "hashids-with-flask-secret",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-760",
+     "CWE-759",
+     "CWE-836"
+    ]
+   },
+   {
+    "rule": "path-traversal-open",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-425",
+     "CWE-599",
+     "CWE-598"
+    ]
+   },
+   {
+    "rule": "tainted-sql-string",
+    "gold": [
+     "CWE-704"
+    ],
+    "top3": [
+     "CWE-566",
+     "CWE-89",
+     "CWE-652"
+    ]
+   },
+   {
+    "rule": "exec-injection",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-608",
+     "CWE-705",
+     "CWE-567"
+    ]
+   },
+   {
+    "rule": "avoid_send_file_without_path_sanitization",
+    "gold": [
+     "CWE-73"
+    ],
+    "top3": [
+     "CWE-538",
+     "CWE-47",
+     "CWE-46"
+    ]
+   },
+   {
+    "rule": "unescaped-template-extension",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-1336",
+     "CWE-112"
+    ]
+   },
+   {
+    "rule": "template-unquoted-attribute-var",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-428",
+     "CWE-917"
+    ]
+   },
+   {
+    "rule": "incorrect-autoescape-disabled",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-692",
+     "CWE-644",
+     "CWE-565"
+    ]
+   },
+   {
+    "rule": "missing-autoescape-disabled",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-692",
+     "CWE-644",
+     "CWE-565"
+    ]
+   },
+   {
+    "rule": "jwt-python-exposed-data",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-541",
+     "CWE-598",
+     "CWE-386"
+    ]
+   },
+   {
+    "rule": "jwt-python-exposed-credentials",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-261",
+     "CWE-260",
+     "CWE-309"
+    ]
+   },
+   {
+    "rule": "jwt-python-none-alg",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-303",
+     "CWE-325",
+     "CWE-757"
+    ]
+   },
+   {
+    "rule": "unverified-jwt-decode",
+    "gold": [
+     "CWE-287"
+    ],
+    "top3": [
+     "CWE-1259",
+     "CWE-520",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "multiprocessing-recv",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-1072",
+     "CWE-614",
+     "CWE-924"
+    ]
+   },
+   {
+    "rule": "dangerous-annotations-usage",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-683",
+     "CWE-111",
+     "CWE-394"
+    ]
+   },
+   {
+    "rule": "dangerous-asyncio-exec-tainted-env-args",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-606",
+     "CWE-835",
+     "CWE-1095"
+    ]
+   },
+   {
+    "rule": "dangerous-asyncio-shell-tainted-env-args",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-685",
+     "CWE-134",
+     "CWE-624"
+    ]
+   },
+   {
+    "rule": "dynamic-urllib-use-detected",
+    "gold": [
+     "CWE-939"
+    ],
+    "top3": [
+     "CWE-627",
+     "CWE-601",
+     "CWE-566"
+    ]
+   },
+   {
+    "rule": "hardcoded-password-default-argument",
+    "gold": [
+     "CWE-798"
+    ],
+    "top3": [
+     "CWE-836",
+     "CWE-260",
+     "CWE-261"
+    ]
+   },
+   {
+    "rule": "httpsconnection-detected",
+    "gold": [
+     "CWE-295"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-599",
+     "CWE-1385"
+    ]
+   },
+   {
+    "rule": "insecure-file-permissions",
+    "gold": [
+     "CWE-276"
+    ],
+    "top3": [
+     "CWE-922",
+     "CWE-9",
+     "CWE-183"
+    ]
+   },
+   {
+    "rule": "use-ftp-tls",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-220",
+     "CWE-1062",
+     "CWE-486"
+    ]
+   },
+   {
+    "rule": "request-session-http-in-with-context",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-598",
+     "CWE-650"
+    ]
+   },
+   {
+    "rule": "request-with-http",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-598",
+     "CWE-406"
+    ]
+   },
+   {
+    "rule": "no-set-ciphers",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-523"
+    ]
+   },
+   {
+    "rule": "insecure-openerdirector-open-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-220",
+     "CWE-924",
+     "CWE-514"
+    ]
+   },
+   {
+    "rule": "insecure-openerdirector-open",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-514",
+     "CWE-924"
+    ]
+   },
+   {
+    "rule": "insecure-request-object-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-220",
+     "CWE-377",
+     "CWE-1072"
+    ]
+   },
+   {
+    "rule": "insecure-request-object",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-650",
+     "CWE-598"
+    ]
+   },
+   {
+    "rule": "insecure-urlopen-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-220",
+     "CWE-270",
+     "CWE-757"
+    ]
+   },
+   {
+    "rule": "insecure-urlopen",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-650",
+     "CWE-598"
+    ]
+   },
+   {
+    "rule": "insecure-urlopener-open-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-220",
+     "CWE-514",
+     "CWE-924"
+    ]
+   },
+   {
+    "rule": "insecure-urlopener-retrieve-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-220",
+     "CWE-514",
+     "CWE-924"
+    ]
+   },
+   {
+    "rule": "insecure-urlopener-retrieve",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-514",
+     "CWE-924"
+    ]
+   },
+   {
+    "rule": "insecure-urlretrieve-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-220",
+     "CWE-270",
+     "CWE-757"
+    ]
+   },
+   {
+    "rule": "insecure-urlretrieve",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-650",
+     "CWE-598"
+    ]
+   },
+   {
+    "rule": "marshal-usage",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-838",
+     "CWE-349"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-836",
+     "CWE-760",
+     "CWE-759"
+    ]
+   },
+   {
+    "rule": "avoid-bind-to-all-interfaces",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-605",
+     "CWE-562",
+     "CWE-1327"
+    ]
+   },
+   {
+    "rule": "non-literal-import",
+    "gold": [
+     "CWE-706"
+    ],
+    "top3": [
+     "CWE-627",
+     "CWE-621",
+     "CWE-1223"
+    ]
+   },
+   {
+    "rule": "paramiko-exec-command",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-523"
+    ]
+   },
+   {
+    "rule": "sha224-hash",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-328",
+     "CWE-477",
+     "CWE-836"
+    ]
+   },
+   {
+    "rule": "ssl-wrap-socket-is-deprecated",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-523",
+     "CWE-599"
+    ]
+   },
+   {
+    "rule": "system-wildcard-detected",
+    "gold": [
+     "CWE-155"
+    ],
+    "top3": [
+     "CWE-56",
+     "CWE-647",
+     "CWE-553"
+    ]
+   },
+   {
+    "rule": "weak-ssl-version",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-523",
+     "CWE-599"
+    ]
+   },
+   {
+    "rule": "dangerous-globals-use",
+    "gold": [
+     "CWE-96"
+    ],
+    "top3": [
+     "CWE-473",
+     "CWE-914",
+     "CWE-1058"
+    ]
+   },
+   {
+    "rule": "avoid-jsonpickle",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-572",
+     "CWE-94"
+    ]
+   },
+   {
+    "rule": "avoid-unsafe-ruamel",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-95",
+     "CWE-572",
+     "CWE-267"
+    ]
+   },
+   {
+    "rule": "avoid-cPickle",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-94",
+     "CWE-134"
+    ]
+   },
+   {
+    "rule": "avoid-dill",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-94",
+     "CWE-134"
+    ]
+   },
+   {
+    "rule": "avoid-shelve",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-94",
+     "CWE-134"
+    ]
+   },
+   {
+    "rule": "insecure-hash-function",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-477",
+     "CWE-328",
+     "CWE-760"
+    ]
+   },
+   {
+    "rule": "insecure-uuid-version",
+    "gold": [
+     "CWE-330"
+    ],
+    "top3": [
+     "CWE-340",
+     "CWE-1241",
+     "CWE-531"
+    ]
+   },
+   {
+    "rule": "unverified-ssl-context",
+    "gold": [
+     "CWE-295"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-523"
+    ]
+   },
+   {
+    "rule": "use-defused-xmlrpc",
+    "gold": [
+     "CWE-776"
+    ],
+    "top3": [
+     "CWE-623",
+     "CWE-242",
+     "CWE-1106"
+    ]
+   },
+   {
+    "rule": "insecure-cipher-algorithm-blowfish",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-303",
+     "CWE-757"
+    ]
+   },
+   {
+    "rule": "insecure-cipher-algorithm-rc2",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-303",
+     "CWE-757"
+    ]
+   },
+   {
+    "rule": "insecure-cipher-algorithm-rc4",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-303",
+     "CWE-757"
+    ]
+   },
+   {
+    "rule": "insufficient-rsa-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-780",
+     "CWE-321",
+     "CWE-639"
+    ]
+   },
+   {
+    "rule": "no-auth-over-http",
+    "gold": [
+     "CWE-523"
+    ],
+    "top3": [
+     "CWE-522",
+     "CWE-614",
+     "CWE-798"
+    ]
+   },
+   {
+    "rule": "twiml-injection",
+    "gold": [
+     "CWE-91"
+    ],
+    "top3": [
+     "CWE-943",
+     "CWE-377",
+     "CWE-167"
+    ]
+   },
+   {
+    "rule": "java-jwt-decode-without-verify",
+    "gold": [
+     "CWE-345"
+    ],
+    "top3": [
+     "CWE-1270",
+     "CWE-1259",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "insecure-resteasy-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-1066",
+     "CWE-579"
+    ]
+   },
+   {
+    "rule": "default-resteasy-provider-abuse",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-1066",
+     "CWE-1070"
+    ]
+   },
+   {
+    "rule": "seam-log-injection",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-186",
+     "CWE-627",
+     "CWE-570"
+    ]
+   },
+   {
+    "rule": "bad-hexa-conversion",
+    "gold": [
+     "CWE-704"
+    ],
+    "top3": [
+     "CWE-135",
+     "CWE-134",
+     "CWE-198"
+    ]
+   },
+   {
+    "rule": "blowfish-insufficient-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-1209",
+     "CWE-1242",
+     "CWE-377"
+    ]
+   },
+   {
+    "rule": "cbc-padding-oracle",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-780",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "command-injection-process-builder",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-214",
+     "CWE-627",
+     "CWE-74"
+    ]
+   },
+   {
+    "rule": "crlf-injection-logs",
+    "gold": [
+     "CWE-93"
+    ],
+    "top3": [
+     "CWE-117",
+     "CWE-114",
+     "CWE-532"
+    ]
+   },
+   {
+    "rule": "ecb-cipher",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-614",
+     "CWE-565"
+    ]
+   },
+   {
+    "rule": "no-null-cipher",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-614",
+     "CWE-1204"
+    ]
+   },
+   {
+    "rule": "defaulthttpclient-is-deprecated",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-1004",
+     "CWE-444",
+     "CWE-1385"
+    ]
+   },
+   {
+    "rule": "unencrypted-socket",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-595",
+     "CWE-577",
+     "CWE-406"
+    ]
+   },
+   {
+    "rule": "use-of-aes-ecb",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-614",
+     "CWE-1204"
+    ]
+   },
+   {
+    "rule": "use-of-default-aes",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-614",
+     "CWE-453"
+    ]
+   },
+   {
+    "rule": "dangerous-groovy-shell",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-627",
+     "CWE-570",
+     "CWE-571"
+    ]
+   },
+   {
+    "rule": "el-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-627",
+     "CWE-570",
+     "CWE-571"
+    ]
+   },
+   {
+    "rule": "java-reverse-shell",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-535",
+     "CWE-553",
+     "CWE-475"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-836",
+     "CWE-760",
+     "CWE-759"
+    ]
+   },
+   {
+    "rule": "tainted-env-from-http-request",
+    "gold": [
+     "CWE-454"
+    ],
+    "top3": [
+     "CWE-88",
+     "CWE-214",
+     "CWE-78"
+    ]
+   },
+   {
+    "rule": "url-rewriting",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-6",
+     "CWE-939",
+     "CWE-601"
+    ]
+   },
+   {
+    "rule": "autoescape-disabled",
+    "gold": [
+     "CWE-150"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-692",
+     "CWE-1098"
+    ]
+   },
+   {
+    "rule": "no-scriptlets",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-917",
+     "CWE-614",
+     "CWE-570"
+    ]
+   },
+   {
+    "rule": "use-escapexml",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-917",
+     "CWE-644",
+     "CWE-647"
+    ]
+   },
+   {
+    "rule": "use-jstl-escaping",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-917",
+     "CWE-570",
+     "CWE-571"
+    ]
+   },
+   {
+    "rule": "do-privileged-use",
+    "gold": [
+     "CWE-269"
+    ],
+    "top3": [
+     "CWE-510",
+     "CWE-648",
+     "CWE-749"
+    ]
+   },
+   {
+    "rule": "cookie-issecure-false",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-81",
+     "CWE-1004"
+    ]
+   },
+   {
+    "rule": "security-constraint-http-method",
+    "gold": [
+     "CWE-863"
+    ],
+    "top3": [
+     "CWE-650",
+     "CWE-618",
+     "CWE-86"
+    ]
+   },
+   {
+    "rule": "spel-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-627",
+     "CWE-570",
+     "CWE-571"
+    ]
+   },
+   {
+    "rule": "spring-actuator-fully-enabled-yaml",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-923",
+     "CWE-437",
+     "CWE-1193"
+    ]
+   },
+   {
+    "rule": "spring-actuator-fully-enabled",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-923",
+     "CWE-437",
+     "CWE-1193"
+    ]
+   },
+   {
+    "rule": "spring-actuator-dangerous-endpoints-enabled-yaml",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-1193",
+     "CWE-1190",
+     "CWE-1326"
+    ]
+   },
+   {
+    "rule": "spring-actuator-dangerous-endpoints-enabled",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-1193",
+     "CWE-1190",
+     "CWE-1326"
+    ]
+   },
+   {
+    "rule": "tainted-file-path",
+    "gold": [
+     "CWE-23"
+    ],
+    "top3": [
+     "CWE-36",
+     "CWE-48",
+     "CWE-47"
+    ]
+   },
+   {
+    "rule": "ajv-allerrors-true",
+    "gold": [
+     "CWE-400"
+    ],
+    "top3": [
+     "CWE-571",
+     "CWE-1325",
+     "CWE-1241"
+    ]
+   },
+   {
+    "rule": "detect-angular-open-redirect",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-698",
+     "CWE-1022",
+     "CWE-601"
+    ]
+   },
+   {
+    "rule": "detect-angular-resource-loading",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-155",
+     "CWE-1127",
+     "CWE-1109"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-css-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-475",
+     "CWE-440",
+     "CWE-454"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-js-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-475",
+     "CWE-440",
+     "CWE-454"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-475",
+     "CWE-440",
+     "CWE-454"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-resourceurl-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-939",
+     "CWE-177",
+     "CWE-475"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-url-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-939",
+     "CWE-177",
+     "CWE-475"
+    ]
+   },
+   {
+    "rule": "detect-angular-translateprovider-translations-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-749",
+     "CWE-618",
+     "CWE-475"
+    ]
+   },
+   {
+    "rule": "detect-replaceall-sanitization",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-838",
+     "CWE-116",
+     "CWE-1289"
+    ]
+   },
+   {
+    "rule": "vm-runincontext-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-1274",
+     "CWE-1087",
+     "CWE-77"
+    ]
+   },
+   {
+    "rule": "insufficient-postmessage-origin-validation",
+    "gold": [
+     "CWE-345"
+    ],
+    "top3": [
+     "CWE-346",
+     "CWE-692",
+     "CWE-565"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-default-name",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-384",
+     "CWE-784",
+     "CWE-614"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-secure",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-453",
+     "CWE-539"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-httponly",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-1004",
+     "CWE-644",
+     "CWE-81"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-domain",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-1275",
+     "CWE-614",
+     "CWE-368"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-path",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-1275",
+     "CWE-352"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-expires",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-613",
+     "CWE-539",
+     "CWE-614"
+    ]
+   },
+   {
+    "rule": "express-jwt-not-revoked",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-299",
+     "CWE-672",
+     "CWE-370"
+    ]
+   },
+   {
+    "rule": "express-path-join-resolve-traversal",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-941",
+     "CWE-36",
+     "CWE-806"
+    ]
+   },
+   {
+    "rule": "express-res-sendfile",
+    "gold": [
+     "CWE-73"
+    ],
+    "top3": [
+     "CWE-36",
+     "CWE-55",
+     "CWE-48"
+    ]
+   },
+   {
+    "rule": "remote-property-injection",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-1321",
+     "CWE-386",
+     "CWE-843"
+    ]
+   },
+   {
+    "rule": "res-render-injection",
+    "gold": [
+     "CWE-706"
+    ],
+    "top3": [
+     "CWE-116",
+     "CWE-434",
+     "CWE-553"
+    ]
+   },
+   {
+    "rule": "template-explicit-unescape",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-692",
+     "CWE-644",
+     "CWE-565"
+    ]
+   },
+   {
+    "rule": "template-explicit-unescape",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-692",
+     "CWE-644",
+     "CWE-1336"
+    ]
+   },
+   {
+    "rule": "express-sandbox-code-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-620",
+     "CWE-283",
+     "CWE-639"
+    ]
+   },
+   {
+    "rule": "express-vm-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-1274",
+     "CWE-620",
+     "CWE-283"
+    ]
+   },
+   {
+    "rule": "express-vm2-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-620",
+     "CWE-283",
+     "CWE-639"
+    ]
+   },
+   {
+    "rule": "require-request",
+    "gold": [
+     "CWE-706"
+    ],
+    "top3": [
+     "CWE-572",
+     "CWE-603",
+     "CWE-836"
+    ]
+   },
+   {
+    "rule": "x-frame-options-misconfiguration",
+    "gold": [
+     "CWE-451"
+    ],
+    "top3": [
+     "CWE-1021",
+     "CWE-644",
+     "CWE-346"
+    ]
+   },
+   {
+    "rule": "grpc-nodejs-insecure-connection",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-1072",
+     "CWE-301",
+     "CWE-924"
+    ]
+   },
+   {
+    "rule": "intercom-settings-user-identifier-without-user-hash",
+    "gold": [
+     "CWE-287"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-647",
+     "CWE-940"
+    ]
+   },
+   {
+    "rule": "jose-exposed-data",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-541",
+     "CWE-194",
+     "CWE-598"
+    ]
+   },
+   {
+    "rule": "jquery-insecure-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-543",
+     "CWE-624",
+     "CWE-598"
+    ]
+   },
+   {
+    "rule": "jwt-exposed-data",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-541",
+     "CWE-194",
+     "CWE-598"
+    ]
+   },
+   {
+    "rule": "detect-non-literal-fs-filename",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-688",
+     "CWE-685",
+     "CWE-686"
+    ]
+   },
+   {
+    "rule": "detect-non-literal-require",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-627",
+     "CWE-688",
+     "CWE-48"
+    ]
+   },
+   {
+    "rule": "hardcoded-hmac-key",
+    "gold": [
+     "CWE-798"
+    ],
+    "top3": [
+     "CWE-526",
+     "CWE-178",
+     "CWE-1278"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-836",
+     "CWE-760",
+     "CWE-759"
+    ]
+   },
+   {
+    "rule": "path-join-resolve-traversal",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-48",
+     "CWE-44",
+     "CWE-45"
+    ]
+   },
+   {
+    "rule": "node-postgres-sqli",
+    "gold": [
+     "CWE-915"
+    ],
+    "top3": [
+     "CWE-564",
+     "CWE-566",
+     "CWE-89"
+    ]
+   },
+   {
+    "rule": "detect-buffer-noassert",
+    "gold": [
+     "CWE-119"
+    ],
+    "top3": [
+     "CWE-788",
+     "CWE-126",
+     "CWE-127"
+    ]
+   },
+   {
+    "rule": "detect-child-process",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-403",
+     "CWE-687",
+     "CWE-1062"
+    ]
+   },
+   {
+    "rule": "detect-eval-with-expression",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-1004",
+     "CWE-692"
+    ]
+   },
+   {
+    "rule": "detect-insecure-websocket",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-1385",
+     "CWE-577",
+     "CWE-605"
+    ]
+   },
+   {
+    "rule": "html-in-template-string",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-838",
+     "CWE-644",
+     "CWE-79"
+    ]
+   },
+   {
+    "rule": "playwright-exposed-chrome-devtools",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-1088",
+     "CWE-756",
+     "CWE-358"
+    ]
+   },
+   {
+    "rule": "sequelize-enforce-tls",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-523",
+     "CWE-593",
+     "CWE-599"
+    ]
+   },
+   {
+    "rule": "sequelize-tls-disabled-cert-validation",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-296",
+     "CWE-599",
+     "CWE-299"
+    ]
+   },
+   {
+    "rule": "sequelize-weak-tls-version",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-1328",
+     "CWE-1112",
+     "CWE-564"
+    ]
+   },
+   {
+    "rule": "unsafe-serialize-javascript",
+    "gold": [
+     "CWE-80"
+    ],
+    "top3": [
+     "CWE-86",
+     "CWE-692",
+     "CWE-1289"
+    ]
+   },
+   {
+    "rule": "shelljs-exec-injection",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-1088",
+     "CWE-620",
+     "CWE-8"
+    ]
+   },
+   {
+    "rule": "aws-cdk-bucket-enforcessl",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-5",
+     "CWE-523",
+     "CWE-593"
+    ]
+   },
+   {
+    "rule": "awscdk-bucket-grantpublicaccessmethod",
+    "gold": [
+     "CWE-306"
+    ],
+    "top3": [
+     "CWE-496",
+     "CWE-767",
+     "CWE-495"
+    ]
+   },
+   {
+    "rule": "awscdk-codebuild-project-public",
+    "gold": [
+     "CWE-306"
+    ],
+    "top3": [
+     "CWE-493",
+     "CWE-1115",
+     "CWE-496"
+    ]
+   },
+   {
+    "rule": "cors-regex-wildcard",
+    "gold": [
+     "CWE-183"
+    ],
+    "top3": [
+     "CWE-543",
+     "CWE-1385",
+     "CWE-368"
+    ]
+   },
+   {
+    "rule": "nestjs-header-cors-any",
+    "gold": [
+     "CWE-183"
+    ],
+    "top3": [
+     "CWE-1385",
+     "CWE-346",
+     "CWE-644"
+    ]
+   },
+   {
+    "rule": "nestjs-header-xss-disabled",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-692",
+     "CWE-85",
+     "CWE-87"
+    ]
+   },
+   {
+    "rule": "react-jwt-decoded-property",
+    "gold": [
+     "CWE-922"
+    ],
+    "top3": [
+     "CWE-1259",
+     "CWE-1270",
+     "CWE-520"
+    ]
+   },
+   {
+    "rule": "react-jwt-in-localstorage",
+    "gold": [
+     "CWE-922"
+    ],
+    "top3": [
+     "CWE-1270",
+     "CWE-315",
+     "CWE-1259"
+    ]
+   },
+   {
+    "rule": "react-insecure-request",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-650",
+     "CWE-598",
+     "CWE-444"
+    ]
+   },
+   {
+    "rule": "handler-assignment-from-multiple-sources",
+    "gold": [
+     "CWE-289"
+    ],
+    "top3": [
+     "CWE-563",
+     "CWE-386",
+     "CWE-348"
+    ]
+   },
+   {
+    "rule": "grpc-client-insecure-connection",
+    "gold": [
+     "CWE-300"
+    ],
+    "top3": [
+     "CWE-523",
+     "CWE-522",
+     "CWE-1072"
+    ]
+   },
+   {
+    "rule": "grpc-server-insecure-connection",
+    "gold": [
+     "CWE-300"
+    ],
+    "top3": [
+     "CWE-523",
+     "CWE-522",
+     "CWE-1391"
+    ]
+   },
+   {
+    "rule": "jwt-go-parse-unverified",
+    "gold": [
+     "CWE-345"
+    ],
+    "top3": [
+     "CWE-347",
+     "CWE-1064",
+     "CWE-103"
+    ]
+   },
+   {
+    "rule": "insecure-module-used",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-1174",
+     "CWE-554",
+     "CWE-12"
+    ]
+   },
+   {
+    "rule": "avoid-ssh-insecure-ignore-host-key",
+    "gold": [
+     "CWE-322"
+    ],
+    "top3": [
+     "CWE-300",
+     "CWE-295",
+     "CWE-348"
+    ]
+   },
+   {
+    "rule": "missing-ssl-minversion",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-439",
+     "CWE-453",
+     "CWE-1240"
+    ]
+   },
+   {
+    "rule": "ssl-v3-is-insecure",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-439",
+     "CWE-377",
+     "CWE-1240"
+    ]
+   },
+   {
+    "rule": "tls-with-insecure-cipher",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-614",
+     "CWE-1240"
+    ]
+   },
+   {
+    "rule": "dangerous-command-write",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-1252",
+     "CWE-77",
+     "CWE-123"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-836",
+     "CWE-760",
+     "CWE-759"
+    ]
+   },
+   {
+    "rule": "avoid-bind-to-all-interfaces",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-1327",
+     "CWE-350",
+     "CWE-291"
+    ]
+   },
+   {
+    "rule": "dynamic-httptrace-clienttrace",
+    "gold": [
+     "CWE-913"
+    ],
+    "top3": [
+     "CWE-1323",
+     "CWE-603",
+     "CWE-627"
+    ]
+   },
+   {
+    "rule": "pprof-debug-exposure",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-647",
+     "CWE-614",
+     "CWE-8"
+    ]
+   },
+   {
+    "rule": "unescaped-data-in-htmlattr",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-838",
+     "CWE-96"
+    ]
+   },
+   {
+    "rule": "unescaped-data-in-js",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-838",
+     "CWE-96"
+    ]
+   },
+   {
+    "rule": "use-tls",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-1385",
+     "CWE-577"
+    ]
+   },
+   {
+    "rule": "reflect-makefunc",
+    "gold": [
+     "CWE-913"
+    ],
+    "top3": [
+     "CWE-486",
+     "CWE-446",
+     "CWE-472"
+    ]
+   },
+   {
+    "rule": "use-of-unsafe-block",
+    "gold": [
+     "CWE-242"
+    ],
+    "top3": [
+     "CWE-123",
+     "CWE-487",
+     "CWE-130"
+    ]
+   },
+   {
+    "rule": "parsing-external-entities-enabled",
+    "gold": [
+     "CWE-611"
+    ],
+    "top3": [
+     "CWE-75",
+     "CWE-624",
+     "CWE-74"
+    ]
+   },
+   {
+    "rule": "bad-tmp-file-creation",
+    "gold": [
+     "CWE-377"
+    ],
+    "top3": [
+     "CWE-379",
+     "CWE-378",
+     "CWE-243"
+    ]
+   },
+   {
+    "rule": "potential-dos-via-decompression-bomb",
+    "gold": [
+     "CWE-400"
+    ],
+    "top3": [
+     "CWE-511",
+     "CWE-922",
+     "CWE-785"
+    ]
+   },
+   {
+    "rule": "filepath-clean-misuse",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-50",
+     "CWE-49",
+     "CWE-51"
+    ]
+   },
+   {
+    "rule": "reverseproxy-director",
+    "gold": [
+     "CWE-115"
+    ],
+    "top3": [
+     "CWE-441",
+     "CWE-113",
+     "CWE-444"
+    ]
+   },
+   {
+    "rule": "shared-url-struct-mutation",
+    "gold": [
+     "CWE-436"
+    ],
+    "top3": [
+     "CWE-820",
+     "CWE-821",
+     "CWE-567"
+    ]
+   },
+   {
+    "rule": "path-traversal-inside-zip-extraction",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-59",
+     "CWE-528",
+     "CWE-552"
+    ]
+   },
+   {
+    "rule": "dangerous-execution",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-1274",
+     "CWE-79",
+     "CWE-644"
+    ]
+   },
+   {
+    "rule": "ruby-jwt-decode-without-verify",
+    "gold": [
+     "CWE-345"
+    ],
+    "top3": [
+     "CWE-1270",
+     "CWE-1259",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "cookie-serialization",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-784",
+     "CWE-356",
+     "CWE-565"
+    ]
+   },
+   {
+    "rule": "dangerous-open",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-77",
+     "CWE-114",
+     "CWE-601"
+    ]
+   },
+   {
+    "rule": "dangerous-open3-pipeline",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-77",
+     "CWE-114",
+     "CWE-1058"
+    ]
+   },
+   {
+    "rule": "dangerous-subshell",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-77",
+     "CWE-114",
+     "CWE-1058"
+    ]
+   },
+   {
+    "rule": "dangerous-syscall",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-647",
+     "CWE-1231"
+    ]
+   },
+   {
+    "rule": "filter-skipping",
+    "gold": [
+     "CWE-1021"
+    ],
+    "top3": [
+     "CWE-1116",
+     "CWE-939",
+     "CWE-1067"
+    ]
+   },
+   {
+    "rule": "force-ssl-false",
+    "gold": [
+     "CWE-311"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-614"
+    ]
+   },
+   {
+    "rule": "hardcoded-http-auth-in-controller",
+    "gold": [
+     "CWE-798"
+    ],
+    "top3": [
+     "CWE-13",
+     "CWE-555",
+     "CWE-260"
+    ]
+   },
+   {
+    "rule": "hardcoded-secret-rsa-passphrase",
+    "gold": [
+     "CWE-798"
+    ],
+    "top3": [
+     "CWE-780",
+     "CWE-13",
+     "CWE-260"
+    ]
+   },
+   {
+    "rule": "insufficient-rsa-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-780",
+     "CWE-324",
+     "CWE-462"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-836",
+     "CWE-760",
+     "CWE-916"
+    ]
+   },
+   {
+    "rule": "bad-send",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-242",
+     "CWE-491",
+     "CWE-486"
+    ]
+   },
+   {
+    "rule": "ssl-mode-no-verify",
+    "gold": [
+     "CWE-295"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-523"
+    ]
+   },
+   {
+    "rule": "avoid-session-manipulation",
+    "gold": [
+     "CWE-276"
+    ],
+    "top3": [
+     "CWE-384",
+     "CWE-613",
+     "CWE-639"
+    ]
+   },
+   {
+    "rule": "avoid-tainted-file-access",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-668",
+     "CWE-289",
+     "CWE-566"
+    ]
+   },
+   {
+    "rule": "detailed-exceptions",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-550",
+     "CWE-248",
+     "CWE-537"
+    ]
+   },
+   {
+    "rule": "avoid-default-routes",
+    "gold": [
+     "CWE-276"
+    ],
+    "top3": [
+     "CWE-572",
+     "CWE-767",
+     "CWE-293"
+    ]
+   },
+   {
+    "rule": "avoid-render-dynamic-path",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-96",
+     "CWE-424"
+    ]
+   },
+   {
+    "rule": "unquoted-attribute",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-428",
+     "CWE-917"
+    ]
+   },
+   {
+    "rule": "check-before-filter",
+    "gold": [
+     "CWE-284"
+    ],
+    "top3": [
+     "CWE-915",
+     "CWE-453",
+     "CWE-1315"
+    ]
+   },
+   {
+    "rule": "check-dynamic-render-local-file-include",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-313",
+     "CWE-598",
+     "CWE-233"
+    ]
+   },
+   {
+    "rule": "check-rails-secret-yaml",
+    "gold": [
+     "CWE-540"
+    ],
+    "top3": [
+     "CWE-563",
+     "CWE-384",
+     "CWE-313"
+    ]
+   },
+   {
+    "rule": "check-rails-session-secret-handling",
+    "gold": [
+     "CWE-540"
+    ],
+    "top3": [
+     "CWE-563",
+     "CWE-384",
+     "CWE-313"
+    ]
+   },
+   {
+    "rule": "check-render-local-file-include",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-313",
+     "CWE-214",
+     "CWE-1336"
+    ]
+   },
+   {
+    "rule": "check-secrets",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-301",
+     "CWE-321",
+     "CWE-287"
+    ]
+   },
+   {
+    "rule": "check-send-file",
+    "gold": [
+     "CWE-73"
+    ],
+    "top3": [
+     "CWE-48",
+     "CWE-44",
+     "CWE-433"
+    ]
+   },
+   {
+    "rule": "check-unsafe-reflection-methods",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-470",
+     "CWE-781",
+     "CWE-1420"
+    ]
+   },
+   {
+    "rule": "check-unsafe-reflection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-470",
+     "CWE-97",
+     "CWE-1088"
+    ]
+   },
+   {
+    "rule": "check-validation-regex",
+    "gold": [
+     "CWE-185"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-1080",
+     "CWE-93"
+    ]
+   },
+   {
+    "rule": "openssl-decrypt-validate",
+    "gold": [
+     "CWE-252"
+    ],
+    "top3": [
+     "CWE-475",
+     "CWE-394",
+     "CWE-570"
+    ]
+   },
+   {
+    "rule": "base-convert-loses-precision",
+    "gold": [
+     "CWE-190"
+    ],
+    "top3": [
+     "CWE-704",
+     "CWE-1270",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "extract-user-data",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-621",
+     "CWE-1004",
+     "CWE-97"
+    ]
+   },
+   {
+    "rule": "exec-use",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-77",
+     "CWE-114",
+     "CWE-344"
+    ]
+   },
+   {
+    "rule": "ftp-use",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-220",
+     "CWE-526",
+     "CWE-260"
+    ]
+   },
+   {
+    "rule": "echoed-request",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-565",
+     "CWE-352"
+    ]
+   },
+   {
+    "rule": "printed-request",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-565",
+     "CWE-352"
+    ]
+   },
+   {
+    "rule": "tainted-callable",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-1088",
+     "CWE-1117",
+     "CWE-1048"
+    ]
+   },
+   {
+    "rule": "tainted-session",
+    "gold": [
+     "CWE-284"
+    ],
+    "top3": [
+     "CWE-639",
+     "CWE-384",
+     "CWE-613"
+    ]
+   },
+   {
+    "rule": "trigger-error",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-211",
+     "CWE-644",
+     "CWE-550"
+    ]
+   },
+   {
+    "rule": "ldap-bind-without-password",
+    "gold": [
+     "CWE-287"
+    ],
+    "top3": [
+     "CWE-90",
+     "CWE-522",
+     "CWE-564"
+    ]
+   },
+   {
+    "rule": "mcrypt-use",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-477"
+    ]
+   },
+   {
+    "rule": "md5-loose-equality",
+    "gold": [
+     "CWE-697"
+    ],
+    "top3": [
+     "CWE-369",
+     "CWE-588",
+     "CWE-476"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-836",
+     "CWE-760",
+     "CWE-759"
+    ]
+   },
+   {
+    "rule": "phpinfo-use",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-209",
+     "CWE-497",
+     "CWE-538"
+    ]
+   },
+   {
+    "rule": "tainted-exec",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-77",
+     "CWE-114",
+     "CWE-88"
+    ]
+   },
+   {
+    "rule": "unlink-use",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-289",
+     "CWE-566",
+     "CWE-668"
+    ]
+   },
+   {
+    "rule": "unserialize-use",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-543",
+     "CWE-130",
+     "CWE-116"
+    ]
+   },
+   {
+    "rule": "laravel-active-debug-code",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-11",
+     "CWE-570",
+     "CWE-526"
+    ]
+   },
+   {
+    "rule": "laravel-api-route-sql-injection",
+    "gold": [
+     "CWE-89"
+    ],
+    "top3": [
+     "CWE-598",
+     "CWE-1046",
+     "CWE-103"
+    ]
+   },
+   {
+    "rule": "laravel-cookie-long-timeout",
+    "gold": [
+     "CWE-1004"
+    ],
+    "top3": [
+     "CWE-13",
+     "CWE-555",
+     "CWE-614"
+    ]
+   },
+   {
+    "rule": "laravel-cookie-null-domain",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-1275",
+     "CWE-475"
+    ]
+   },
+   {
+    "rule": "wp-ajax-no-auth-and-auth-hooks-audit",
+    "gold": [
+     "CWE-285"
+    ],
+    "top3": [
+     "CWE-622",
+     "CWE-756",
+     "CWE-939"
+    ]
+   },
+   {
+    "rule": "wp-authorisation-checks-audit",
+    "gold": [
+     "CWE-285"
+    ],
+    "top3": [
+     "CWE-705",
+     "CWE-331",
+     "CWE-1300"
+    ]
+   },
+   {
+    "rule": "wp-code-execution-audit",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-194",
+     "CWE-134",
+     "CWE-606"
+    ]
+   },
+   {
+    "rule": "wp-csrf-audit",
+    "gold": [
+     "CWE-352"
+    ],
+    "top3": [
+     "CWE-687",
+     "CWE-570",
+     "CWE-374"
+    ]
+   },
+   {
+    "rule": "wp-file-download-audit",
+    "gold": [
+     "CWE-73"
+    ],
+    "top3": [
+     "CWE-194",
+     "CWE-606",
+     "CWE-219"
+    ]
+   },
+   {
+    "rule": "wp-file-manipulation-audit",
+    "gold": [
+     "CWE-22",
+     "CWE-73",
+     "CWE-98"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-1082",
+     "CWE-627"
+    ]
+   },
+   {
+    "rule": "wp-php-object-injection-audit",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-646",
+     "CWE-116",
+     "CWE-915"
+    ]
+   },
+   {
+    "rule": "wp-ssrf-audit",
+    "gold": [
+     "CWE-918"
+    ],
+    "top3": [
+     "CWE-379",
+     "CWE-622",
+     "CWE-242"
+    ]
+   },
+   {
+    "rule": "mvc-missing-antiforgery",
+    "gold": [
+     "CWE-352"
+    ],
+    "top3": [
+     "CWE-1275",
+     "CWE-650",
+     "CWE-103"
+    ]
+   },
+   {
+    "rule": "net-webconfig-trace-enabled",
+    "gold": [
+     "CWE-1323"
+    ],
+    "top3": [
+     "CWE-531",
+     "CWE-532",
+     "CWE-210"
+    ]
+   },
+   {
+    "rule": "razor-template-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-598",
+     "CWE-648",
+     "CWE-639"
+    ]
+   },
+   {
+    "rule": "use_deprecated_cipher_algorithm",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-303",
+     "CWE-757",
+     "CWE-325"
+    ]
+   },
+   {
+    "rule": "use_ecb_mode",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-486",
+     "CWE-1258"
+    ]
+   },
+   {
+    "rule": "correctness-sslcertificatetrust-handshake-no-trust",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-402",
+     "CWE-529",
+     "CWE-348"
+    ]
+   },
+   {
+    "rule": "jwt-tokenvalidationparameters-no-expiry-validation",
+    "gold": [
+     "CWE-613"
+    ],
+    "top3": [
+     "CWE-1270",
+     "CWE-1259",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "X509-subject-name-validation",
+    "gold": [
+     "CWE-295"
+    ],
+    "top3": [
+     "CWE-572",
+     "CWE-568",
+     "CWE-246"
+    ]
+   },
+   {
+    "rule": "unsafe-path-combine",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-48",
+     "CWE-44",
+     "CWE-45"
+    ]
+   },
+   {
+    "rule": "http-listener-wildcard-bindings",
+    "gold": [
+     "CWE-706"
+    ],
+    "top3": [
+     "CWE-56",
+     "CWE-155",
+     "CWE-406"
+    ]
+   },
+   {
+    "rule": "insecure-binaryformatter-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-349",
+     "CWE-377",
+     "CWE-318"
+    ]
+   },
+   {
+    "rule": "data-contract-resolver",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-239",
+     "CWE-791",
+     "CWE-351"
+    ]
+   },
+   {
+    "rule": "insecure-fastjson-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-219",
+     "CWE-496",
+     "CWE-433"
+    ]
+   },
+   {
+    "rule": "insecure-typefilterlevel-full",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-1174",
+     "CWE-554",
+     "CWE-520"
+    ]
+   },
+   {
+    "rule": "insecure-javascriptserializer-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-603",
+     "CWE-98",
+     "CWE-520"
+    ]
+   },
+   {
+    "rule": "insecure-losformatter-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-349",
+     "CWE-377",
+     "CWE-453"
+    ]
+   },
+   {
+    "rule": "insecure-netdatacontract-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-1174",
+     "CWE-520",
+     "CWE-554"
+    ]
+   },
+   {
+    "rule": "insecure-newtonsoft-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-756",
+     "CWE-267",
+     "CWE-499"
+    ]
+   },
+   {
+    "rule": "insecure-soapformatter-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-827",
+     "CWE-349",
+     "CWE-377"
+    ]
+   },
+   {
+    "rule": "missing-hsts-header",
+    "gold": [
+     "CWE-346"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-1004",
+     "CWE-444"
+    ]
+   },
+   {
+    "rule": "regular-expression-dos-infinite-timeout",
+    "gold": [
+     "CWE-1333"
+    ],
+    "top3": [
+     "CWE-1088",
+     "CWE-614",
+     "CWE-307"
+    ]
+   },
+   {
+    "rule": "path-traversal-fromfile",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-48",
+     "CWE-44",
+     "CWE-45"
+    ]
+   },
+   {
+    "rule": "scalac-debug",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-11",
+     "CWE-1258",
+     "CWE-1291"
+    ]
+   },
+   {
+    "rule": "build-gradle-password-hardcoded",
+    "gold": [
+     "CWE-798"
+    ],
+    "top3": [
+     "CWE-1051",
+     "CWE-547",
+     "CWE-455"
+    ]
+   },
+   {
+    "rule": "defaulthttpclient-is-deprecated",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-1004",
+     "CWE-444",
+     "CWE-1385"
+    ]
+   },
+   {
+    "rule": "unencrypted-socket",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-406",
+     "CWE-577",
+     "CWE-595"
+    ]
+   },
+   {
+    "rule": "info-leak-on-non-formated-string",
+    "gold": [
+     "CWE-532"
+    ],
+    "top3": [
+     "CWE-402",
+     "CWE-134",
+     "CWE-456"
+    ]
+   },
+   {
+    "rule": "insecure-use-gets-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-242",
+     "CWE-788",
+     "CWE-468"
+    ]
+   },
+   {
+    "rule": "insecure-use-scanf-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-788",
+     "CWE-126",
+     "CWE-127"
+    ]
+   },
+   {
+    "rule": "insecure-use-strcat-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-193",
+     "CWE-680",
+     "CWE-788"
+    ]
+   },
+   {
+    "rule": "insecure-use-string-copy-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-193",
+     "CWE-119",
+     "CWE-787"
+    ]
+   },
+   {
+    "rule": "insecure-use-strtok-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-687",
+     "CWE-767",
+     "CWE-788"
+    ]
+   }
+  ],
+  "bm25": [
+   {
+    "rule": "formatted-string-bashoperator",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-473",
+     "CWE-454",
+     "CWE-134"
+    ]
+   },
+   {
+    "rule": "tainted-pickle-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-94",
+     "CWE-641"
+    ]
+   },
+   {
+    "rule": "empty-aes-key",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-311",
+     "CWE-326",
+     "CWE-1240"
+    ]
+   },
+   {
+    "rule": "insecure-cipher-mode-ecb",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-1334",
+     "CWE-1276"
+    ]
+   },
+   {
+    "rule": "insufficient-dsa-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-324",
+     "CWE-639",
+     "CWE-1291"
+    ]
+   },
+   {
+    "rule": "insufficient-ec-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-1240",
+     "CWE-656",
+     "CWE-639"
+    ]
+   },
+   {
+    "rule": "insufficient-rsa-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-1240",
+     "CWE-462",
+     "CWE-324"
+    ]
+   },
+   {
+    "rule": "crypto-mode-without-authentication",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-1313",
+     "CWE-1254"
+    ]
+   },
+   {
+    "rule": "require-encryption",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-636",
+     "CWE-446",
+     "CWE-1250"
+    ]
+   },
+   {
+    "rule": "class-extends-safestring",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-623",
+     "CWE-707",
+     "CWE-212"
+    ]
+   },
+   {
+    "rule": "template-blocktranslate-no-escape",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-492",
+     "CWE-681"
+    ]
+   },
+   {
+    "rule": "django-using-request-post-after-is-valid",
+    "gold": [
+     "CWE-20"
+    ],
+    "top3": [
+     "CWE-352",
+     "CWE-598",
+     "CWE-650"
+    ]
+   },
+   {
+    "rule": "globals-as-template-context",
+    "gold": [
+     "CWE-96"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-838",
+     "CWE-473"
+    ]
+   },
+   {
+    "rule": "hashids-with-django-secret",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-760",
+     "CWE-759",
+     "CWE-301"
+    ]
+   },
+   {
+    "rule": "globals-misuse-code-execution",
+    "gold": [
+     "CWE-96"
+    ],
+    "top3": [
+     "CWE-621",
+     "CWE-473",
+     "CWE-914"
+    ]
+   },
+   {
+    "rule": "xss-html-email-body",
+    "gold": [
+     "CWE-74"
+    ],
+    "top3": [
+     "CWE-79",
+     "CWE-80",
+     "CWE-1289"
+    ]
+   },
+   {
+    "rule": "xss-send-mail-html-message",
+    "gold": [
+     "CWE-74"
+    ],
+    "top3": [
+     "CWE-79",
+     "CWE-1289",
+     "CWE-838"
+    ]
+   },
+   {
+    "rule": "request-data-fileresponse",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-646",
+     "CWE-352"
+    ]
+   },
+   {
+    "rule": "request-data-write",
+    "gold": [
+     "CWE-93"
+    ],
+    "top3": [
+     "CWE-941",
+     "CWE-322",
+     "CWE-799"
+    ]
+   },
+   {
+    "rule": "tainted-sql-string",
+    "gold": [
+     "CWE-915"
+    ],
+    "top3": [
+     "CWE-89",
+     "CWE-566",
+     "CWE-564"
+    ]
+   },
+   {
+    "rule": "locals-as-template-context",
+    "gold": [
+     "CWE-96"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-838",
+     "CWE-572"
+    ]
+   },
+   {
+    "rule": "docker-arbitrary-container-run",
+    "gold": [
+     "CWE-250"
+    ],
+    "top3": [
+     "CWE-382",
+     "CWE-520",
+     "CWE-572"
+    ]
+   },
+   {
+    "rule": "avoid_app_run_with_bad_host",
+    "gold": [
+     "CWE-668"
+    ],
+    "top3": [
+     "CWE-651",
+     "CWE-295",
+     "CWE-297"
+    ]
+   },
+   {
+    "rule": "avoid_using_app_run_directly",
+    "gold": [
+     "CWE-668"
+    ],
+    "top3": [
+     "CWE-494",
+     "CWE-805",
+     "CWE-78"
+    ]
+   },
+   {
+    "rule": "directly-returned-format-string",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-692",
+     "CWE-644"
+    ]
+   },
+   {
+    "rule": "flask-cors-misconfiguration",
+    "gold": [
+     "CWE-942"
+    ],
+    "top3": [
+     "CWE-1385",
+     "CWE-940",
+     "CWE-13"
+    ]
+   },
+   {
+    "rule": "flask-url-for-external-true",
+    "gold": [
+     "CWE-673"
+    ],
+    "top3": [
+     "CWE-85",
+     "CWE-83",
+     "CWE-87"
+    ]
+   },
+   {
+    "rule": "avoid_hardcoded_config_TESTING",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-526",
+     "CWE-688",
+     "CWE-456"
+    ]
+   },
+   {
+    "rule": "avoid_hardcoded_config_SECRET_KEY",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-526",
+     "CWE-456",
+     "CWE-639"
+    ]
+   },
+   {
+    "rule": "avoid_hardcoded_config_ENV",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-526",
+     "CWE-688",
+     "CWE-493"
+    ]
+   },
+   {
+    "rule": "avoid_hardcoded_config_DEBUG",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-11",
+     "CWE-1234",
+     "CWE-526"
+    ]
+   },
+   {
+    "rule": "host-header-injection-python",
+    "gold": [
+     "CWE-20"
+    ],
+    "top3": [
+     "CWE-918",
+     "CWE-352",
+     "CWE-85"
+    ]
+   },
+   {
+    "rule": "render-template-string",
+    "gold": [
+     "CWE-96"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-565",
+     "CWE-644"
+    ]
+   },
+   {
+    "rule": "flask-api-method-string-format",
+    "gold": [
+     "CWE-134"
+    ],
+    "top3": [
+     "CWE-749",
+     "CWE-1087",
+     "CWE-491"
+    ]
+   },
+   {
+    "rule": "hashids-with-flask-secret",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-760",
+     "CWE-759",
+     "CWE-301"
+    ]
+   },
+   {
+    "rule": "path-traversal-open",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-425",
+     "CWE-352",
+     "CWE-441"
+    ]
+   },
+   {
+    "rule": "tainted-sql-string",
+    "gold": [
+     "CWE-704"
+    ],
+    "top3": [
+     "CWE-89",
+     "CWE-566",
+     "CWE-564"
+    ]
+   },
+   {
+    "rule": "exec-injection",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-608",
+     "CWE-94",
+     "CWE-89"
+    ]
+   },
+   {
+    "rule": "avoid_send_file_without_path_sanitization",
+    "gold": [
+     "CWE-73"
+    ],
+    "top3": [
+     "CWE-42",
+     "CWE-46",
+     "CWE-47"
+    ]
+   },
+   {
+    "rule": "unescaped-template-extension",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-434",
+     "CWE-112"
+    ]
+   },
+   {
+    "rule": "template-unquoted-attribute-var",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-917",
+     "CWE-428"
+    ]
+   },
+   {
+    "rule": "incorrect-autoescape-disabled",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-692",
+     "CWE-942"
+    ]
+   },
+   {
+    "rule": "missing-autoescape-disabled",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-692",
+     "CWE-942"
+    ]
+   },
+   {
+    "rule": "jwt-python-exposed-data",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-8",
+     "CWE-598",
+     "CWE-244"
+    ]
+   },
+   {
+    "rule": "jwt-python-exposed-credentials",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-309",
+     "CWE-261",
+     "CWE-257"
+    ]
+   },
+   {
+    "rule": "unverified-jwt-decode",
+    "gold": [
+     "CWE-287"
+    ],
+    "top3": [
+     "CWE-1259",
+     "CWE-1255",
+     "CWE-520"
+    ]
+   },
+   {
+    "rule": "multiprocessing-recv",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-1072",
+     "CWE-924",
+     "CWE-593"
+    ]
+   },
+   {
+    "rule": "dangerous-annotations-usage",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-683",
+     "CWE-111",
+     "CWE-195"
+    ]
+   },
+   {
+    "rule": "dangerous-asyncio-exec-tainted-env-args",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-606",
+     "CWE-564",
+     "CWE-89"
+    ]
+   },
+   {
+    "rule": "dangerous-asyncio-shell-tainted-env-args",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-564",
+     "CWE-134",
+     "CWE-624"
+    ]
+   },
+   {
+    "rule": "dynamic-urllib-use-detected",
+    "gold": [
+     "CWE-939"
+    ],
+    "top3": [
+     "CWE-627",
+     "CWE-564",
+     "CWE-601"
+    ]
+   },
+   {
+    "rule": "httpsconnection-detected",
+    "gold": [
+     "CWE-295"
+    ],
+    "top3": [
+     "CWE-1385",
+     "CWE-444",
+     "CWE-95"
+    ]
+   },
+   {
+    "rule": "insecure-file-permissions",
+    "gold": [
+     "CWE-276"
+    ],
+    "top3": [
+     "CWE-1257",
+     "CWE-927",
+     "CWE-64"
+    ]
+   },
+   {
+    "rule": "use-ftp-tls",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-220",
+     "CWE-526",
+     "CWE-498"
+    ]
+   },
+   {
+    "rule": "request-session-http-in-with-context",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-113",
+     "CWE-444"
+    ]
+   },
+   {
+    "rule": "request-with-http",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-598",
+     "CWE-406",
+     "CWE-614"
+    ]
+   },
+   {
+    "rule": "no-set-ciphers",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-523"
+    ]
+   },
+   {
+    "rule": "insecure-openerdirector-open-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-924",
+     "CWE-306",
+     "CWE-526"
+    ]
+   },
+   {
+    "rule": "insecure-request-object-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-757",
+     "CWE-425",
+     "CWE-940"
+    ]
+   },
+   {
+    "rule": "insecure-request-object",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-1275",
+     "CWE-444",
+     "CWE-650"
+    ]
+   },
+   {
+    "rule": "insecure-urlopen-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-757",
+     "CWE-270",
+     "CWE-838"
+    ]
+   },
+   {
+    "rule": "insecure-urlopen",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-113",
+     "CWE-650"
+    ]
+   },
+   {
+    "rule": "insecure-urlopener-open-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-757",
+     "CWE-514",
+     "CWE-924"
+    ]
+   },
+   {
+    "rule": "insecure-urlretrieve-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-757",
+     "CWE-220",
+     "CWE-270"
+    ]
+   },
+   {
+    "rule": "insecure-urlretrieve",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-113",
+     "CWE-650"
+    ]
+   },
+   {
+    "rule": "marshal-usage",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-838",
+     "CWE-114"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-760",
+     "CWE-916",
+     "CWE-759"
+    ]
+   },
+   {
+    "rule": "avoid-bind-to-all-interfaces",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-605",
+     "CWE-526",
+     "CWE-562"
+    ]
+   },
+   {
+    "rule": "non-literal-import",
+    "gold": [
+     "CWE-706"
+    ],
+    "top3": [
+     "CWE-621",
+     "CWE-1223",
+     "CWE-627"
+    ]
+   },
+   {
+    "rule": "paramiko-exec-command",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-523"
+    ]
+   },
+   {
+    "rule": "sha224-hash",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-328",
+     "CWE-760",
+     "CWE-477"
+    ]
+   },
+   {
+    "rule": "ssl-wrap-socket-is-deprecated",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-577",
+     "CWE-1385"
+    ]
+   },
+   {
+    "rule": "system-wildcard-detected",
+    "gold": [
+     "CWE-155"
+    ],
+    "top3": [
+     "CWE-647",
+     "CWE-56",
+     "CWE-553"
+    ]
+   },
+   {
+    "rule": "weak-ssl-version",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-523",
+     "CWE-599"
+    ]
+   },
+   {
+    "rule": "dangerous-globals-use",
+    "gold": [
+     "CWE-96"
+    ],
+    "top3": [
+     "CWE-473",
+     "CWE-914",
+     "CWE-621"
+    ]
+   },
+   {
+    "rule": "avoid-jsonpickle",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-94",
+     "CWE-78"
+    ]
+   },
+   {
+    "rule": "avoid-unsafe-ruamel",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-95",
+     "CWE-267",
+     "CWE-1321"
+    ]
+   },
+   {
+    "rule": "avoid-cPickle",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-94",
+     "CWE-641"
+    ]
+   },
+   {
+    "rule": "avoid-dill",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-94",
+     "CWE-641"
+    ]
+   },
+   {
+    "rule": "avoid-shelve",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-94",
+     "CWE-641"
+    ]
+   },
+   {
+    "rule": "insecure-hash-function",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-328",
+     "CWE-477",
+     "CWE-760"
+    ]
+   },
+   {
+    "rule": "insecure-uuid-version",
+    "gold": [
+     "CWE-330"
+    ],
+    "top3": [
+     "CWE-1241",
+     "CWE-343",
+     "CWE-338"
+    ]
+   },
+   {
+    "rule": "unverified-ssl-context",
+    "gold": [
+     "CWE-295"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-523"
+    ]
+   },
+   {
+    "rule": "use-defused-xmlrpc",
+    "gold": [
+     "CWE-776"
+    ],
+    "top3": [
+     "CWE-242",
+     "CWE-623",
+     "CWE-1106"
+    ]
+   },
+   {
+    "rule": "insufficient-rsa-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-639",
+     "CWE-369"
+    ]
+   },
+   {
+    "rule": "mongo-client-bad-auth",
+    "gold": [
+     "CWE-477"
+    ],
+    "top3": [
+     "CWE-589",
+     "CWE-614",
+     "CWE-448"
+    ]
+   },
+   {
+    "rule": "disabled-cert-validation",
+    "gold": [
+     "CWE-295"
+    ],
+    "top3": [
+     "CWE-300",
+     "CWE-453",
+     "CWE-291"
+    ]
+   },
+   {
+    "rule": "no-auth-over-http",
+    "gold": [
+     "CWE-523"
+    ],
+    "top3": [
+     "CWE-798",
+     "CWE-522",
+     "CWE-1273"
+    ]
+   },
+   {
+    "rule": "twiml-injection",
+    "gold": [
+     "CWE-91"
+    ],
+    "top3": [
+     "CWE-943",
+     "CWE-564",
+     "CWE-374"
+    ]
+   },
+   {
+    "rule": "java-jwt-decode-without-verify",
+    "gold": [
+     "CWE-345"
+    ],
+    "top3": [
+     "CWE-1259",
+     "CWE-1270",
+     "CWE-1255"
+    ]
+   },
+   {
+    "rule": "insecure-resteasy-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-1066",
+     "CWE-579"
+    ]
+   },
+   {
+    "rule": "default-resteasy-provider-abuse",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-444",
+     "CWE-1066"
+    ]
+   },
+   {
+    "rule": "seam-log-injection",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-186",
+     "CWE-917",
+     "CWE-185"
+    ]
+   },
+   {
+    "rule": "bad-hexa-conversion",
+    "gold": [
+     "CWE-704"
+    ],
+    "top3": [
+     "CWE-135",
+     "CWE-626",
+     "CWE-1254"
+    ]
+   },
+   {
+    "rule": "blowfish-insufficient-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-1209",
+     "CWE-1242",
+     "CWE-515"
+    ]
+   },
+   {
+    "rule": "cbc-padding-oracle",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-649",
+     "CWE-780"
+    ]
+   },
+   {
+    "rule": "crlf-injection-logs",
+    "gold": [
+     "CWE-93"
+    ],
+    "top3": [
+     "CWE-117",
+     "CWE-114",
+     "CWE-112"
+    ]
+   },
+   {
+    "rule": "ecb-cipher",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-649",
+     "CWE-1334"
+    ]
+   },
+   {
+    "rule": "avoid-implementing-custom-digests",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-328",
+     "CWE-924",
+     "CWE-246"
+    ]
+   },
+   {
+    "rule": "defaulthttpclient-is-deprecated",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-1004",
+     "CWE-1385",
+     "CWE-444"
+    ]
+   },
+   {
+    "rule": "use-of-default-aes",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-1204",
+     "CWE-453"
+    ]
+   },
+   {
+    "rule": "dangerous-groovy-shell",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-627",
+     "CWE-186",
+     "CWE-342"
+    ]
+   },
+   {
+    "rule": "el-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-627",
+     "CWE-186",
+     "CWE-342"
+    ]
+   },
+   {
+    "rule": "java-reverse-shell",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-535",
+     "CWE-553",
+     "CWE-1278"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-760",
+     "CWE-916",
+     "CWE-759"
+    ]
+   },
+   {
+    "rule": "tainted-env-from-http-request",
+    "gold": [
+     "CWE-454"
+    ],
+    "top3": [
+     "CWE-88",
+     "CWE-78",
+     "CWE-214"
+    ]
+   },
+   {
+    "rule": "url-rewriting",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-939",
+     "CWE-6",
+     "CWE-601"
+    ]
+   },
+   {
+    "rule": "autoescape-disabled",
+    "gold": [
+     "CWE-150"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-79",
+     "CWE-692"
+    ]
+   },
+   {
+    "rule": "no-scriptlets",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-917",
+     "CWE-186",
+     "CWE-430"
+    ]
+   },
+   {
+    "rule": "use-escapexml",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-917",
+     "CWE-644",
+     "CWE-942"
+    ]
+   },
+   {
+    "rule": "use-jstl-escaping",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-917",
+     "CWE-644",
+     "CWE-186"
+    ]
+   },
+   {
+    "rule": "do-privileged-use",
+    "gold": [
+     "CWE-269"
+    ],
+    "top3": [
+     "CWE-648",
+     "CWE-510",
+     "CWE-749"
+    ]
+   },
+   {
+    "rule": "cookie-issecure-false",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-81",
+     "CWE-1275"
+    ]
+   },
+   {
+    "rule": "security-constraint-http-method",
+    "gold": [
+     "CWE-863"
+    ],
+    "top3": [
+     "CWE-650",
+     "CWE-1275",
+     "CWE-85"
+    ]
+   },
+   {
+    "rule": "spel-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-627",
+     "CWE-186",
+     "CWE-342"
+    ]
+   },
+   {
+    "rule": "spring-actuator-fully-enabled-yaml",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-923",
+     "CWE-1193",
+     "CWE-437"
+    ]
+   },
+   {
+    "rule": "spring-actuator-fully-enabled",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-923",
+     "CWE-1193",
+     "CWE-437"
+    ]
+   },
+   {
+    "rule": "spring-actuator-dangerous-endpoints-enabled-yaml",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-1193",
+     "CWE-1190",
+     "CWE-11"
+    ]
+   },
+   {
+    "rule": "spring-actuator-dangerous-endpoints-enabled",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-1193",
+     "CWE-1190",
+     "CWE-11"
+    ]
+   },
+   {
+    "rule": "tainted-file-path",
+    "gold": [
+     "CWE-23"
+    ],
+    "top3": [
+     "CWE-22",
+     "CWE-427",
+     "CWE-36"
+    ]
+   },
+   {
+    "rule": "ajv-allerrors-true",
+    "gold": [
+     "CWE-400"
+    ],
+    "top3": [
+     "CWE-768",
+     "CWE-1325",
+     "CWE-1241"
+    ]
+   },
+   {
+    "rule": "detect-angular-open-redirect",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1022",
+     "CWE-601",
+     "CWE-698"
+    ]
+   },
+   {
+    "rule": "detect-angular-resource-loading",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1127",
+     "CWE-1109",
+     "CWE-1104"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-css-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1326",
+     "CWE-296",
+     "CWE-749"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-js-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1326",
+     "CWE-296",
+     "CWE-749"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1326",
+     "CWE-296",
+     "CWE-749"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-resourceurl-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-939",
+     "CWE-296",
+     "CWE-601"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-url-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-939",
+     "CWE-601",
+     "CWE-177"
+    ]
+   },
+   {
+    "rule": "detect-angular-translateprovider-translations-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-749",
+     "CWE-618",
+     "CWE-781"
+    ]
+   },
+   {
+    "rule": "insufficient-postmessage-origin-validation",
+    "gold": [
+     "CWE-345"
+    ],
+    "top3": [
+     "CWE-1385",
+     "CWE-692",
+     "CWE-565"
+    ]
+   },
+   {
+    "rule": "wildcard-postmessage-configuration",
+    "gold": [
+     "CWE-345"
+    ],
+    "top3": [
+     "CWE-1022",
+     "CWE-1385",
+     "CWE-406"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-default-name",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-384",
+     "CWE-82",
+     "CWE-86"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-secure",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-82",
+     "CWE-86"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-httponly",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-1004",
+     "CWE-81",
+     "CWE-644"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-domain",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-1275",
+     "CWE-942",
+     "CWE-368"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-path",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-1275",
+     "CWE-352",
+     "CWE-614"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-expires",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-613",
+     "CWE-539",
+     "CWE-614"
+    ]
+   },
+   {
+    "rule": "express-jwt-not-revoked",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-1255",
+     "CWE-299",
+     "CWE-370"
+    ]
+   },
+   {
+    "rule": "express-path-join-resolve-traversal",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-941",
+     "CWE-806",
+     "CWE-1302"
+    ]
+   },
+   {
+    "rule": "express-res-sendfile",
+    "gold": [
+     "CWE-73"
+    ],
+    "top3": [
+     "CWE-36",
+     "CWE-55",
+     "CWE-22"
+    ]
+   },
+   {
+    "rule": "remote-property-injection",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-1321",
+     "CWE-843",
+     "CWE-915"
+    ]
+   },
+   {
+    "rule": "res-render-injection",
+    "gold": [
+     "CWE-706"
+    ],
+    "top3": [
+     "CWE-116",
+     "CWE-639",
+     "CWE-79"
+    ]
+   },
+   {
+    "rule": "express-sandbox-code-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-620",
+     "CWE-283",
+     "CWE-1422"
+    ]
+   },
+   {
+    "rule": "express-vm-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-1274",
+     "CWE-620",
+     "CWE-283"
+    ]
+   },
+   {
+    "rule": "express-vm2-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-620",
+     "CWE-283",
+     "CWE-639"
+    ]
+   },
+   {
+    "rule": "require-request",
+    "gold": [
+     "CWE-706"
+    ],
+    "top3": [
+     "CWE-350",
+     "CWE-1334",
+     "CWE-836"
+    ]
+   },
+   {
+    "rule": "x-frame-options-misconfiguration",
+    "gold": [
+     "CWE-451"
+    ],
+    "top3": [
+     "CWE-1021",
+     "CWE-1022",
+     "CWE-81"
+    ]
+   },
+   {
+    "rule": "grpc-nodejs-insecure-connection",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-301",
+     "CWE-1072",
+     "CWE-924"
+    ]
+   },
+   {
+    "rule": "intercom-settings-user-identifier-without-user-hash",
+    "gold": [
+     "CWE-287"
+    ],
+    "top3": [
+     "CWE-300",
+     "CWE-647",
+     "CWE-940"
+    ]
+   },
+   {
+    "rule": "jose-exposed-data",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-8",
+     "CWE-598",
+     "CWE-244"
+    ]
+   },
+   {
+    "rule": "jwt-exposed-data",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-8",
+     "CWE-598",
+     "CWE-244"
+    ]
+   },
+   {
+    "rule": "jwt-simple-noverify",
+    "gold": [
+     "CWE-287",
+     "CWE-345",
+     "CWE-347"
+    ],
+    "top3": [
+     "CWE-1259",
+     "CWE-1270",
+     "CWE-1255"
+    ]
+   },
+   {
+    "rule": "detect-non-literal-fs-filename",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-427",
+     "CWE-688",
+     "CWE-61"
+    ]
+   },
+   {
+    "rule": "detect-non-literal-require",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-627",
+     "CWE-621",
+     "CWE-426"
+    ]
+   },
+   {
+    "rule": "hardcoded-hmac-key",
+    "gold": [
+     "CWE-798"
+    ],
+    "top3": [
+     "CWE-526",
+     "CWE-1278",
+     "CWE-178"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-760",
+     "CWE-916",
+     "CWE-759"
+    ]
+   },
+   {
+    "rule": "path-join-resolve-traversal",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-36",
+     "CWE-44",
+     "CWE-48"
+    ]
+   },
+   {
+    "rule": "node-postgres-sqli",
+    "gold": [
+     "CWE-915"
+    ],
+    "top3": [
+     "CWE-564",
+     "CWE-566",
+     "CWE-89"
+    ]
+   },
+   {
+    "rule": "detect-buffer-noassert",
+    "gold": [
+     "CWE-119"
+    ],
+    "top3": [
+     "CWE-788",
+     "CWE-806",
+     "CWE-170"
+    ]
+   },
+   {
+    "rule": "detect-eval-with-expression",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-81",
+     "CWE-79",
+     "CWE-644"
+    ]
+   },
+   {
+    "rule": "detect-insecure-websocket",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-1385",
+     "CWE-577",
+     "CWE-605"
+    ]
+   },
+   {
+    "rule": "playwright-exposed-chrome-devtools",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-11",
+     "CWE-782",
+     "CWE-301"
+    ]
+   },
+   {
+    "rule": "sequelize-enforce-tls",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-523",
+     "CWE-593",
+     "CWE-1385"
+    ]
+   },
+   {
+    "rule": "sequelize-tls-disabled-cert-validation",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-296",
+     "CWE-297",
+     "CWE-300"
+    ]
+   },
+   {
+    "rule": "sequelize-weak-tls-version",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-1240",
+     "CWE-89",
+     "CWE-564"
+    ]
+   },
+   {
+    "rule": "shelljs-exec-injection",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-781",
+     "CWE-620",
+     "CWE-1088"
+    ]
+   },
+   {
+    "rule": "aws-cdk-bucket-enforcessl",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-523",
+     "CWE-5",
+     "CWE-1385"
+    ]
+   },
+   {
+    "rule": "awscdk-bucket-grantpublicaccessmethod",
+    "gold": [
+     "CWE-306"
+    ],
+    "top3": [
+     "CWE-1385",
+     "CWE-767",
+     "CWE-583"
+    ]
+   },
+   {
+    "rule": "awscdk-codebuild-project-public",
+    "gold": [
+     "CWE-306"
+    ],
+    "top3": [
+     "CWE-1115",
+     "CWE-493",
+     "CWE-500"
+    ]
+   },
+   {
+    "rule": "cors-regex-wildcard",
+    "gold": [
+     "CWE-183"
+    ],
+    "top3": [
+     "CWE-1385",
+     "CWE-543",
+     "CWE-625"
+    ]
+   },
+   {
+    "rule": "nestjs-header-cors-any",
+    "gold": [
+     "CWE-183"
+    ],
+    "top3": [
+     "CWE-1385",
+     "CWE-644",
+     "CWE-406"
+    ]
+   },
+   {
+    "rule": "react-jwt-decoded-property",
+    "gold": [
+     "CWE-922"
+    ],
+    "top3": [
+     "CWE-1259",
+     "CWE-1357",
+     "CWE-1255"
+    ]
+   },
+   {
+    "rule": "react-jwt-in-localstorage",
+    "gold": [
+     "CWE-922"
+    ],
+    "top3": [
+     "CWE-1275",
+     "CWE-1270",
+     "CWE-1259"
+    ]
+   },
+   {
+    "rule": "react-insecure-request",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-444",
+     "CWE-113",
+     "CWE-650"
+    ]
+   },
+   {
+    "rule": "handler-assignment-from-multiple-sources",
+    "gold": [
+     "CWE-289"
+    ],
+    "top3": [
+     "CWE-665",
+     "CWE-563",
+     "CWE-843"
+    ]
+   },
+   {
+    "rule": "grpc-client-insecure-connection",
+    "gold": [
+     "CWE-300"
+    ],
+    "top3": [
+     "CWE-523",
+     "CWE-798",
+     "CWE-522"
+    ]
+   },
+   {
+    "rule": "grpc-server-insecure-connection",
+    "gold": [
+     "CWE-300"
+    ],
+    "top3": [
+     "CWE-523",
+     "CWE-1391",
+     "CWE-798"
+    ]
+   },
+   {
+    "rule": "jwt-go-parse-unverified",
+    "gold": [
+     "CWE-345"
+    ],
+    "top3": [
+     "CWE-347",
+     "CWE-1064",
+     "CWE-1056"
+    ]
+   },
+   {
+    "rule": "insecure-module-used",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-12",
+     "CWE-520",
+     "CWE-113"
+    ]
+   },
+   {
+    "rule": "avoid-ssh-insecure-ignore-host-key",
+    "gold": [
+     "CWE-322"
+    ],
+    "top3": [
+     "CWE-300",
+     "CWE-295",
+     "CWE-297"
+    ]
+   },
+   {
+    "rule": "missing-ssl-minversion",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-1240",
+     "CWE-1385",
+     "CWE-1328"
+    ]
+   },
+   {
+    "rule": "ssl-v3-is-insecure",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-1240",
+     "CWE-439",
+     "CWE-600"
+    ]
+   },
+   {
+    "rule": "tls-with-insecure-cipher",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-1204",
+     "CWE-1240"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-760",
+     "CWE-916",
+     "CWE-759"
+    ]
+   },
+   {
+    "rule": "avoid-bind-to-all-interfaces",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-1327",
+     "CWE-1389",
+     "CWE-350"
+    ]
+   },
+   {
+    "rule": "dynamic-httptrace-clienttrace",
+    "gold": [
+     "CWE-913"
+    ],
+    "top3": [
+     "CWE-1323",
+     "CWE-602",
+     "CWE-520"
+    ]
+   },
+   {
+    "rule": "pprof-debug-exposure",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-647",
+     "CWE-614",
+     "CWE-532"
+    ]
+   },
+   {
+    "rule": "unescaped-data-in-htmlattr",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-838",
+     "CWE-96"
+    ]
+   },
+   {
+    "rule": "unescaped-data-in-js",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-838",
+     "CWE-96"
+    ]
+   },
+   {
+    "rule": "use-tls",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-1385",
+     "CWE-614",
+     "CWE-577"
+    ]
+   },
+   {
+    "rule": "reflect-makefunc",
+    "gold": [
+     "CWE-913"
+    ],
+    "top3": [
+     "CWE-665",
+     "CWE-472",
+     "CWE-641"
+    ]
+   },
+   {
+    "rule": "use-of-unsafe-block",
+    "gold": [
+     "CWE-242"
+    ],
+    "top3": [
+     "CWE-130",
+     "CWE-119",
+     "CWE-487"
+    ]
+   },
+   {
+    "rule": "parsing-external-entities-enabled",
+    "gold": [
+     "CWE-611"
+    ],
+    "top3": [
+     "CWE-624",
+     "CWE-75",
+     "CWE-134"
+    ]
+   },
+   {
+    "rule": "bad-tmp-file-creation",
+    "gold": [
+     "CWE-377"
+    ],
+    "top3": [
+     "CWE-379",
+     "CWE-378",
+     "CWE-243"
+    ]
+   },
+   {
+    "rule": "reverseproxy-director",
+    "gold": [
+     "CWE-115"
+    ],
+    "top3": [
+     "CWE-441",
+     "CWE-113",
+     "CWE-444"
+    ]
+   },
+   {
+    "rule": "shared-url-struct-mutation",
+    "gold": [
+     "CWE-436"
+    ],
+    "top3": [
+     "CWE-662",
+     "CWE-567",
+     "CWE-685"
+    ]
+   },
+   {
+    "rule": "dangerous-execution",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-1274",
+     "CWE-79",
+     "CWE-644"
+    ]
+   },
+   {
+    "rule": "ruby-jwt-decode-without-verify",
+    "gold": [
+     "CWE-345"
+    ],
+    "top3": [
+     "CWE-1259",
+     "CWE-1270",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "cookie-serialization",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-784",
+     "CWE-565",
+     "CWE-539"
+    ]
+   },
+   {
+    "rule": "create-with",
+    "gold": [
+     "CWE-915"
+    ],
+    "top3": [
+     "CWE-83",
+     "CWE-642",
+     "CWE-82"
+    ]
+   },
+   {
+    "rule": "dangerous-open",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-601",
+     "CWE-79",
+     "CWE-617"
+    ]
+   },
+   {
+    "rule": "dangerous-subshell",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-114",
+     "CWE-79",
+     "CWE-1252"
+    ]
+   },
+   {
+    "rule": "dangerous-syscall",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-1231",
+     "CWE-647"
+    ]
+   },
+   {
+    "rule": "filter-skipping",
+    "gold": [
+     "CWE-1021"
+    ],
+    "top3": [
+     "CWE-939",
+     "CWE-1249",
+     "CWE-1386"
+    ]
+   },
+   {
+    "rule": "force-ssl-false",
+    "gold": [
+     "CWE-311"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-523"
+    ]
+   },
+   {
+    "rule": "hardcoded-secret-rsa-passphrase",
+    "gold": [
+     "CWE-798"
+    ],
+    "top3": [
+     "CWE-526",
+     "CWE-260",
+     "CWE-426"
+    ]
+   },
+   {
+    "rule": "insufficient-rsa-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-780",
+     "CWE-462",
+     "CWE-324"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-916",
+     "CWE-760",
+     "CWE-759"
+    ]
+   },
+   {
+    "rule": "bad-send",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-242",
+     "CWE-831",
+     "CWE-925"
+    ]
+   },
+   {
+    "rule": "ssl-mode-no-verify",
+    "gold": [
+     "CWE-295"
+    ],
+    "top3": [
+     "CWE-599",
+     "CWE-593",
+     "CWE-523"
+    ]
+   },
+   {
+    "rule": "avoid-session-manipulation",
+    "gold": [
+     "CWE-276"
+    ],
+    "top3": [
+     "CWE-384",
+     "CWE-639",
+     "CWE-488"
+    ]
+   },
+   {
+    "rule": "avoid-tainted-file-access",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-668",
+     "CWE-289",
+     "CWE-566"
+    ]
+   },
+   {
+    "rule": "detailed-exceptions",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-550",
+     "CWE-209",
+     "CWE-620"
+    ]
+   },
+   {
+    "rule": "avoid-default-routes",
+    "gold": [
+     "CWE-276"
+    ],
+    "top3": [
+     "CWE-572",
+     "CWE-749",
+     "CWE-586"
+    ]
+   },
+   {
+    "rule": "avoid-render-dynamic-path",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-838",
+     "CWE-96"
+    ]
+   },
+   {
+    "rule": "unquoted-attribute",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-917",
+     "CWE-428"
+    ]
+   },
+   {
+    "rule": "check-before-filter",
+    "gold": [
+     "CWE-284"
+    ],
+    "top3": [
+     "CWE-915",
+     "CWE-1315",
+     "CWE-862"
+    ]
+   },
+   {
+    "rule": "check-dynamic-render-local-file-include",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-1251",
+     "CWE-598",
+     "CWE-552"
+    ]
+   },
+   {
+    "rule": "check-rails-secret-yaml",
+    "gold": [
+     "CWE-540"
+    ],
+    "top3": [
+     "CWE-384",
+     "CWE-822",
+     "CWE-301"
+    ]
+   },
+   {
+    "rule": "check-rails-session-secret-handling",
+    "gold": [
+     "CWE-540"
+    ],
+    "top3": [
+     "CWE-639",
+     "CWE-384",
+     "CWE-301"
+    ]
+   },
+   {
+    "rule": "check-render-local-file-include",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-352",
+     "CWE-214",
+     "CWE-212"
+    ]
+   },
+   {
+    "rule": "check-secrets",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-301",
+     "CWE-1255",
+     "CWE-639"
+    ]
+   },
+   {
+    "rule": "check-unsafe-reflection-methods",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-470",
+     "CWE-1420",
+     "CWE-781"
+    ]
+   },
+   {
+    "rule": "check-unsafe-reflection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-470",
+     "CWE-97",
+     "CWE-301"
+    ]
+   },
+   {
+    "rule": "check-validation-regex",
+    "gold": [
+     "CWE-185"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-170",
+     "CWE-93"
+    ]
+   },
+   {
+    "rule": "openssl-decrypt-validate",
+    "gold": [
+     "CWE-252"
+    ],
+    "top3": [
+     "CWE-478",
+     "CWE-562",
+     "CWE-393"
+    ]
+   },
+   {
+    "rule": "base-convert-loses-precision",
+    "gold": [
+     "CWE-190"
+    ],
+    "top3": [
+     "CWE-649",
+     "CWE-1270",
+     "CWE-1259"
+    ]
+   },
+   {
+    "rule": "extract-user-data",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-621",
+     "CWE-616",
+     "CWE-639"
+    ]
+   },
+   {
+    "rule": "exec-use",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-77",
+     "CWE-114",
+     "CWE-78"
+    ]
+   },
+   {
+    "rule": "ftp-use",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-220",
+     "CWE-526",
+     "CWE-256"
+    ]
+   },
+   {
+    "rule": "echoed-request",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-565",
+     "CWE-352"
+    ]
+   },
+   {
+    "rule": "printed-request",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-565",
+     "CWE-352"
+    ]
+   },
+   {
+    "rule": "tainted-callable",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-830",
+     "CWE-1088",
+     "CWE-1117"
+    ]
+   },
+   {
+    "rule": "tainted-session",
+    "gold": [
+     "CWE-284"
+    ],
+    "top3": [
+     "CWE-384",
+     "CWE-639",
+     "CWE-6"
+    ]
+   },
+   {
+    "rule": "ldap-bind-without-password",
+    "gold": [
+     "CWE-287"
+    ],
+    "top3": [
+     "CWE-90",
+     "CWE-522",
+     "CWE-564"
+    ]
+   },
+   {
+    "rule": "mcrypt-use",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-477",
+     "CWE-599",
+     "CWE-621"
+    ]
+   },
+   {
+    "rule": "md5-loose-equality",
+    "gold": [
+     "CWE-697"
+    ],
+    "top3": [
+     "CWE-476",
+     "CWE-628",
+     "CWE-665"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-916",
+     "CWE-760",
+     "CWE-759"
+    ]
+   },
+   {
+    "rule": "phpinfo-use",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-209",
+     "CWE-497",
+     "CWE-203"
+    ]
+   },
+   {
+    "rule": "tainted-exec",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-77",
+     "CWE-114",
+     "CWE-78"
+    ]
+   },
+   {
+    "rule": "unlink-use",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-289",
+     "CWE-566",
+     "CWE-73"
+    ]
+   },
+   {
+    "rule": "unserialize-use",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-130",
+     "CWE-116",
+     "CWE-624"
+    ]
+   },
+   {
+    "rule": "laravel-active-debug-code",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-11",
+     "CWE-526",
+     "CWE-732"
+    ]
+   },
+   {
+    "rule": "laravel-cookie-long-timeout",
+    "gold": [
+     "CWE-1004"
+    ],
+    "top3": [
+     "CWE-775",
+     "CWE-555",
+     "CWE-13"
+    ]
+   },
+   {
+    "rule": "laravel-cookie-null-domain",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-1275",
+     "CWE-614",
+     "CWE-85"
+    ]
+   },
+   {
+    "rule": "wp-authorisation-checks-audit",
+    "gold": [
+     "CWE-285"
+    ],
+    "top3": [
+     "CWE-705",
+     "CWE-331",
+     "CWE-1300"
+    ]
+   },
+   {
+    "rule": "wp-code-execution-audit",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-194",
+     "CWE-622",
+     "CWE-917"
+    ]
+   },
+   {
+    "rule": "wp-csrf-audit",
+    "gold": [
+     "CWE-352"
+    ],
+    "top3": [
+     "CWE-374",
+     "CWE-367",
+     "CWE-1265"
+    ]
+   },
+   {
+    "rule": "wp-file-download-audit",
+    "gold": [
+     "CWE-73"
+    ],
+    "top3": [
+     "CWE-194",
+     "CWE-627",
+     "CWE-134"
+    ]
+   },
+   {
+    "rule": "wp-file-manipulation-audit",
+    "gold": [
+     "CWE-22",
+     "CWE-73",
+     "CWE-98"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-627",
+     "CWE-15"
+    ]
+   },
+   {
+    "rule": "wp-ssrf-audit",
+    "gold": [
+     "CWE-918"
+    ],
+    "top3": [
+     "CWE-622",
+     "CWE-768",
+     "CWE-134"
+    ]
+   },
+   {
+    "rule": "mvc-missing-antiforgery",
+    "gold": [
+     "CWE-352"
+    ],
+    "top3": [
+     "CWE-1275",
+     "CWE-650",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "net-webconfig-trace-enabled",
+    "gold": [
+     "CWE-1323"
+    ],
+    "top3": [
+     "CWE-532",
+     "CWE-531",
+     "CWE-211"
+    ]
+   },
+   {
+    "rule": "razor-template-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-648",
+     "CWE-639",
+     "CWE-558"
+    ]
+   },
+   {
+    "rule": "use_ecb_mode",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-1276",
+     "CWE-1234"
+    ]
+   },
+   {
+    "rule": "correctness-sslcertificatetrust-handshake-no-trust",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-529",
+     "CWE-258",
+     "CWE-1293"
+    ]
+   },
+   {
+    "rule": "jwt-tokenvalidationparameters-no-expiry-validation",
+    "gold": [
+     "CWE-613"
+    ],
+    "top3": [
+     "CWE-1270",
+     "CWE-1259",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "X509-subject-name-validation",
+    "gold": [
+     "CWE-295"
+    ],
+    "top3": [
+     "CWE-246",
+     "CWE-572",
+     "CWE-478"
+    ]
+   },
+   {
+    "rule": "unsigned-security-token",
+    "gold": [
+     "CWE-347"
+    ],
+    "top3": [
+     "CWE-1270",
+     "CWE-1259",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "unsafe-path-combine",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-44",
+     "CWE-48",
+     "CWE-36"
+    ]
+   },
+   {
+    "rule": "http-listener-wildcard-bindings",
+    "gold": [
+     "CWE-706"
+    ],
+    "top3": [
+     "CWE-56",
+     "CWE-942",
+     "CWE-155"
+    ]
+   },
+   {
+    "rule": "insecure-binaryformatter-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-1283",
+     "CWE-11",
+     "CWE-318"
+    ]
+   },
+   {
+    "rule": "data-contract-resolver",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-1281",
+     "CWE-499",
+     "CWE-925"
+    ]
+   },
+   {
+    "rule": "insecure-fastjson-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-1289",
+     "CWE-219",
+     "CWE-1291"
+    ]
+   },
+   {
+    "rule": "insecure-typefilterlevel-full",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-520",
+     "CWE-554",
+     "CWE-1174"
+    ]
+   },
+   {
+    "rule": "insecure-losformatter-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-611",
+     "CWE-349",
+     "CWE-1386"
+    ]
+   },
+   {
+    "rule": "insecure-netdatacontract-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-520",
+     "CWE-12",
+     "CWE-554"
+    ]
+   },
+   {
+    "rule": "insecure-newtonsoft-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-267",
+     "CWE-1422",
+     "CWE-682"
+    ]
+   },
+   {
+    "rule": "insecure-soapformatter-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-827",
+     "CWE-611",
+     "CWE-349"
+    ]
+   },
+   {
+    "rule": "missing-hsts-header",
+    "gold": [
+     "CWE-346"
+    ],
+    "top3": [
+     "CWE-444",
+     "CWE-644",
+     "CWE-113"
+    ]
+   },
+   {
+    "rule": "regular-expression-dos-infinite-timeout",
+    "gold": [
+     "CWE-1333"
+    ],
+    "top3": [
+     "CWE-1088",
+     "CWE-307",
+     "CWE-645"
+    ]
+   },
+   {
+    "rule": "scalac-debug",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-11",
+     "CWE-1291",
+     "CWE-1234"
+    ]
+   },
+   {
+    "rule": "defaulthttpclient-is-deprecated",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-1004",
+     "CWE-1385",
+     "CWE-444"
+    ]
+   },
+   {
+    "rule": "unencrypted-socket",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-595",
+     "CWE-406",
+     "CWE-577"
+    ]
+   },
+   {
+    "rule": "info-leak-on-non-formated-string",
+    "gold": [
+     "CWE-532"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-257",
+     "CWE-402"
+    ]
+   },
+   {
+    "rule": "insecure-use-gets-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-242",
+     "CWE-468",
+     "CWE-120"
+    ]
+   },
+   {
+    "rule": "insecure-use-scanf-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-120",
+     "CWE-806",
+     "CWE-787"
+    ]
+   },
+   {
+    "rule": "insecure-use-strcat-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-193",
+     "CWE-680",
+     "CWE-196"
+    ]
+   },
+   {
+    "rule": "insecure-use-string-copy-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-193",
+     "CWE-119",
+     "CWE-787"
+    ]
+   },
+   {
+    "rule": "insecure-use-strtok-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-242",
+     "CWE-246",
+     "CWE-88"
+    ]
+   }
+  ],
+  "lsa": [
+   {
+    "rule": "formatted-string-bashoperator",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-473",
+     "CWE-597",
+     "CWE-454"
+    ]
+   },
+   {
+    "rule": "dangerous-spawn-process",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-687",
+     "CWE-375",
+     "CWE-685"
+    ]
+   },
+   {
+    "rule": "tainted-pickle-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-94",
+     "CWE-499",
+     "CWE-78"
+    ]
+   },
+   {
+    "rule": "insecure-cipher-mode-ecb",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-1204",
+     "CWE-1071"
+    ]
+   },
+   {
+    "rule": "insufficient-dsa-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-780",
+     "CWE-324",
+     "CWE-462"
+    ]
+   },
+   {
+    "rule": "insufficient-ec-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-1240",
+     "CWE-327",
+     "CWE-656"
+    ]
+   },
+   {
+    "rule": "insufficient-rsa-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-324",
+     "CWE-462",
+     "CWE-1240"
+    ]
+   },
+   {
+    "rule": "crypto-mode-without-authentication",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-1313",
+     "CWE-1334",
+     "CWE-329"
+    ]
+   },
+   {
+    "rule": "require-encryption",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-636",
+     "CWE-446",
+     "CWE-326"
+    ]
+   },
+   {
+    "rule": "avoid-insecure-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-377",
+     "CWE-1188",
+     "CWE-1108"
+    ]
+   },
+   {
+    "rule": "custom-expression-as-sql",
+    "gold": [
+     "CWE-89"
+    ],
+    "top3": [
+     "CWE-624",
+     "CWE-917",
+     "CWE-777"
+    ]
+   },
+   {
+    "rule": "extends-custom-expression",
+    "gold": [
+     "CWE-89"
+    ],
+    "top3": [
+     "CWE-917",
+     "CWE-624",
+     "CWE-1336"
+    ]
+   },
+   {
+    "rule": "class-extends-safestring",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-486",
+     "CWE-492",
+     "CWE-623"
+    ]
+   },
+   {
+    "rule": "formathtml-fstring-parameter",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-236",
+     "CWE-233"
+    ]
+   },
+   {
+    "rule": "html-safe",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-618",
+     "CWE-838",
+     "CWE-749"
+    ]
+   },
+   {
+    "rule": "django-using-request-post-after-is-valid",
+    "gold": [
+     "CWE-20"
+    ],
+    "top3": [
+     "CWE-598",
+     "CWE-108",
+     "CWE-352"
+    ]
+   },
+   {
+    "rule": "globals-as-template-context",
+    "gold": [
+     "CWE-96"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-572",
+     "CWE-78"
+    ]
+   },
+   {
+    "rule": "hashids-with-django-secret",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-462",
+     "CWE-916",
+     "CWE-760"
+    ]
+   },
+   {
+    "rule": "globals-misuse-code-execution",
+    "gold": [
+     "CWE-96"
+    ],
+    "top3": [
+     "CWE-914",
+     "CWE-621",
+     "CWE-913"
+    ]
+   },
+   {
+    "rule": "xss-html-email-body",
+    "gold": [
+     "CWE-74"
+    ],
+    "top3": [
+     "CWE-79",
+     "CWE-81",
+     "CWE-80"
+    ]
+   },
+   {
+    "rule": "xss-send-mail-html-message",
+    "gold": [
+     "CWE-74"
+    ],
+    "top3": [
+     "CWE-79",
+     "CWE-116",
+     "CWE-81"
+    ]
+   },
+   {
+    "rule": "path-traversal-file-name",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-44",
+     "CWE-45",
+     "CWE-48"
+    ]
+   },
+   {
+    "rule": "path-traversal-join",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-44",
+     "CWE-42",
+     "CWE-43"
+    ]
+   },
+   {
+    "rule": "path-traversal-open",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-425",
+     "CWE-45",
+     "CWE-44"
+    ]
+   },
+   {
+    "rule": "request-data-fileresponse",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-646",
+     "CWE-69"
+    ]
+   },
+   {
+    "rule": "request-data-write",
+    "gold": [
+     "CWE-93"
+    ],
+    "top3": [
+     "CWE-941",
+     "CWE-922",
+     "CWE-532"
+    ]
+   },
+   {
+    "rule": "tainted-sql-string",
+    "gold": [
+     "CWE-915"
+    ],
+    "top3": [
+     "CWE-643",
+     "CWE-564",
+     "CWE-652"
+    ]
+   },
+   {
+    "rule": "locals-as-template-context",
+    "gold": [
+     "CWE-96"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-572",
+     "CWE-78"
+    ]
+   },
+   {
+    "rule": "password-empty-string",
+    "gold": [
+     "CWE-521"
+    ],
+    "top3": [
+     "CWE-260",
+     "CWE-258",
+     "CWE-256"
+    ]
+   },
+   {
+    "rule": "use-none-for-password-default",
+    "gold": [
+     "CWE-521"
+    ],
+    "top3": [
+     "CWE-258",
+     "CWE-260",
+     "CWE-256"
+    ]
+   },
+   {
+    "rule": "docker-arbitrary-container-run",
+    "gold": [
+     "CWE-250"
+    ],
+    "top3": [
+     "CWE-572",
+     "CWE-1087",
+     "CWE-580"
+    ]
+   },
+   {
+    "rule": "avoid_app_run_with_bad_host",
+    "gold": [
+     "CWE-668"
+    ],
+    "top3": [
+     "CWE-1065",
+     "CWE-322",
+     "CWE-295"
+    ]
+   },
+   {
+    "rule": "avoid_using_app_run_directly",
+    "gold": [
+     "CWE-668"
+    ],
+    "top3": [
+     "CWE-494",
+     "CWE-589",
+     "CWE-805"
+    ]
+   },
+   {
+    "rule": "flask-cors-misconfiguration",
+    "gold": [
+     "CWE-942"
+    ],
+    "top3": [
+     "CWE-1385",
+     "CWE-352",
+     "CWE-13"
+    ]
+   },
+   {
+    "rule": "flask-url-for-external-true",
+    "gold": [
+     "CWE-673"
+    ],
+    "top3": [
+     "CWE-918",
+     "CWE-87",
+     "CWE-84"
+    ]
+   },
+   {
+    "rule": "avoid_hardcoded_config_TESTING",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-526",
+     "CWE-621",
+     "CWE-563"
+    ]
+   },
+   {
+    "rule": "avoid_hardcoded_config_SECRET_KEY",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-526",
+     "CWE-621",
+     "CWE-563"
+    ]
+   },
+   {
+    "rule": "avoid_hardcoded_config_ENV",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-563",
+     "CWE-526",
+     "CWE-627"
+    ]
+   },
+   {
+    "rule": "host-header-injection-python",
+    "gold": [
+     "CWE-20"
+    ],
+    "top3": [
+     "CWE-918",
+     "CWE-352",
+     "CWE-836"
+    ]
+   },
+   {
+    "rule": "render-template-string",
+    "gold": [
+     "CWE-96"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-1336",
+     "CWE-565"
+    ]
+   },
+   {
+    "rule": "flask-api-method-string-format",
+    "gold": [
+     "CWE-134"
+    ],
+    "top3": [
+     "CWE-1087",
+     "CWE-580",
+     "CWE-1079"
+    ]
+   },
+   {
+    "rule": "hashids-with-flask-secret",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-462",
+     "CWE-916",
+     "CWE-760"
+    ]
+   },
+   {
+    "rule": "path-traversal-open",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-918",
+     "CWE-425",
+     "CWE-441"
+    ]
+   },
+   {
+    "rule": "tainted-sql-string",
+    "gold": [
+     "CWE-704"
+    ],
+    "top3": [
+     "CWE-643",
+     "CWE-652",
+     "CWE-564"
+    ]
+   },
+   {
+    "rule": "eval-injection",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-74",
+     "CWE-94",
+     "CWE-917"
+    ]
+   },
+   {
+    "rule": "exec-injection",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-74",
+     "CWE-1236",
+     "CWE-943"
+    ]
+   },
+   {
+    "rule": "insecure-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-1177",
+     "CWE-1108",
+     "CWE-94"
+    ]
+   },
+   {
+    "rule": "avoid_send_file_without_path_sanitization",
+    "gold": [
+     "CWE-73"
+    ],
+    "top3": [
+     "CWE-538",
+     "CWE-48",
+     "CWE-44"
+    ]
+   },
+   {
+    "rule": "template-unquoted-attribute-var",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-917",
+     "CWE-624"
+    ]
+   },
+   {
+    "rule": "incorrect-autoescape-disabled",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-942",
+     "CWE-692"
+    ]
+   },
+   {
+    "rule": "missing-autoescape-disabled",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-692",
+     "CWE-942"
+    ]
+   },
+   {
+    "rule": "jwt-python-exposed-data",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-541",
+     "CWE-538",
+     "CWE-386"
+    ]
+   },
+   {
+    "rule": "jwt-python-exposed-credentials",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-260",
+     "CWE-261",
+     "CWE-256"
+    ]
+   },
+   {
+    "rule": "jwt-python-none-alg",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-757",
+     "CWE-303",
+     "CWE-325"
+    ]
+   },
+   {
+    "rule": "unverified-jwt-decode",
+    "gold": [
+     "CWE-287"
+    ],
+    "top3": [
+     "CWE-649",
+     "CWE-1259",
+     "CWE-1270"
+    ]
+   },
+   {
+    "rule": "dangerous-annotations-usage",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-687",
+     "CWE-394",
+     "CWE-252"
+    ]
+   },
+   {
+    "rule": "dangerous-asyncio-exec-audit",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-88",
+     "CWE-1046"
+    ]
+   },
+   {
+    "rule": "dangerous-asyncio-exec-tainted-env-args",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-606",
+     "CWE-835",
+     "CWE-1050"
+    ]
+   },
+   {
+    "rule": "dangerous-asyncio-shell-tainted-env-args",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-639",
+     "CWE-627"
+    ]
+   },
+   {
+    "rule": "dangerous-interactive-code-run-tainted-env-args",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-374",
+     "CWE-94"
+    ]
+   },
+   {
+    "rule": "dangerous-os-exec-audit",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-611",
+     "CWE-1265",
+     "CWE-88"
+    ]
+   },
+   {
+    "rule": "dynamic-urllib-use-detected",
+    "gold": [
+     "CWE-939"
+    ],
+    "top3": [
+     "CWE-639",
+     "CWE-616",
+     "CWE-627"
+    ]
+   },
+   {
+    "rule": "hardcoded-password-default-argument",
+    "gold": [
+     "CWE-798"
+    ],
+    "top3": [
+     "CWE-260",
+     "CWE-256",
+     "CWE-261"
+    ]
+   },
+   {
+    "rule": "httpsconnection-detected",
+    "gold": [
+     "CWE-295"
+    ],
+    "top3": [
+     "CWE-1004",
+     "CWE-1385",
+     "CWE-444"
+    ]
+   },
+   {
+    "rule": "insecure-file-permissions",
+    "gold": [
+     "CWE-276"
+    ],
+    "top3": [
+     "CWE-922",
+     "CWE-9",
+     "CWE-926"
+    ]
+   },
+   {
+    "rule": "use-ftp-tls",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-498",
+     "CWE-486",
+     "CWE-1062"
+    ]
+   },
+   {
+    "rule": "request-session-http-in-with-context",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-1275",
+     "CWE-598",
+     "CWE-918"
+    ]
+   },
+   {
+    "rule": "request-with-http",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-598",
+     "CWE-444",
+     "CWE-918"
+    ]
+   },
+   {
+    "rule": "no-set-ciphers",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-523"
+    ]
+   },
+   {
+    "rule": "insecure-openerdirector-open",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-514",
+     "CWE-420",
+     "CWE-924"
+    ]
+   },
+   {
+    "rule": "insecure-request-object-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-918",
+     "CWE-246",
+     "CWE-595"
+    ]
+   },
+   {
+    "rule": "insecure-request-object",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-1275",
+     "CWE-444",
+     "CWE-918"
+    ]
+   },
+   {
+    "rule": "insecure-urlopen-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-918",
+     "CWE-838",
+     "CWE-116"
+    ]
+   },
+   {
+    "rule": "insecure-urlopen",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-1275",
+     "CWE-614",
+     "CWE-444"
+    ]
+   },
+   {
+    "rule": "insecure-urlopener-open-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-514",
+     "CWE-420",
+     "CWE-924"
+    ]
+   },
+   {
+    "rule": "insecure-urlopener-open",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-514",
+     "CWE-420",
+     "CWE-924"
+    ]
+   },
+   {
+    "rule": "insecure-urlopener-retrieve-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-514",
+     "CWE-420",
+     "CWE-924"
+    ]
+   },
+   {
+    "rule": "insecure-urlopener-retrieve",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-514",
+     "CWE-420",
+     "CWE-924"
+    ]
+   },
+   {
+    "rule": "insecure-urlretrieve-ftp",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-918",
+     "CWE-838",
+     "CWE-116"
+    ]
+   },
+   {
+    "rule": "insecure-urlretrieve",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-1275",
+     "CWE-614",
+     "CWE-444"
+    ]
+   },
+   {
+    "rule": "listen-eval",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-687",
+     "CWE-252",
+     "CWE-1385"
+    ]
+   },
+   {
+    "rule": "marshal-usage",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-349",
+     "CWE-348",
+     "CWE-614"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-916",
+     "CWE-759",
+     "CWE-760"
+    ]
+   },
+   {
+    "rule": "avoid-bind-to-all-interfaces",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-605",
+     "CWE-1327",
+     "CWE-562"
+    ]
+   },
+   {
+    "rule": "non-literal-import",
+    "gold": [
+     "CWE-706"
+    ],
+    "top3": [
+     "CWE-627",
+     "CWE-822",
+     "CWE-470"
+    ]
+   },
+   {
+    "rule": "paramiko-exec-command",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-523"
+    ]
+   },
+   {
+    "rule": "sha224-hash",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-328",
+     "CWE-760",
+     "CWE-916"
+    ]
+   },
+   {
+    "rule": "ssl-wrap-socket-is-deprecated",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-523"
+    ]
+   },
+   {
+    "rule": "system-wildcard-detected",
+    "gold": [
+     "CWE-155"
+    ],
+    "top3": [
+     "CWE-66",
+     "CWE-553",
+     "CWE-651"
+    ]
+   },
+   {
+    "rule": "weak-ssl-version",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-523",
+     "CWE-599"
+    ]
+   },
+   {
+    "rule": "dangerous-globals-use",
+    "gold": [
+     "CWE-96"
+    ],
+    "top3": [
+     "CWE-914",
+     "CWE-913",
+     "CWE-1067"
+    ]
+   },
+   {
+    "rule": "avoid-jsonpickle",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-94",
+     "CWE-95",
+     "CWE-1108"
+    ]
+   },
+   {
+    "rule": "avoid-unsafe-ruamel",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-595",
+     "CWE-362",
+     "CWE-572"
+    ]
+   },
+   {
+    "rule": "avoid-cPickle",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-94",
+     "CWE-499",
+     "CWE-78"
+    ]
+   },
+   {
+    "rule": "avoid-dill",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-94",
+     "CWE-499",
+     "CWE-78"
+    ]
+   },
+   {
+    "rule": "avoid-shelve",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-94",
+     "CWE-499",
+     "CWE-78"
+    ]
+   },
+   {
+    "rule": "insecure-hash-function",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-676",
+     "CWE-1177",
+     "CWE-477"
+    ]
+   },
+   {
+    "rule": "insecure-uuid-version",
+    "gold": [
+     "CWE-330"
+    ],
+    "top3": [
+     "CWE-224",
+     "CWE-340",
+     "CWE-222"
+    ]
+   },
+   {
+    "rule": "unverified-ssl-context",
+    "gold": [
+     "CWE-295"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-523"
+    ]
+   },
+   {
+    "rule": "use-defused-xmlrpc",
+    "gold": [
+     "CWE-776"
+    ],
+    "top3": [
+     "CWE-623",
+     "CWE-1108",
+     "CWE-1119"
+    ]
+   },
+   {
+    "rule": "insecure-cipher-algorithm-blowfish",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-483",
+     "CWE-303",
+     "CWE-329"
+    ]
+   },
+   {
+    "rule": "insecure-cipher-algorithm-rc2",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-483",
+     "CWE-303",
+     "CWE-329"
+    ]
+   },
+   {
+    "rule": "insecure-cipher-algorithm-rc4",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-483",
+     "CWE-303",
+     "CWE-329"
+    ]
+   },
+   {
+    "rule": "insufficient-rsa-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-324",
+     "CWE-462",
+     "CWE-323"
+    ]
+   },
+   {
+    "rule": "no-auth-over-http",
+    "gold": [
+     "CWE-523"
+    ],
+    "top3": [
+     "CWE-522",
+     "CWE-305",
+     "CWE-287"
+    ]
+   },
+   {
+    "rule": "twiml-injection",
+    "gold": [
+     "CWE-91"
+    ],
+    "top3": [
+     "CWE-564",
+     "CWE-89",
+     "CWE-943"
+    ]
+   },
+   {
+    "rule": "java-jwt-decode-without-verify",
+    "gold": [
+     "CWE-345"
+    ],
+    "top3": [
+     "CWE-1259",
+     "CWE-1270",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "insecure-resteasy-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-579",
+     "CWE-499",
+     "CWE-1066"
+    ]
+   },
+   {
+    "rule": "default-resteasy-provider-abuse",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-499",
+     "CWE-1066",
+     "CWE-579"
+    ]
+   },
+   {
+    "rule": "seam-log-injection",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-186",
+     "CWE-185",
+     "CWE-624"
+    ]
+   },
+   {
+    "rule": "bad-hexa-conversion",
+    "gold": [
+     "CWE-704"
+    ],
+    "top3": [
+     "CWE-135",
+     "CWE-198",
+     "CWE-191"
+    ]
+   },
+   {
+    "rule": "blowfish-insufficient-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-1209",
+     "CWE-1242",
+     "CWE-377"
+    ]
+   },
+   {
+    "rule": "cbc-padding-oracle",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-649",
+     "CWE-329",
+     "CWE-1204"
+    ]
+   },
+   {
+    "rule": "command-injection-formatted-runtime-call",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-627",
+     "CWE-473",
+     "CWE-621"
+    ]
+   },
+   {
+    "rule": "command-injection-process-builder",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-473",
+     "CWE-627",
+     "CWE-214"
+    ]
+   },
+   {
+    "rule": "crlf-injection-logs",
+    "gold": [
+     "CWE-93"
+    ],
+    "top3": [
+     "CWE-348",
+     "CWE-349",
+     "CWE-114"
+    ]
+   },
+   {
+    "rule": "ecb-cipher",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-1204",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "no-null-cipher",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-1204",
+     "CWE-614"
+    ]
+   },
+   {
+    "rule": "defaulthttpclient-is-deprecated",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-1004",
+     "CWE-444",
+     "CWE-1385"
+    ]
+   },
+   {
+    "rule": "unencrypted-socket",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-595",
+     "CWE-322",
+     "CWE-577"
+    ]
+   },
+   {
+    "rule": "use-of-default-aes",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-1204",
+     "CWE-329",
+     "CWE-1188"
+    ]
+   },
+   {
+    "rule": "dangerous-groovy-shell",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-186",
+     "CWE-185",
+     "CWE-478"
+    ]
+   },
+   {
+    "rule": "el-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-186",
+     "CWE-185",
+     "CWE-478"
+    ]
+   },
+   {
+    "rule": "java-reverse-shell",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-475",
+     "CWE-535",
+     "CWE-440"
+    ]
+   },
+   {
+    "rule": "jdbc-sql-formatted-string",
+    "gold": [
+     "CWE-89"
+    ],
+    "top3": [
+     "CWE-1321",
+     "CWE-486",
+     "CWE-491"
+    ]
+   },
+   {
+    "rule": "ldap-entry-poisoning",
+    "gold": [
+     "CWE-90"
+    ],
+    "top3": [
+     "CWE-915",
+     "CWE-664",
+     "CWE-426"
+    ]
+   },
+   {
+    "rule": "ldap-injection",
+    "gold": [
+     "CWE-90"
+    ],
+    "top3": [
+     "CWE-943",
+     "CWE-566",
+     "CWE-643"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-916",
+     "CWE-759",
+     "CWE-760"
+    ]
+   },
+   {
+    "rule": "tainted-env-from-http-request",
+    "gold": [
+     "CWE-454"
+    ],
+    "top3": [
+     "CWE-88",
+     "CWE-214",
+     "CWE-78"
+    ]
+   },
+   {
+    "rule": "url-rewriting",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-613",
+     "CWE-939",
+     "CWE-6"
+    ]
+   },
+   {
+    "rule": "autoescape-disabled",
+    "gold": [
+     "CWE-150"
+    ],
+    "top3": [
+     "CWE-1058",
+     "CWE-644",
+     "CWE-1098"
+    ]
+   },
+   {
+    "rule": "no-scriptlets",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-917",
+     "CWE-186",
+     "CWE-570"
+    ]
+   },
+   {
+    "rule": "use-escapexml",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-917",
+     "CWE-624",
+     "CWE-777"
+    ]
+   },
+   {
+    "rule": "use-jstl-escaping",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-917",
+     "CWE-624",
+     "CWE-777"
+    ]
+   },
+   {
+    "rule": "do-privileged-use",
+    "gold": [
+     "CWE-269"
+    ],
+    "top3": [
+     "CWE-771",
+     "CWE-250",
+     "CWE-773"
+    ]
+   },
+   {
+    "rule": "use-snakeyaml-constructor",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-560",
+     "CWE-685",
+     "CWE-683"
+    ]
+   },
+   {
+    "rule": "cookie-issecure-false",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-1275",
+     "CWE-1004"
+    ]
+   },
+   {
+    "rule": "security-constraint-http-method",
+    "gold": [
+     "CWE-863"
+    ],
+    "top3": [
+     "CWE-650",
+     "CWE-598",
+     "CWE-1275"
+    ]
+   },
+   {
+    "rule": "spel-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-186",
+     "CWE-185",
+     "CWE-478"
+    ]
+   },
+   {
+    "rule": "spring-actuator-fully-enabled-yaml",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-437",
+     "CWE-923",
+     "CWE-1328"
+    ]
+   },
+   {
+    "rule": "spring-actuator-fully-enabled",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-437",
+     "CWE-923",
+     "CWE-1193"
+    ]
+   },
+   {
+    "rule": "spring-actuator-dangerous-endpoints-enabled-yaml",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-1328",
+     "CWE-1193",
+     "CWE-1326"
+    ]
+   },
+   {
+    "rule": "spring-actuator-dangerous-endpoints-enabled",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-1328",
+     "CWE-1193",
+     "CWE-1326"
+    ]
+   },
+   {
+    "rule": "spring-csrf-disabled",
+    "gold": [
+     "CWE-352"
+    ],
+    "top3": [
+     "CWE-1234",
+     "CWE-1233",
+     "CWE-13"
+    ]
+   },
+   {
+    "rule": "tainted-file-path",
+    "gold": [
+     "CWE-23"
+    ],
+    "top3": [
+     "CWE-36",
+     "CWE-44",
+     "CWE-48"
+    ]
+   },
+   {
+    "rule": "detect-angular-resource-loading",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1127",
+     "CWE-1109",
+     "CWE-1047"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-css-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-589",
+     "CWE-454",
+     "CWE-473"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-html-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-589",
+     "CWE-454",
+     "CWE-242"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-js-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-589",
+     "CWE-454",
+     "CWE-473"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-589",
+     "CWE-454",
+     "CWE-473"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-resourceurl-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-601",
+     "CWE-212",
+     "CWE-1341"
+    ]
+   },
+   {
+    "rule": "detect-angular-trust-as-url-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-601",
+     "CWE-589",
+     "CWE-454"
+    ]
+   },
+   {
+    "rule": "detect-angular-translateprovider-translations-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-749",
+     "CWE-618",
+     "CWE-781"
+    ]
+   },
+   {
+    "rule": "detect-replaceall-sanitization",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-116",
+     "CWE-838",
+     "CWE-78"
+    ]
+   },
+   {
+    "rule": "insufficient-postmessage-origin-validation",
+    "gold": [
+     "CWE-345"
+    ],
+    "top3": [
+     "CWE-1385",
+     "CWE-644",
+     "CWE-1275"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-default-name",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-384",
+     "CWE-614",
+     "CWE-784"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-secure",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-539",
+     "CWE-1275"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-httponly",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-1004",
+     "CWE-1275",
+     "CWE-644"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-domain",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-1275",
+     "CWE-614",
+     "CWE-352"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-path",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-614",
+     "CWE-1275",
+     "CWE-539"
+    ]
+   },
+   {
+    "rule": "express-cookie-session-no-expires",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-613",
+     "CWE-614",
+     "CWE-539"
+    ]
+   },
+   {
+    "rule": "express-jwt-not-revoked",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-299",
+     "CWE-370",
+     "CWE-672"
+    ]
+   },
+   {
+    "rule": "express-path-join-resolve-traversal",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-36",
+     "CWE-55",
+     "CWE-56"
+    ]
+   },
+   {
+    "rule": "express-res-sendfile",
+    "gold": [
+     "CWE-73"
+    ],
+    "top3": [
+     "CWE-44",
+     "CWE-45",
+     "CWE-55"
+    ]
+   },
+   {
+    "rule": "remote-property-injection",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-1321",
+     "CWE-386",
+     "CWE-915"
+    ]
+   },
+   {
+    "rule": "res-render-injection",
+    "gold": [
+     "CWE-706"
+    ],
+    "top3": [
+     "CWE-538",
+     "CWE-553",
+     "CWE-379"
+    ]
+   },
+   {
+    "rule": "express-sandbox-code-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-202",
+     "CWE-620",
+     "CWE-640"
+    ]
+   },
+   {
+    "rule": "express-vm-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-639",
+     "CWE-620",
+     "CWE-202"
+    ]
+   },
+   {
+    "rule": "express-vm2-injection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-620",
+     "CWE-202",
+     "CWE-639"
+    ]
+   },
+   {
+    "rule": "require-request",
+    "gold": [
+     "CWE-706"
+    ],
+    "top3": [
+     "CWE-603",
+     "CWE-520",
+     "CWE-646"
+    ]
+   },
+   {
+    "rule": "x-frame-options-misconfiguration",
+    "gold": [
+     "CWE-451"
+    ],
+    "top3": [
+     "CWE-97",
+     "CWE-1385",
+     "CWE-644"
+    ]
+   },
+   {
+    "rule": "grpc-nodejs-insecure-connection",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-301",
+     "CWE-1072",
+     "CWE-605"
+    ]
+   },
+   {
+    "rule": "intercom-settings-user-identifier-without-user-hash",
+    "gold": [
+     "CWE-287"
+    ],
+    "top3": [
+     "CWE-300",
+     "CWE-202",
+     "CWE-301"
+    ]
+   },
+   {
+    "rule": "jose-exposed-data",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-541",
+     "CWE-538",
+     "CWE-491"
+    ]
+   },
+   {
+    "rule": "jquery-insecure-method",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-598",
+     "CWE-624",
+     "CWE-943"
+    ]
+   },
+   {
+    "rule": "jquery-insecure-selector",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-624",
+     "CWE-543",
+     "CWE-134"
+    ]
+   },
+   {
+    "rule": "jwt-exposed-data",
+    "gold": [
+     "CWE-522"
+    ],
+    "top3": [
+     "CWE-541",
+     "CWE-538",
+     "CWE-491"
+    ]
+   },
+   {
+    "rule": "jwt-simple-noverify",
+    "gold": [
+     "CWE-287",
+     "CWE-345",
+     "CWE-347"
+    ],
+    "top3": [
+     "CWE-1259",
+     "CWE-1270",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "code-string-concat",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-352",
+     "CWE-97",
+     "CWE-641"
+    ]
+   },
+   {
+    "rule": "dangerous-spawn-shell",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-114",
+     "CWE-1265",
+     "CWE-77"
+    ]
+   },
+   {
+    "rule": "detect-non-literal-fs-filename",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-538",
+     "CWE-688",
+     "CWE-685"
+    ]
+   },
+   {
+    "rule": "detect-non-literal-require",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-627",
+     "CWE-621",
+     "CWE-48"
+    ]
+   },
+   {
+    "rule": "hardcoded-hmac-key",
+    "gold": [
+     "CWE-798"
+    ],
+    "top3": [
+     "CWE-526",
+     "CWE-627",
+     "CWE-563"
+    ]
+   },
+   {
+    "rule": "incomplete-sanitization",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-572",
+     "CWE-598",
+     "CWE-580"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-916",
+     "CWE-759",
+     "CWE-760"
+    ]
+   },
+   {
+    "rule": "path-join-resolve-traversal",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-44",
+     "CWE-48",
+     "CWE-45"
+    ]
+   },
+   {
+    "rule": "node-postgres-sqli",
+    "gold": [
+     "CWE-915"
+    ],
+    "top3": [
+     "CWE-564",
+     "CWE-566",
+     "CWE-943"
+    ]
+   },
+   {
+    "rule": "detect-buffer-noassert",
+    "gold": [
+     "CWE-119"
+    ],
+    "top3": [
+     "CWE-788",
+     "CWE-126",
+     "CWE-127"
+    ]
+   },
+   {
+    "rule": "detect-disable-mustache-escape",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-838",
+     "CWE-79"
+    ]
+   },
+   {
+    "rule": "detect-eval-with-expression",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-1004",
+     "CWE-79"
+    ]
+   },
+   {
+    "rule": "detect-insecure-websocket",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-1385",
+     "CWE-605",
+     "CWE-97"
+    ]
+   },
+   {
+    "rule": "html-in-template-string",
+    "gold": [
+     "CWE-116"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-1004",
+     "CWE-79"
+    ]
+   },
+   {
+    "rule": "playwright-exposed-chrome-devtools",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-305",
+     "CWE-290",
+     "CWE-358"
+    ]
+   },
+   {
+    "rule": "sequelize-tls-disabled-cert-validation",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-297",
+     "CWE-295",
+     "CWE-599"
+    ]
+   },
+   {
+    "rule": "sequelize-weak-tls-version",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-1112",
+     "CWE-564",
+     "CWE-1328"
+    ]
+   },
+   {
+    "rule": "shelljs-exec-injection",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-374",
+     "CWE-580",
+     "CWE-495"
+    ]
+   },
+   {
+    "rule": "awscdk-bucket-grantpublicaccessmethod",
+    "gold": [
+     "CWE-306"
+    ],
+    "top3": [
+     "CWE-767",
+     "CWE-495",
+     "CWE-496"
+    ]
+   },
+   {
+    "rule": "awscdk-codebuild-project-public",
+    "gold": [
+     "CWE-306"
+    ],
+    "top3": [
+     "CWE-493",
+     "CWE-767",
+     "CWE-582"
+    ]
+   },
+   {
+    "rule": "cors-regex-wildcard",
+    "gold": [
+     "CWE-183"
+    ],
+    "top3": [
+     "CWE-942",
+     "CWE-368",
+     "CWE-625"
+    ]
+   },
+   {
+    "rule": "nestjs-header-cors-any",
+    "gold": [
+     "CWE-183"
+    ],
+    "top3": [
+     "CWE-1385",
+     "CWE-346",
+     "CWE-345"
+    ]
+   },
+   {
+    "rule": "nestjs-header-xss-disabled",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-81",
+     "CWE-1004",
+     "CWE-80"
+    ]
+   },
+   {
+    "rule": "react-jwt-decoded-property",
+    "gold": [
+     "CWE-922"
+    ],
+    "top3": [
+     "CWE-1259",
+     "CWE-1270",
+     "CWE-1255"
+    ]
+   },
+   {
+    "rule": "react-jwt-in-localstorage",
+    "gold": [
+     "CWE-922"
+    ],
+    "top3": [
+     "CWE-1004",
+     "CWE-614",
+     "CWE-312"
+    ]
+   },
+   {
+    "rule": "react-insecure-request",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-444",
+     "CWE-1275",
+     "CWE-352"
+    ]
+   },
+   {
+    "rule": "handler-assignment-from-multiple-sources",
+    "gold": [
+     "CWE-289"
+    ],
+    "top3": [
+     "CWE-563",
+     "CWE-843",
+     "CWE-386"
+    ]
+   },
+   {
+    "rule": "grpc-client-insecure-connection",
+    "gold": [
+     "CWE-300"
+    ],
+    "top3": [
+     "CWE-522",
+     "CWE-523",
+     "CWE-599"
+    ]
+   },
+   {
+    "rule": "grpc-server-insecure-connection",
+    "gold": [
+     "CWE-300"
+    ],
+    "top3": [
+     "CWE-523",
+     "CWE-322",
+     "CWE-522"
+    ]
+   },
+   {
+    "rule": "insecure-module-used",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-1174",
+     "CWE-554",
+     "CWE-556"
+    ]
+   },
+   {
+    "rule": "missing-ssl-minversion",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-439",
+     "CWE-527",
+     "CWE-453"
+    ]
+   },
+   {
+    "rule": "dangerous-command-write",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-77",
+     "CWE-1236",
+     "CWE-1252"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-916",
+     "CWE-759",
+     "CWE-760"
+    ]
+   },
+   {
+    "rule": "avoid-bind-to-all-interfaces",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-1327",
+     "CWE-291",
+     "CWE-605"
+    ]
+   },
+   {
+    "rule": "dynamic-httptrace-clienttrace",
+    "gold": [
+     "CWE-913"
+    ],
+    "top3": [
+     "CWE-642",
+     "CWE-603",
+     "CWE-602"
+    ]
+   },
+   {
+    "rule": "pprof-debug-exposure",
+    "gold": [
+     "CWE-489"
+    ],
+    "top3": [
+     "CWE-11",
+     "CWE-1174",
+     "CWE-1295"
+    ]
+   },
+   {
+    "rule": "unescaped-data-in-htmlattr",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-917",
+     "CWE-134",
+     "CWE-1336"
+    ]
+   },
+   {
+    "rule": "unescaped-data-in-js",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-917",
+     "CWE-1336"
+    ]
+   },
+   {
+    "rule": "use-tls",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-444",
+     "CWE-1004",
+     "CWE-1385"
+    ]
+   },
+   {
+    "rule": "reflect-makefunc",
+    "gold": [
+     "CWE-913"
+    ],
+    "top3": [
+     "CWE-1120",
+     "CWE-446",
+     "CWE-470"
+    ]
+   },
+   {
+    "rule": "use-of-unsafe-block",
+    "gold": [
+     "CWE-242"
+    ],
+    "top3": [
+     "CWE-123",
+     "CWE-114",
+     "CWE-468"
+    ]
+   },
+   {
+    "rule": "parsing-external-entities-enabled",
+    "gold": [
+     "CWE-611"
+    ],
+    "top3": [
+     "CWE-74",
+     "CWE-75",
+     "CWE-93"
+    ]
+   },
+   {
+    "rule": "go-unsafe-deserialization-interface",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-1093",
+     "CWE-1099",
+     "CWE-588"
+    ]
+   },
+   {
+    "rule": "filepath-clean-misuse",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-47",
+     "CWE-49",
+     "CWE-48"
+    ]
+   },
+   {
+    "rule": "reverseproxy-director",
+    "gold": [
+     "CWE-115"
+    ],
+    "top3": [
+     "CWE-918",
+     "CWE-441",
+     "CWE-444"
+    ]
+   },
+   {
+    "rule": "shared-url-struct-mutation",
+    "gold": [
+     "CWE-436"
+    ],
+    "top3": [
+     "CWE-821",
+     "CWE-820",
+     "CWE-567"
+    ]
+   },
+   {
+    "rule": "path-traversal-inside-zip-extraction",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-528",
+     "CWE-530",
+     "CWE-538"
+    ]
+   },
+   {
+    "rule": "go-insecure-templates",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-351",
+     "CWE-838",
+     "CWE-377"
+    ]
+   },
+   {
+    "rule": "ruby-jwt-decode-without-verify",
+    "gold": [
+     "CWE-345"
+    ],
+    "top3": [
+     "CWE-1259",
+     "CWE-1270",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "cookie-serialization",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-784",
+     "CWE-565",
+     "CWE-614"
+    ]
+   },
+   {
+    "rule": "create-with",
+    "gold": [
+     "CWE-915"
+    ],
+    "top3": [
+     "CWE-79",
+     "CWE-78",
+     "CWE-98"
+    ]
+   },
+   {
+    "rule": "dangerous-syscall",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-1231",
+     "CWE-1232",
+     "CWE-1233"
+    ]
+   },
+   {
+    "rule": "filter-skipping",
+    "gold": [
+     "CWE-1021"
+    ],
+    "top3": [
+     "CWE-1386",
+     "CWE-1249",
+     "CWE-1007"
+    ]
+   },
+   {
+    "rule": "force-ssl-false",
+    "gold": [
+     "CWE-311"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-523",
+     "CWE-5"
+    ]
+   },
+   {
+    "rule": "hardcoded-http-auth-in-controller",
+    "gold": [
+     "CWE-798"
+    ],
+    "top3": [
+     "CWE-260",
+     "CWE-256",
+     "CWE-555"
+    ]
+   },
+   {
+    "rule": "hardcoded-secret-rsa-passphrase",
+    "gold": [
+     "CWE-798"
+    ],
+    "top3": [
+     "CWE-1078",
+     "CWE-540",
+     "CWE-13"
+    ]
+   },
+   {
+    "rule": "insufficient-rsa-key-size",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-324",
+     "CWE-462",
+     "CWE-1291"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-916",
+     "CWE-759",
+     "CWE-760"
+    ]
+   },
+   {
+    "rule": "bad-send",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-491",
+     "CWE-495",
+     "CWE-580"
+    ]
+   },
+   {
+    "rule": "ssl-mode-no-verify",
+    "gold": [
+     "CWE-295"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-523",
+     "CWE-599"
+    ]
+   },
+   {
+    "rule": "avoid-session-manipulation",
+    "gold": [
+     "CWE-276"
+    ],
+    "top3": [
+     "CWE-384",
+     "CWE-639",
+     "CWE-566"
+    ]
+   },
+   {
+    "rule": "avoid-tainted-file-access",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-538",
+     "CWE-668",
+     "CWE-379"
+    ]
+   },
+   {
+    "rule": "avoid-default-routes",
+    "gold": [
+     "CWE-276"
+    ],
+    "top3": [
+     "CWE-572",
+     "CWE-767",
+     "CWE-583"
+    ]
+   },
+   {
+    "rule": "avoid-render-dynamic-path",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-470",
+     "CWE-55",
+     "CWE-56"
+    ]
+   },
+   {
+    "rule": "unquoted-attribute",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-1336",
+     "CWE-917",
+     "CWE-624"
+    ]
+   },
+   {
+    "rule": "check-before-filter",
+    "gold": [
+     "CWE-284"
+    ],
+    "top3": [
+     "CWE-1084",
+     "CWE-1044",
+     "CWE-1092"
+    ]
+   },
+   {
+    "rule": "check-dynamic-render-local-file-include",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-541",
+     "CWE-316",
+     "CWE-598"
+    ]
+   },
+   {
+    "rule": "check-rails-secret-yaml",
+    "gold": [
+     "CWE-540"
+    ],
+    "top3": [
+     "CWE-384",
+     "CWE-563",
+     "CWE-822"
+    ]
+   },
+   {
+    "rule": "check-rails-session-secret-handling",
+    "gold": [
+     "CWE-540"
+    ],
+    "top3": [
+     "CWE-639",
+     "CWE-384",
+     "CWE-563"
+    ]
+   },
+   {
+    "rule": "check-render-local-file-include",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-538",
+     "CWE-214",
+     "CWE-202"
+    ]
+   },
+   {
+    "rule": "check-secrets",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-301",
+     "CWE-462",
+     "CWE-324"
+    ]
+   },
+   {
+    "rule": "check-send-file",
+    "gold": [
+     "CWE-73"
+    ],
+    "top3": [
+     "CWE-356",
+     "CWE-646",
+     "CWE-433"
+    ]
+   },
+   {
+    "rule": "check-unsafe-reflection",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-470",
+     "CWE-97",
+     "CWE-917"
+    ]
+   },
+   {
+    "rule": "check-validation-regex",
+    "gold": [
+     "CWE-185"
+    ],
+    "top3": [
+     "CWE-181",
+     "CWE-93",
+     "CWE-170"
+    ]
+   },
+   {
+    "rule": "tainted-url-host",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-918",
+     "CWE-941",
+     "CWE-650"
+    ]
+   },
+   {
+    "rule": "assert-use",
+    "gold": [
+     "CWE-95"
+    ],
+    "top3": [
+     "CWE-76",
+     "CWE-74",
+     "CWE-75"
+    ]
+   },
+   {
+    "rule": "base-convert-loses-precision",
+    "gold": [
+     "CWE-190"
+    ],
+    "top3": [
+     "CWE-1241",
+     "CWE-340",
+     "CWE-333"
+    ]
+   },
+   {
+    "rule": "extract-user-data",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-621",
+     "CWE-473",
+     "CWE-914"
+    ]
+   },
+   {
+    "rule": "ftp-use",
+    "gold": [
+     "CWE-319"
+    ],
+    "top3": [
+     "CWE-555",
+     "CWE-260",
+     "CWE-13"
+    ]
+   },
+   {
+    "rule": "tainted-session",
+    "gold": [
+     "CWE-284"
+    ],
+    "top3": [
+     "CWE-639",
+     "CWE-384",
+     "CWE-613"
+    ]
+   },
+   {
+    "rule": "trigger-error",
+    "gold": [
+     "CWE-79"
+    ],
+    "top3": [
+     "CWE-550",
+     "CWE-211",
+     "CWE-210"
+    ]
+   },
+   {
+    "rule": "mcrypt-use",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-593",
+     "CWE-599",
+     "CWE-523"
+    ]
+   },
+   {
+    "rule": "md5-loose-equality",
+    "gold": [
+     "CWE-697"
+    ],
+    "top3": [
+     "CWE-588",
+     "CWE-665",
+     "CWE-681"
+    ]
+   },
+   {
+    "rule": "md5-used-as-password",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-916",
+     "CWE-759",
+     "CWE-760"
+    ]
+   },
+   {
+    "rule": "phpinfo-use",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-209",
+     "CWE-541",
+     "CWE-497"
+    ]
+   },
+   {
+    "rule": "unlink-use",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-538",
+     "CWE-379",
+     "CWE-566"
+    ]
+   },
+   {
+    "rule": "unserialize-use",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-130",
+     "CWE-20",
+     "CWE-74"
+    ]
+   },
+   {
+    "rule": "laravel-api-route-sql-injection",
+    "gold": [
+     "CWE-89"
+    ],
+    "top3": [
+     "CWE-598",
+     "CWE-580",
+     "CWE-1091"
+    ]
+   },
+   {
+    "rule": "laravel-cookie-long-timeout",
+    "gold": [
+     "CWE-1004"
+    ],
+    "top3": [
+     "CWE-555",
+     "CWE-13",
+     "CWE-260"
+    ]
+   },
+   {
+    "rule": "laravel-cookie-null-domain",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-1275",
+     "CWE-614",
+     "CWE-1004"
+    ]
+   },
+   {
+    "rule": "wp-ajax-no-auth-and-auth-hooks-audit",
+    "gold": [
+     "CWE-285"
+    ],
+    "top3": [
+     "CWE-356",
+     "CWE-939",
+     "CWE-608"
+    ]
+   },
+   {
+    "rule": "wp-authorisation-checks-audit",
+    "gold": [
+     "CWE-285"
+    ],
+    "top3": [
+     "CWE-705",
+     "CWE-599",
+     "CWE-234"
+    ]
+   },
+   {
+    "rule": "wp-code-execution-audit",
+    "gold": [
+     "CWE-94"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-622",
+     "CWE-566"
+    ]
+   },
+   {
+    "rule": "wp-command-execution-audit",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-74",
+     "CWE-622"
+    ]
+   },
+   {
+    "rule": "wp-csrf-audit",
+    "gold": [
+     "CWE-352"
+    ],
+    "top3": [
+     "CWE-687",
+     "CWE-252",
+     "CWE-685"
+    ]
+   },
+   {
+    "rule": "wp-file-download-audit",
+    "gold": [
+     "CWE-73"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-627",
+     "CWE-566"
+    ]
+   },
+   {
+    "rule": "wp-file-inclusion-audit",
+    "gold": [
+     "CWE-22",
+     "CWE-73",
+     "CWE-98"
+    ],
+    "top3": [
+     "CWE-541",
+     "CWE-379",
+     "CWE-538"
+    ]
+   },
+   {
+    "rule": "wp-file-manipulation-audit",
+    "gold": [
+     "CWE-22",
+     "CWE-73",
+     "CWE-98"
+    ],
+    "top3": [
+     "CWE-134",
+     "CWE-676",
+     "CWE-627"
+    ]
+   },
+   {
+    "rule": "wp-ssrf-audit",
+    "gold": [
+     "CWE-918"
+    ],
+    "top3": [
+     "CWE-379",
+     "CWE-378",
+     "CWE-622"
+    ]
+   },
+   {
+    "rule": "ldap-injection",
+    "gold": [
+     "CWE-90"
+    ],
+    "top3": [
+     "CWE-652",
+     "CWE-643",
+     "CWE-74"
+    ]
+   },
+   {
+    "rule": "mvc-missing-antiforgery",
+    "gold": [
+     "CWE-352"
+    ],
+    "top3": [
+     "CWE-650",
+     "CWE-103",
+     "CWE-598"
+    ]
+   },
+   {
+    "rule": "net-webconfig-trace-enabled",
+    "gold": [
+     "CWE-1323"
+    ],
+    "top3": [
+     "CWE-531",
+     "CWE-532",
+     "CWE-210"
+    ]
+   },
+   {
+    "rule": "use_ecb_mode",
+    "gold": [
+     "CWE-327"
+    ],
+    "top3": [
+     "CWE-329",
+     "CWE-1204",
+     "CWE-486"
+    ]
+   },
+   {
+    "rule": "structured-logging",
+    "gold": [
+     "CWE-117"
+    ],
+    "top3": [
+     "CWE-779",
+     "CWE-778",
+     "CWE-532"
+    ]
+   },
+   {
+    "rule": "correctness-sslcertificatetrust-handshake-no-trust",
+    "gold": [
+     "CWE-200"
+    ],
+    "top3": [
+     "CWE-942",
+     "CWE-349",
+     "CWE-348"
+    ]
+   },
+   {
+    "rule": "jwt-tokenvalidationparameters-no-expiry-validation",
+    "gold": [
+     "CWE-613"
+    ],
+    "top3": [
+     "CWE-1270",
+     "CWE-1259",
+     "CWE-649"
+    ]
+   },
+   {
+    "rule": "X509-subject-name-validation",
+    "gold": [
+     "CWE-295"
+    ],
+    "top3": [
+     "CWE-572",
+     "CWE-246",
+     "CWE-568"
+    ]
+   },
+   {
+    "rule": "unsigned-security-token",
+    "gold": [
+     "CWE-347"
+    ],
+    "top3": [
+     "CWE-1259",
+     "CWE-195",
+     "CWE-1270"
+    ]
+   },
+   {
+    "rule": "unsafe-path-combine",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-44",
+     "CWE-48",
+     "CWE-45"
+    ]
+   },
+   {
+    "rule": "http-listener-wildcard-bindings",
+    "gold": [
+     "CWE-706"
+    ],
+    "top3": [
+     "CWE-406",
+     "CWE-246",
+     "CWE-942"
+    ]
+   },
+   {
+    "rule": "os-command-injection",
+    "gold": [
+     "CWE-78"
+    ],
+    "top3": [
+     "CWE-790",
+     "CWE-791",
+     "CWE-74"
+    ]
+   },
+   {
+    "rule": "insecure-binaryformatter-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-377",
+     "CWE-1188",
+     "CWE-453"
+    ]
+   },
+   {
+    "rule": "data-contract-resolver",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-1281",
+     "CWE-351",
+     "CWE-681"
+    ]
+   },
+   {
+    "rule": "insecure-fastjson-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-496",
+     "CWE-495",
+     "CWE-623"
+    ]
+   },
+   {
+    "rule": "insecure-fspickler-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-453",
+     "CWE-1188",
+     "CWE-377"
+    ]
+   },
+   {
+    "rule": "insecure-typefilterlevel-full",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-1174",
+     "CWE-554",
+     "CWE-556"
+    ]
+   },
+   {
+    "rule": "insecure-javascriptserializer-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-603",
+     "CWE-433",
+     "CWE-486"
+    ]
+   },
+   {
+    "rule": "insecure-losformatter-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-377",
+     "CWE-1188",
+     "CWE-349"
+    ]
+   },
+   {
+    "rule": "insecure-netdatacontract-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-1174",
+     "CWE-556",
+     "CWE-554"
+    ]
+   },
+   {
+    "rule": "insecure-newtonsoft-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-270",
+     "CWE-544",
+     "CWE-1422"
+    ]
+   },
+   {
+    "rule": "insecure-soapformatter-deserialization",
+    "gold": [
+     "CWE-502"
+    ],
+    "top3": [
+     "CWE-377",
+     "CWE-453",
+     "CWE-1188"
+    ]
+   },
+   {
+    "rule": "missing-hsts-header",
+    "gold": [
+     "CWE-346"
+    ],
+    "top3": [
+     "CWE-644",
+     "CWE-444",
+     "CWE-1385"
+    ]
+   },
+   {
+    "rule": "regular-expression-dos-infinite-timeout",
+    "gold": [
+     "CWE-1333"
+    ],
+    "top3": [
+     "CWE-606",
+     "CWE-307",
+     "CWE-520"
+    ]
+   },
+   {
+    "rule": "ssrf",
+    "gold": [
+     "CWE-918"
+    ],
+    "top3": [
+     "CWE-57",
+     "CWE-1331",
+     "CWE-1327"
+    ]
+   },
+   {
+    "rule": "path-traversal-fromfile",
+    "gold": [
+     "CWE-22"
+    ],
+    "top3": [
+     "CWE-44",
+     "CWE-45",
+     "CWE-48"
+    ]
+   },
+   {
+    "rule": "scala-slick-sql-non-literal",
+    "gold": [
+     "CWE-89"
+    ],
+    "top3": [
+     "CWE-564",
+     "CWE-566",
+     "CWE-481"
+    ]
+   },
+   {
+    "rule": "defaulthttpclient-is-deprecated",
+    "gold": [
+     "CWE-326"
+    ],
+    "top3": [
+     "CWE-1004",
+     "CWE-444",
+     "CWE-1385"
+    ]
+   },
+   {
+    "rule": "double-free",
+    "gold": [
+     "CWE-415"
+    ],
+    "top3": [
+     "CWE-475",
+     "CWE-567",
+     "CWE-758"
+    ]
+   },
+   {
+    "rule": "info-leak-on-non-formated-string",
+    "gold": [
+     "CWE-532"
+    ],
+    "top3": [
+     "CWE-456",
+     "CWE-621",
+     "CWE-914"
+    ]
+   },
+   {
+    "rule": "insecure-use-gets-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-785",
+     "CWE-242",
+     "CWE-126"
+    ]
+   },
+   {
+    "rule": "insecure-use-scanf-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-785",
+     "CWE-242",
+     "CWE-124"
+    ]
+   },
+   {
+    "rule": "insecure-use-strcat-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-193",
+     "CWE-680",
+     "CWE-785"
+    ]
+   },
+   {
+    "rule": "insecure-use-string-copy-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-170",
+     "CWE-193",
+     "CWE-119"
+    ]
+   },
+   {
+    "rule": "insecure-use-strtok-fn",
+    "gold": [
+     "CWE-676"
+    ],
+    "top3": [
+     "CWE-687",
+     "CWE-683",
+     "CWE-785"
+    ]
+   }
+  ]
+ }
+}

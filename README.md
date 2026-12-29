@@ -17,9 +17,9 @@ before any change is applied.
 | Tested on a real project (DVPWA) | Done |
 | OWASP Benchmark v1.2 baseline (configuration 1) | Done (see benchmarks/owasp) |
 | LLM triage, configuration 3 (Step 2) | Code ready; run `notebooks/Step2_LLM_triage.ipynb` in Colab |
+| Retrieval of CWE/OWASP guidance (Step 3) | Built and tested on CPU (see benchmarks/retrieval); effect on the LLM not measured yet |
 | Evaluation script (precision, recall, F1 against ground truth) | Working |
 | 4. LLM explanation (Qwen2.5-Coder) | Not started |
-| 5. Retrieval of CWE / OWASP guidance (FAISS) | Not started |
 | 6–7. Fix generation and verification (tests + re-scan) | Not started |
 | 8. Human approval screen | Not started |
 

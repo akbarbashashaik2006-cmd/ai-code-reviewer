@@ -65,3 +65,18 @@
 
 **Next**
 - Run the pilot (120 test cases), then the full run (1,266), and write the Step 2 report.
+
+## Experimentation, Step 3 (29 December 2026): retrieval of CWE/OWASP guidance
+
+**Done**
+- `reviewer/knowledge.py`: 938 CWE entries and 2,991 OWASP cheat-sheet passages; TF-IDF, BM25 and LSA+FAISS search.
+- Test on 788 Semgrep rule messages labelled by the rule authors: BM25 best (hit@1 0.253, hit@5 0.552).
+- `llm_triage.py --guidance` adds guidance to the prompt; prompts without it are unchanged (checked on 1,266 cases).
+
+**Problems**
+- Passages for other frameworks (Rails, Symfony) were returned for Java code; added a filter.
+- XSS guidance is still weak.
+- The Step 2 LLM run in Colab has not been done yet, so the effect of guidance is not known.
+
+**Next**
+- Run notebook cells 6 and 6b in Colab (same 120 cases without and with guidance).

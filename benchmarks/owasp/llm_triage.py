@@ -90,13 +90,17 @@ def triage_units(report: dict, truth: dict, categories: list[str]) -> list[dict]
     return sorted(units.values(), key=lambda u: u["file"])
 
 
-def build_prompt(unit: dict, testcode: Path) -> str:
+def build_prompt(unit: dict, testcode: Path, guidance: str = "") -> str:
     source = (testcode / unit["file"]).read_text(encoding="utf-8")
     code = numbered(prepare(source), unit["lines"])
-    return USER_TEMPLATE.format(
+    prompt = USER_TEMPLATE.format(
         cwe=unit["cwe"], name=CATEGORY_NAMES[unit["category"]],
         message=" / ".join(unit["messages"])[:600], code=code,
     )
+    if guidance:
+        prompt = ("Reference guidance (general advice, not about this specific code):\n"
+                  f"{guidance}\n\n---\n{prompt}")
+    return prompt
 
 
 def ask_ollama(model: str, prompt: str, host: str, timeout: int = 300) -> str:
@@ -139,6 +143,8 @@ def main() -> None:
     parser.add_argument("--limit-per-category", type=int, default=0,
                         help="Random sample of N test cases per category (0 = all)")
     parser.add_argument("--seed", type=int, default=42, help="Seed for the random sample")
+    parser.add_argument("--guidance", metavar="CHEATSHEETS_FOLDER",
+                        help="Add retrieved CWE/OWASP guidance to every prompt (RAG)")
     parser.add_argument("--dry-run", action="store_true", help="Print one prompt and the counts; call no LLM")
     args = parser.parse_args()
 
@@ -158,9 +164,16 @@ def main() -> None:
     print(f"{len(units)} test cases to triage: {dict(sorted(counts.items()))}")
 
     testcode = Path(args.testcode)
+    guidance: dict[str, tuple[str, list[str]]] = {}
+    if args.guidance:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+        from reviewer.knowledge import GuidanceStore
+        store = GuidanceStore(Path(args.guidance))
+        for unit in units:
+            guidance[unit["file"]] = store.for_finding(unit["cwe"], " ".join(unit["messages"]))
     if args.dry_run:
         print("\n--- SYSTEM ---\n" + SYSTEM_PROMPT)
-        print("\n--- USER (first test case) ---\n" + build_prompt(units[0], testcode))
+        print("\n--- USER (first test case) ---\n" + build_prompt(units[0], testcode, guidance.get(units[0]["file"], ("", []))[0]))
         return
 
     out = Path(args.out)
@@ -177,15 +190,16 @@ def main() -> None:
     with out.open("a", encoding="utf-8") as fh:
         for number, unit in enumerate(todo, start=1):
             t0 = time.time()
+            text, sources = guidance.get(unit["file"], ("", []))
             try:
-                answer = ask_ollama(args.model, build_prompt(unit, testcode), args.host)
+                answer = ask_ollama(args.model, build_prompt(unit, testcode, text), args.host)
                 verdict, reason = parse_answer(answer)
             except Exception as error:  # network or server problem: record it and continue
                 verdict, reason = "error", repr(error)[:300]
             record = {
                 "file": unit["file"], "category": unit["category"], "cwe": unit["cwe"],
                 "rules": sorted(unit["rules"]), "verdict": verdict, "reason": reason,
-                "model": args.model, "seconds": round(time.time() - t0, 2),
+                "model": args.model, "guidance": sources, "seconds": round(time.time() - t0, 2),
             }
             fh.write(json.dumps(record) + "\n")
             fh.flush()
